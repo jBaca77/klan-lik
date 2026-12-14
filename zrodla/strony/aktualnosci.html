@@ -1,0 +1,193 @@
+<!--strona
+{
+ "tytul": "Aktualności",
+ "opis": "",
+ "zrodlo": "aktualnosci.html",
+ "head": []
+}
+-->
+<style>
+.legacy{
+            --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
+            --ink: #1e1a14; --ink-light: #3d3628; --sepia: #7a6548;
+            --sepia-light: #b09a7e; --sepia-pale: #e8ddd0; --gold: #9b7d4a;
+            --gold-light: #c8a96e; --green-dark: #2c3e2d; --line: rgba(122, 101, 72, 0.2);
+        }
+.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+.legacy{ scroll-behavior: smooth; }
+.legacy{ font-family: "Jost", sans-serif; font-weight: 300; background-color: var(--warm-white); color: var(--ink); line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.legacy header{ background-color: var(--green-dark); color: var(--cream); text-align: center; padding: 120px 24px 100px; position: relative; overflow: hidden; }
+.legacy header::before{ content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px), repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px); pointer-events: none; }
+.legacy .header-ornament{ font-family: "Cormorant Garamond", serif; font-size: 13px; letter-spacing: .4em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 25px; display: block; position: relative; z-index: 1; }
+.legacy header h1{ font-family: "Cormorant Garamond", serif; font-weight: 300; font-size: clamp(2.6rem, 6vw, 4.8rem); line-height: 1.1; margin-bottom: 20px; position: relative; z-index: 1; }
+.legacy .header-quote{ font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.2rem; color: rgba(248,244,238,.7); max-width: 650px; margin: 0 auto; position: relative; z-index: 1; line-height: 1.5; }
+.legacy nav{ background-color: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 30px rgba(0,0,0,.4); }
+.legacy .nav-inner{ max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; }
+.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.3rem; letter-spacing: 3px; font-weight: 400; }
+.legacy .nav-right{ display: flex; align-items: center; gap: 20px; }
+.legacy .lang-switcher{ display: flex; gap: 5px; }
+.legacy .lang-btn{ background: rgba(255,255,255,0.05); border: 1px solid var(--sepia); color: var(--cream); font-size: 0.65rem; padding: 4px 8px; cursor: pointer; transition: 0.3s; border-radius: 2px; }
+.legacy .lang-btn.active{ background: var(--gold); border-color: var(--gold); }
+.legacy .menu-btn{ background: none; border: none; cursor: pointer; display: flex; flex-direction: column; gap: 6px; z-index: 1100; padding: 5px; }
+.legacy .menu-btn span{ display: block; width: 30px; height: 1.5px; background: var(--gold-light); transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.legacy .drawer{ 
+            position: fixed; top: 0; right: -340px; width: 340px; height: 100vh; 
+            background: var(--ink); z-index: 1050; padding: 50px 0; 
+            transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1); 
+            box-shadow: -15px 0 40px rgba(0,0,0,0.6); 
+            display: flex; flex-direction: column; overflow-y: auto;
+        }
+.legacy .drawer::-webkit-scrollbar{ width: 4px; }
+.legacy .drawer::-webkit-scrollbar-thumb{ background: var(--sepia); border-radius: 10px; }
+.legacy .drawer.open{ right: 0; }
+.legacy .drawer-header{ padding: 0 40px 35px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 25px; }
+.legacy .drawer-header span{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-transform: uppercase; letter-spacing: 4px; font-size: 0.7rem; display: block; margin-bottom: 8px; opacity: 0.8; }
+.legacy .drawer-header h2{ font-family: "Cormorant Garamond", serif; color: var(--cream); font-size: 1.8rem; font-weight: 300; letter-spacing: 1px; }
+.legacy .drawer-links{ list-style: none; padding: 0 25px; }
+.legacy .drawer-links li{ margin-bottom: 4px; }
+.legacy .drawer-links a{ 
+            color: rgba(248,244,238, 0.85); text-decoration: none; font-size: 0.85rem; 
+            text-transform: uppercase; letter-spacing: 2px; padding: 14px 25px; 
+            display: block; transition: all 0.3s; position: relative; border-radius: 2px;
+        }
+.legacy .drawer-links a::before{ content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 0; height: 50%; background: var(--gold); transition: 0.3s; }
+.legacy .drawer-links a:hover{ color: var(--gold-light); background: rgba(255,255,255,0.04); padding-left: 35px; }
+.legacy .drawer-links a:hover::before{ width: 3px; }
+.legacy .drawer-links a.active{ color: var(--gold-light) !important; background: rgba(255,255,255,0.1) !important; padding-left: 35px; font-weight: 500; }
+.legacy .drawer-links a.active::before{ width: 3px !important; }
+.legacy .drawer-footer{ margin-top: auto; padding: 40px; border-top: 1px solid rgba(255,255,255,0.05); }
+.legacy .drawer-footer p{ font-size: 0.6rem; color: var(--sepia-light); letter-spacing: 2px; text-transform: uppercase; opacity: 0.6; }
+.legacy .overlay{ position: fixed; inset: 0; background: rgba(10, 8, 6, 0.75); backdrop-filter: blur(6px); z-index: 1040; opacity: 0; pointer-events: none; transition: 0.4s; }
+.legacy .overlay.active{ opacity: 1; pointer-events: auto; }
+.legacy main{ max-width: 900px; margin: 0 auto; padding: 80px 24px 100px; }
+.legacy .s-label{ font-size: .7rem; letter-spacing: .4em; text-transform: uppercase; color: var(--sepia-light); margin-bottom: 12px; display: block; }
+.legacy .s-title{ font-family: "Cormorant Garamond", serif; font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 10px; color: var(--ink); font-weight: 400; }
+.legacy .s-line{ width: 50px; height: 1.5px; background: var(--gold); margin-bottom: 45px; }
+.legacy .news-item{ background: var(--cream); border: 1px solid var(--sepia-pale); padding: 60px; margin-bottom: 40px; position: relative; border-left: 5px solid var(--gold); box-shadow: 0 10px 30px rgba(0,0,0,0.02); }
+.legacy .news-date{ font-size: .8rem; font-weight: 600; color: var(--gold); letter-spacing: 2px; margin-bottom: 25px; display: block; text-transform: uppercase; }
+.legacy .news-content{ font-family: "Cormorant Garamond", serif; font-size: 1.25rem; color: var(--ink-light); text-align: justify; line-height: 1.7; }
+.legacy .news-content p{ margin-bottom: 25px; }
+.legacy .bank-card{ background: var(--parchment); padding: 35px; margin: 40px 0; border: 1px dashed var(--sepia-light); font-family: "Jost", sans-serif; font-size: 1rem; line-height: 1.6; }
+.legacy .bank-card strong{ color: var(--sepia); display: block; margin-bottom: 8px; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px; }
+.legacy .bank-card .bank-group{ margin-bottom: 25px; }
+.legacy .bank-card .bank-group:last-child{ margin-bottom: 0; }
+.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.85rem; letter-spacing: 1px; }
+@media (max-width: 900px) {.legacy .news-item{ padding: 40px 25px; }
+.legacy .drawer{ width: 100%; right: -100%; }}
+</style>
+<header>
+<span class="header-ornament lang" data-en="Family Announcements" data-pl="Komunikaty Rodzinne">Komunikaty Rodzinne</span>
+<h1 class="lang" data-en="News" data-pl="Aktualności">Aktualności</h1>
+<p class="header-quote lang" data-en="“Community is not just a shared name, it is primarily the willingness to be close to each other when others are far away.”" data-pl="„Wspólnota to nie tylko wspólne nazwisko, to przede wszystkim gotowość do bycia blisko siebie, gdy inni są daleko.”">
+       „Wspólnota to nie tylko wspólne nazwisko, to przede wszystkim gotowość do bycia blisko siebie, gdy inni są daleko.”
+    </p>
+</header>
+
+
+<main>
+<section>
+<span class="s-label lang" data-en="Current Chronicle" data-pl="Kronika Bieżąca">Kronika Bieżąca</span>
+<h2 class="s-title lang" data-en="Latest entries" data-pl="Najnowsze wpisy">Najnowsze wpisy</h2>
+<div class="s-line"></div>
+<article class="news-item">
+<span class="news-date lang" data-en="Letter dated December 15, 2022" data-pl="List z dnia 15 grudnia 2022 roku">List z dnia 15 grudnia 2022 roku</span>
+<div class="news-content">
+<p><strong class="lang" data-en="Dear ones," data-pl="Kochani,">Kochani,</strong></p>
+<p class="lang" data-en="The day has finally come!!!" data-pl="W końcu nadszedł ten dzień!!!">
+                   W końcu nadszedł ten dzień!!!
+                </p>
+<p class="lang" data-en="In accordance with the agreements of the Council of Elders at the last Meeting, I was obliged to set up a family account. On this account, we will be able to collect funds that will help reduce the costs of our subsequent meetings. These funds will be allocated to support those for whom the cost of participating in the Meeting exceeds their budgetary possibilities. This may apply to large families, retirees, and other individuals. The idea behind this initiative is to ensure the largest possible number of participants at future meetings." data-pl="Zgodnie z ustaleniami Rady Starszych na ostatnim Zjeździe, zostałam zobligowana do założenia konta rodzinnego. Na tymże koncie będziemy mogli zbierać środki, które pomogą w obniżeniu kosztów kolejnych naszych spotkań. Środki te będą przeznaczone na wsparcie tych, dla których koszt uczestniczenia w Zjeździe przekracza możliwości budżetowe. Może to dotyczyć zarówno rodzin wielodzietnych, jak i emerytów oraz innych osób. Idea, która przyświeca tej inicjatywie, to zapewnienie jak największego grona uczestników na kolejnych spotkaniach.">
+                   Zgodnie z ustaleniami Rady Starszych na ostatnim Zjeździe, zostałam zobligowana do założenia konta rodzinnego. Na tymże koncie będziemy mogli zbierać środki, które pomogą w obniżeniu kosztów kolejnych naszych spotkań. Środki te będą przeznaczone na wsparcie tych, dla których koszt uczestniczenia w Zjeździe przekracza możliwości budżetowe. Może to dotyczyć zarówno rodzin wielodzietnych, jak i emerytów oraz innych osób. Idea, która przyświeca tej inicjatywie, to zapewnienie jak największego grona uczestników na kolejnych spotkaniach.
+                </p>
+<p class="lang" data-en="And now for the specifics." data-pl="A teraz konkrety.">
+                   A teraz konkrety.
+                </p>
+<p class="lang" data-en="Contributions to the account can be made by anyone who can, in any amounts, at any time. There is no need to declare the amount or frequency of payments. Even small amounts paid over a 2-year period until the next Meeting will certainly create a significant budget for use. Everyone can decide what is more convenient for them. Of course, I emphasize the total VOLUNTARY nature of this initiative." data-pl="Wpłat na konto można dokonywać każdy, który może, w dowolnych kwotach, w dowolnych terminach. Nie ma konieczności deklarowania się, co do wysokości oraz częstotliwości wpłat. Nawet małe kwoty wpłacane przez 2-letni okres do następnego Zjazdu na pewno stworzą spory budżet do dyspozycji. Każdy może zadecydować, jak mu jest wygodniej. Oczywiście podkreślam całkowitą DOBROWOLNOŚĆ tej inicjatywy.">
+                   Wpłat na konto można dokonywać każdy, który może, w dowolnych kwotach, w dowolnych terminach. Nie ma konieczności deklarowania się, co do wysokości oraz częstotliwości wpłat. Nawet małe kwoty wpłacane przez 2-letni okres do następnego Zjazdu na pewno stworzą spory budżet do dyspozycji. Każdy może zadecydować, jak mu jest wygodniej. Oczywiście podkreślam całkowitą DOBROWOLNOŚĆ tej inicjatywy.
+                </p>
+<p class="lang" data-en="Transfer details:" data-pl="Dane do przelewu:">Dane do przelewu:</p>
+<div class="bank-card">
+<div class="bank-group">
+<strong class="lang" data-en="--- from Poland" data-pl="--- z Polski">--- z Polski</strong>
+                        Bank ING<br/>
+                        Nr konta 07 1050 1588 1000 0097 6819 4954
+                    </div>
+<div class="bank-group">
+<strong class="lang" data-en="--- from abroad" data-pl="--- z zagranicy">--- z zagranicy</strong>
+                        IBAN: PL 07 1050 1588 1000 0097 6819 4954<br/>
+                        Kod BIC SWIFT: INGBPLPW
+                    </div>
+<div class="bank-group">
+<strong class="lang" data-en="In the transfer title, please enter:" data-pl="W tytule przelewu proszę wpisywać:">W tytule przelewu proszę wpisywać:</strong> 
+                        Zjazd Rodzinny
+                    </div>
+</div>
+<p><em class="lang" data-en="Co-owners and proxies:" data-pl="Współwłaściciele oraz pełnomocnicy:">Współwłaściciele oraz pełnomocnicy:</em><br/>
+                Anna Wilk, Łukasz Ładomirski, Marta Kacorzyk, Paweł Meissner</p>
+<p class="lang" data-en="In case of any questions, please contact me." data-pl="W razie jakichkolwiek pytań bardzo proszę o kontakt do mnie.">
+                   W razie jakichkolwiek pytań bardzo proszę o kontakt do mnie.
+                </p>
+<p class="lang" data-en="Warm hugs, Ania" data-pl="Ściskam Was serdecznie, Ania">Ściskam Was serdecznie, Ania</p>
+</div>
+</article>
+</section>
+</main>
+<script>
+    // Funkcja tłumaczenia (zachowana oryginalna funkcjonalność)
+    function translatePage(lang, btn) {
+        const elements = document.querySelectorAll('.lang');
+        elements.forEach(el => {
+            const translation = el.getAttribute('data-' + lang);
+            if (translation) {
+                // Jeśli element to cytat, zachowujemy strukturę tekstową
+                el.innerText = translation;
+            }
+        });
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+    }
+
+    // Obsługa Drawer
+    const menuBtn = document.getElementById('menuBtn');
+    const drawer = document.getElementById('drawer');
+    const overlay = document.getElementById('overlay');
+
+    function toggleSidebar() {
+        drawer.classList.toggle('open');
+        overlay.classList.toggle('active');
+        const spans = menuBtn.querySelectorAll('span');
+        if(drawer.classList.contains('open')) {
+            spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+            spans[1].style.opacity = '0';
+            spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+        } else {
+            spans[0].style.transform = 'none';
+            spans[1].style.opacity = '1';
+            spans[2].style.transform = 'none';
+        }
+    }
+
+    menuBtn.addEventListener('click', toggleSidebar);
+    overlay.addEventListener('click', toggleSidebar);
+
+    // Podświetlanie aktualnej strony w menu (drawer)
+    function highlightCurrentPage() {
+        const currentPath = window.location.pathname;
+        let currentPage = currentPath.split("/").pop();
+        if (currentPage === "" || currentPage === "/") currentPage = "index.html";
+        
+        const links = document.querySelectorAll('#sidebarLinks a');
+        links.forEach(link => {
+            const linkHref = link.getAttribute('href');
+            link.classList.remove('active');
+            
+            if (!linkHref.startsWith('#')) {
+                if (linkHref.endsWith(currentPage) || (currentPage === "index.html" && linkHref === "index.html")) {
+                    link.classList.add('active');
+                }
+            }
+        });
+    }
+    
+    window.addEventListener('DOMContentLoaded', highlightCurrentPage);
+</script>

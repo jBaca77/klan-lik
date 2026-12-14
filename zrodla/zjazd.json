@@ -1,0 +1,7 @@
+{
+  "_opis": "Najbliższy zjazd na stronie głównej. Wpisz datę w formacie RRRR-MM-DDTGG:MM (np. 2028-09-15T09:00). Pusta data = licznik pokazuje kreski. Po zmianie uruchom: python3 zbuduj.py",
+  "numer": "XXV",
+  "data": "",
+  "miejsce": "[Miejscowość]",
+  "organizator": "[rodzina]"
+}

@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""
+Generator strony Klanu Ładomirskich i Kraińskich.
+
+Składa gotowe strony w folderze docs/ z:
+  zrodla/strony/   – treść każdej podstrony (ten sam układ folderów co na stronie)
+  zrodla/szablon/  – wspólny wygląd: nagłówek, menu, stopka
+  zrodla/menu.json – menu (działy i podstrony)
+  zrodla/zjazd.json – najbliższy zjazd (licznik na stronie głównej)
+
+Uruchomienie:  python3 zbuduj.py
+Wymaga tylko Pythona 3 (bez dodatkowych bibliotek).
+"""
+import html, json, os, re, shutil, datetime
+
+KATALOG = os.path.dirname(os.path.abspath(__file__))
+ZRODLA = os.path.join(KATALOG, 'zrodla')
+STRONY = os.path.join(ZRODLA, 'strony')
+WYJSCIE = os.path.join(KATALOG, 'docs')
+STARE_PLIKI = os.path.join(ZRODLA, 'pliki')  # pliki kopiowane 1:1 (np. dane archiwum, przeglądarka dokumentów)
+
+def czytaj(p):
+    with open(p, encoding='utf-8') as f:
+        return f.read()
+
+def zapisz(p, t):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, 'w', encoding='utf-8') as f:
+        f.write(t)
+
+MENU = json.loads(czytaj(os.path.join(ZRODLA, 'menu.json')))
+ZJAZD = json.loads(czytaj(os.path.join(ZRODLA, 'zjazd.json')))
+PNG_NA_JPG = json.loads(czytaj(os.path.join(ZRODLA, 'png_na_jpg.json'))) if os.path.exists(os.path.join(ZRODLA, 'png_na_jpg.json')) else {}
+SZABLON = czytaj(os.path.join(ZRODLA, 'szablon', 'strona.html'))
+NAGLOWEK = czytaj(os.path.join(ZRODLA, 'szablon', 'naglowek.html'))
+ROK = str(datetime.date.today().year)
+
+def wczytaj_strone(p):
+    t = czytaj(p)
+    m = re.match(r'\s*<!--strona\s*(\{.*?\})\s*-->\s*', t, re.S)
+    dane = json.loads(m.group(1)) if m else {}
+    return dane, t[m.end():] if m else t
+
+def root_dla(rel):
+    glebokosc = rel.count('/')
+    return '../' * glebokosc
+
+def dzial_strony(rel):
+    folder = rel.split('/')[0] if '/' in rel else ''
+    for d in MENU['dzialy']:
+        if folder and folder in d.get('foldery', []):
+            return d
+        if rel in d.get('strony', []):
+            return d
+        for l in d['linki']:
+            if l.get('url') == rel:
+                return d
+    return None
+
+def zbuduj_menu(rel, root):
+    e = html.escape
+    wiersze = []
+    for l in MENU['na_gorze']:
+        cur = ' aria-current="page"' if l['url'] == rel else ''
+        wiersze.append(f'    <a href="{root}{l["url"]}"{cur}>{e(l["nazwa"])}</a>')
+    aktualny = dzial_strony(rel)
+    for i, d in enumerate(MENU['dzialy']):
+        on = d is aktualny
+        pozycje = []
+        for l in d['linki']:
+            if 'podtytul' in l:
+                pozycje.append(f'<li><span class="dzial__podtytul">{e(l["podtytul"])}</span></li>')
+            else:
+                cur = ' aria-current="page"' if l['url'] == rel else ''
+                pozycje.append(f'<li><a href="{root}{l["url"]}"{cur}>{e(l["nazwa"])}</a></li>')
+        wiersze.append(
+            f'    <div class="dzial{" on" if on else ""}">'
+            f'<button type="button" class="dzial__btn" aria-expanded="{"true" if on else "false"}" aria-controls="dzial{i}">{e(d["nazwa"])}<span class="pm" aria-hidden="true"><i></i><i></i></span></button>'
+            f'<div class="dzial__lista" id="dzial{i}"><div><ul>{"".join(pozycje)}</ul></div></div></div>')
+    for l in MENU['na_dole']:
+        cur = ' aria-current="page"' if l['url'] == rel else ''
+        wiersze.append(f'    <a href="{root}{l["url"]}"{cur}>{e(l["nazwa"])}</a>')
+    return '\n'.join(wiersze)
+
+def zbuduj_okruszki(rel, root, tytul, dane):
+    e = html.escape
+    czesci = [f'<li><a href="{root}index.html">Strona główna</a></li>']
+    d = dzial_strony(rel)
+    nazwa_dzialu = dane.get('dzial') or (d['nazwa'] if d else None)
+    if nazwa_dzialu:
+        pierwszy = d['linki'][0]['url'] if d else None
+        if pierwszy and pierwszy != rel:
+            czesci.append(f'<li><a href="{root}{pierwszy}">{e(nazwa_dzialu)}</a></li>')
+        elif not d or pierwszy != rel:
+            czesci.append(f'<li>{e(nazwa_dzialu)}</li>')
+    czesci.append(f'<li aria-current="page">{e(tytul)}</li>')
+    return '<nav class="okruszki" aria-label="Okruszki"><ol>' + ''.join(czesci) + '</ol></nav>'
+
+def popraw_png(t):
+    for stary, nowy in PNG_NA_JPG.items():
+        t = t.replace('img/' + stary, 'img/' + nowy)
+        t = t.replace('img/' + stary.replace(' ', '%20'), 'img/' + nowy.replace(' ', '%20'))
+    for a, b in (('https://unpkg.com/leaflet@1.9.4/dist/', '{{ROOT}}assets/vendor/leaflet/'),
+                 ('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/', '{{ROOT}}assets/vendor/pdfjs/')):
+        t = t.replace(a, b)
+    return t
+
+def tekst_do_indeksu(t):
+    t = re.sub(r'<(script|style)\b.*?</\1>', ' ', t, flags=re.S | re.I)
+    t = re.sub(r'<[^>]+>', ' ', t)
+    t = html.unescape(t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+def main():
+    indeks = []
+    zbudowane = 0
+    for d, _, pliki in os.walk(STRONY):
+        for f in sorted(pliki):
+            if not f.endswith('.html'):
+                continue
+            sciezka = os.path.join(d, f)
+            rel = os.path.relpath(sciezka, STRONY).replace(os.sep, '/')
+            dane, tresc = wczytaj_strone(sciezka)
+            root = root_dla(rel)
+            uklad = dane.get('uklad', 'legacy')
+            tytul = dane.get('tytul') or rel
+            # skrypty strony (w treści na końcu) zostają tam, gdzie są
+            tresc = popraw_png(tresc).replace('{{ROOT}}', root)
+            for k, v in ZJAZD.items():
+                tresc = tresc.replace('{{ZJAZD_' + k.upper() + '}}', html.escape(str(v)))
+            # rozdziel skrypty od reszty treści, by trafiły na koniec strony
+            skrypty = ''.join(re.findall(r'<script\b.*?</script>', tresc, flags=re.S | re.I))
+            tresc_bez = re.sub(r'<script\b.*?</script>', '', tresc, flags=re.S | re.I)
+            for s in dane.get('skrypty', []):
+                skrypty += f'\n<script src="{root}{s}"></script>'
+            head = '\n'.join(h.replace('{{ROOT}}', root) for h in dane.get('head', []))
+            if uklad == 'glowna':
+                naglowek = ''
+                klasa_main = ''
+                tytul_pelny = tytul
+            else:
+                naglowek = NAGLOWEK.replace('{{OKRUSZKI}}', zbuduj_okruszki(rel, root, tytul.split(':')[0] if len(tytul) > 60 else tytul, dane))
+                klasa_main = 'legacy' if uklad == 'legacy' else ''
+                tytul_pelny = f'{tytul} | Klan Ładomirskich i Kraińskich'
+            strona = (SZABLON
+                .replace('{{NAGLOWEK}}', naglowek)
+                .replace('{{MENU}}', zbuduj_menu(rel, root))
+                .replace('{{HEAD}}', head)
+                .replace('{{KLASA_BODY}}', 'strona-' + uklad)
+                .replace('{{KLASA_MAIN}}', klasa_main)
+                .replace('{{TYTUL_PELNY}}', html.escape(tytul_pelny))
+                .replace('{{OPIS}}', html.escape(dane.get('opis') or f'{tytul} — archiwum rodzinne Klanu Ładomirskich i Kraińskich.'))
+                .replace('{{ROK}}', ROK)
+                .replace('{{SKRYPTY}}', skrypty)
+                .replace('{{ROOT}}', root)
+                .replace('{{TRESC}}', tresc_bez)
+                .replace('{{TAG}}', 'div' if re.search(r'<main\b', tresc_bez) else 'main'))
+            zapisz(os.path.join(WYJSCIE, rel), strona)
+            zbudowane += 1
+            if rel != 'szukaj.html':
+                d_ = dzial_strony(rel)
+                indeks.append({'tytul': tytul.split(' | ')[0], 'url': rel, 'dzial': dane.get('dzial') or (d_['nazwa'] if d_ else ('Strona główna' if rel == 'index.html' else 'Strona')), 'tekst': tekst_do_indeksu(tresc_bez)[:6000]})
+    # pliki kopiowane bez zmian (z poprawką nazw PNG -> JPG)
+    if os.path.isdir(STARE_PLIKI):
+        for d, _, pliki in os.walk(STARE_PLIKI):
+            for f in pliki:
+                src = os.path.join(d, f)
+                rel = os.path.relpath(src, STARE_PLIKI)
+                dst = os.path.join(WYJSCIE, rel)
+                if f.endswith(('.json', '.js', '.html')):
+                    zapisz(dst, popraw_png(czytaj(src)).replace('{{ROOT}}', root_dla(rel.replace(os.sep, '/'))))
+                else:
+                    os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(src, dst)
+    # dokumenty archiwum w wyszukiwarce
+    dane_arch = os.path.join(WYJSCIE, 'archiwum', 'dane_archiwum.json')
+    if os.path.exists(dane_arch):
+        for k, v in json.loads(czytaj(dane_arch)).items():
+            indeks.append({'tytul': v.get('title', k), 'url': 'archiwum/archiwum.html?doc=' + k, 'dzial': 'Archiwum dokumentów', 'tekst': re.sub(r'\s+', ' ', v.get('text', ''))[:2000]})
+    zapisz(os.path.join(WYJSCIE, 'szukaj-indeks.json'), json.dumps(indeks, ensure_ascii=False, separators=(',', ':')))
+    zapisz(os.path.join(WYJSCIE, '.nojekyll'), '')
+    print(f'Zbudowano {zbudowane} stron, {len(indeks)} pozycji w wyszukiwarce.')
+
+if __name__ == '__main__':
+    main()

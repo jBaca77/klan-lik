@@ -1,0 +1,183 @@
+<!--strona
+{
+ "tytul": "XV Zjazd: Bukowina Tatrzańska",
+ "opis": "",
+ "zrodlo": "zjazdy/zjazd15.html",
+ "head": []
+}
+-->
+<style>
+.legacy{
+            --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
+            --ink: #1e1a14; --sepia: #7a6548; --gold: #9b7d4a; --gold-light: #c8a96e;
+            --line: rgba(122, 101, 72, 0.2);
+        }
+.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+.legacy{ font-family: "Jost", sans-serif; background-color: var(--warm-white); color: var(--ink); line-height: 1.8; }
+.legacy nav{ background-color: var(--ink); padding: 16px 24px; position: sticky; top: 0; z-index: 1000; }
+.legacy .nav-inner{ max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.2rem; letter-spacing: 2px; }
+.legacy .back-link{ color: var(--cream); text-decoration: none; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+.legacy .article-header{ max-width: 900px; margin: 60px auto 40px; padding: 0 24px; text-align: center; }
+.legacy .meta-top{ font-size: 0.8rem; text-transform: uppercase; letter-spacing: 3px; color: var(--sepia); margin-bottom: 15px; display: block; }
+.legacy h1{ font-family: "Cormorant Garamond", serif; font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 400; line-height: 1.2; margin-bottom: 10px; }
+.legacy .info-panel{ 
+            max-width: 850px; margin: 0 auto 50px; padding: 30px; 
+            background: var(--parchment); border-radius: 4px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;
+        }
+.legacy .info-item{ font-size: 0.9rem; }
+.legacy .info-item strong{ display: block; text-transform: uppercase; letter-spacing: 1px; color: var(--sepia); font-size: 0.75rem; }
+.legacy .hero-container{ max-width: 1100px; margin: 0 auto 60px; padding: 0 24px; }
+.legacy .main-img{ width: 100%; height: auto; border: 1px solid var(--line); padding: 10px; background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+.legacy .memories-section{ max-width: 800px; margin: 60px auto; padding: 0 24px; }
+.legacy .section-title{ font-family: "Cormorant Garamond", serif; font-size: 2.2rem; text-align: center; margin-bottom: 40px; }
+.legacy .memory-card{ border-left: 3px solid var(--gold); padding: 10px 0 10px 30px; margin-bottom: 50px; font-style: italic; position: relative; }
+.legacy .memory-card::before{ content: "“"; font-family: "Cormorant Garamond", serif; font-size: 5rem; color: var(--gold-light); position: absolute; left: -15px; top: -30px; opacity: 0.25; }
+.legacy .memory-author{ display: block; margin-top: 15px; font-style: normal; font-weight: 500; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 1px; color: var(--sepia); }
+.legacy .gallery-wrapper{ max-width: 1200px; margin: 0 auto; padding: 0 20px 60px; }
+.legacy .simple-gallery{ display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); grid-auto-rows: 180px; gap: 8px; }
+.legacy .gallery-item{ overflow: hidden; cursor: pointer; border-radius: 2px; background: var(--ink); border: 1px solid var(--line); }
+.legacy .gallery-item img{ width: 100%; height: 100%; object-fit: cover; transition: all 0.5s ease; opacity: 0.85; filter: grayscale(20%); }
+.legacy .gallery-item:hover img{ opacity: 1; filter: none; transform: scale(1.08); }
+.legacy .zjazdy-pagination{ max-width: 800px; margin: 40px auto 80px; padding: 30px 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px; }
+.legacy .pagination-btn{ flex: 1 1 calc(50% - 6px); text-decoration: none; color: var(--sepia); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; padding: 16px 10px; border: 1px solid var(--line); transition: 0.3s; background: var(--parchment); text-align: center;display: flex;align-items: center;justify-content: center;}
+.legacy .pagination-btn.full-width{ flex: 1 1 100%; background: transparent; border-style: dashed; }
+.legacy .pagination-btn:hover{ border-color: var(--gold); color: var(--gold); background: white; }
+@media (max-width: 600px) {.legacy .pagination-btn{ padding: 20px 10px; font-size: 0.7rem; }}
+.legacy #lightbox{ display: none; position: fixed; z-index: 2000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 13, 10, 0.98); justify-content: center; align-items: center; user-select: none; padding: 15px; }
+.legacy .lb-container{ display: flex; flex-direction: column; align-items: center; max-width: 100%; max-height: 100%; position: relative; }
+.legacy .lb-close{ margin-bottom: 12px; color: var(--parchment); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px; cursor: pointer; transition: 0.3s; opacity: 0.7; }
+.legacy #lb-img{ max-width: 100%; max-height: 70vh; border: 1px solid var(--gold); padding: 6px; background: white; box-shadow: 0 0 40px rgba(0,0,0,0.5); object-fit: contain; }
+.legacy .lb-controls{ margin-top: 15px; display: flex; align-items: center; gap: 40px; }
+.legacy .lb-arrow{ background: none; border: none; color: var(--gold-light); font-size: 3rem; cursor: pointer; transition: 0.3s; font-family: "Cormorant Garamond", serif; }
+.legacy .lb-counter{ color: var(--gold-light); font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; font-family: "Jost", sans-serif; }
+.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 60px 24px; font-size: 0.8rem; letter-spacing: 2px; }
+@media (max-width: 600px) {.legacy .simple-gallery{ grid-template-columns: repeat(4, 1fr); grid-auto-rows: 140px; gap: 2px; }
+.legacy .lb-controls{ gap: 60px; }
+.legacy .lb-arrow{ font-size: 3.5rem; }
+.legacy .article-header{ margin: 40px auto 30px; }}
+</style>
+<article>
+<header class="article-header">
+<span class="meta-top">Archiwum Rodzinne • 2007</span>
+<h1>XV Zjazd: Bukowina Tatrzańska</h1>
+</header>
+<div class="info-panel">
+<div class="info-item"><strong>Data zjazdu</strong> 14-16 września 2007</div>
+<div class="info-item"><strong>Miejsce</strong> Górski Ośrodek Wypoczynkowy "Stasinda" - Bukowina Tatrzańska</div>
+<div class="info-item"><strong>Organizatorzy</strong> Maciej i Joanna Janiszewscy</div>
+<div class="info-item"><strong>Uczestnicy</strong> ... </div>
+</div>
+<div class="hero-container">
+<img alt="Zdjęcie grupowe" class="main-img" loading="lazy" src="../img/zjazdy/zjazdxv/foto_zjazdxv_00.jpg"/>
+</div>
+<section class="memories-section">
+<h2 class="section-title">Wspomnienia</h2>
+<div class="memory-card">
+<p>Pamiętam, że jako narzeczony mojej obecnej żony, nie zostałem wpuszczony przez organizatorów na zjazd rodzinny. Natomiast udało mi się spędzić miłe chwile na Zakopiance w drodze powrotnej do domu. Dopiero dwa lata później, w Okunince, mogłem uczestniczyć na pełnych prawach członka rodziny! Szkoda, że już nie ma takich surowych zasad jeśli chodzi o uczestnictwo w zjazdach!</p>
+<span class="memory-author">— J. B. (23.09.2017)</span>
+</div>
+<div class="memory-card">
+<p>Zaraz po ślubie przybyliśmy na zjazd, dostaliśmy piękny apartament małżeński, wspaniały widok na góry, świetna atmosfera, wręcz super podróż poślubna. 9 miesięcy później urodziła się Ida, przypadek? Nie sądzę :)</p>
+<span class="memory-author">— K. AvH. (23.09.2017)</span>
+</div>
+</section>
+<div class="gallery-wrapper">
+<h2 class="section-title">Fotokronika</h2>
+<div class="simple-gallery" id="gallery-container"></div>
+</div>
+<div class="zjazdy-pagination">
+<a class="pagination-btn" href="zjazd14.html">← Poprzedni</a>
+<a class="pagination-btn" href="zjazd16.html">Następny →</a>
+<a class="pagination-btn full-width" href="zjazdy.html">Powrót do listy zjazdów</a>
+</div>
+</article>
+<div id="lightbox" onclick="closeLightbox(event)">
+<div class="lb-container" onclick="event.stopPropagation()">
+<span class="lb-close" onclick="closeLightbox(event)">Zamknij (X)</span>
+<img alt="Powiększenie" id="lb-img" loading="lazy" onclick="changePhoto(1)" src=""/>
+<div class="lb-controls">
+<button class="lb-arrow" onclick="changePhoto(-1)">❮</button>
+<div class="lb-counter" id="lb-counter"></div>
+<button class="lb-arrow" onclick="changePhoto(1)">❯</button>
+</div>
+</div>
+</div>
+<script>
+    const zjazd_folder = 'zjazdxv';
+    const liczba_zdjec = 108; 
+    let currentIdx = 1;
+
+    const container = document.getElementById('gallery-container');
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbCounter = document.getElementById('lb-counter');
+
+    for (let i = 1; i <= liczba_zdjec; i++) {
+        const nr = i.toString().padStart(2, '0');
+        const path = `../img/zjazdy/${zjazd_folder}/foto_${zjazd_folder}_${nr}.jpg`;
+        const div = document.createElement('div');
+        div.className = 'gallery-item';
+        const img = document.createElement('img');
+        img.src = path;
+        img.loading = "lazy";
+        img.onerror = function() { this.parentElement.style.display = 'none'; };
+        div.onclick = () => openLightbox(i);
+        div.appendChild(img);
+        container.appendChild(div);
+    }
+
+    function openLightbox(index) {
+        currentIdx = index;
+        updateLB();
+        lightbox.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox(e) {
+        lightbox.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
+
+    function changePhoto(dir) {
+        currentIdx += dir;
+        if (currentIdx > liczba_zdjec) currentIdx = 1;
+        if (currentIdx < 1) currentIdx = liczba_zdjec;
+        updateLB();
+    }
+
+    function updateLB() {
+        const nr = currentIdx.toString().padStart(2, '0');
+        lbImg.src = `../img/zjazdy/${zjazd_folder}/foto_${zjazd_folder}_${nr}.jpg`;
+        lbCounter.innerText = `${currentIdx} / ${liczba_zdjec}`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (lightbox.style.display === 'flex') {
+            if (e.key === "ArrowRight") changePhoto(1);
+            if (e.key === "ArrowLeft") changePhoto(-1);
+            if (e.key === "Escape") closeLightbox();
+        }
+    });
+
+    let tStart = 0;
+    let isMultiTouch = false;
+
+    lightbox.addEventListener('touchstart', e => {
+        if (e.touches.length > 1) {
+            isMultiTouch = true;
+        } else {
+            isMultiTouch = false;
+            tStart = e.changedTouches[0].screenX;
+        }
+    }, {passive: true});
+
+    lightbox.addEventListener('touchend', e => {
+        if (isMultiTouch) return;
+        let tEnd = e.changedTouches[0].screenX;
+        const threshold = 60;
+        if (tStart - tEnd > threshold) changePhoto(1);
+        if (tEnd - tStart > threshold) changePhoto(-1);
+    }, {passive: true});
+</script>

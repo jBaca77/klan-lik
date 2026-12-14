@@ -1,0 +1,20 @@
+<!--strona
+{
+ "tytul": "Szukaj w archiwum",
+ "opis": "Wyszukiwarka osób, miejsc i dokumentów w archiwum Klanu Ładomirskich i Kraińskich.",
+ "uklad": "tresc",
+ "skrypty": ["assets/js/szukaj.js"]
+}
+-->
+<div class="wyniki">
+  <h1>Szukaj w archiwum</h1>
+  <div class="szukajka">
+    <form action="szukaj.html" method="get" role="search" onsubmit="return false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9b7d4a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
+      <label class="sr" for="szukajPole">Szukana fraza</label>
+      <input id="szukajPole" type="search" name="q" autocomplete="off" placeholder="Imię, nazwisko, miejscowość, rok…" data-indeks="szukaj-indeks.json" autofocus>
+    </form>
+  </div>
+  <p class="wyniki__info" id="wynikiInfo" aria-live="polite">Wczytywanie…</p>
+  <div id="wynikiLista"></div>
+</div>

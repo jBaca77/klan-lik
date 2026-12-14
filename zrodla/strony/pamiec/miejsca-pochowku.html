@@ -1,0 +1,263 @@
+<!--strona
+{
+ "tytul": "Miejsca Pochówku",
+ "opis": "",
+ "zrodlo": "pamiec/miejsca-pochowku.html",
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>"
+ ]
+}
+-->
+<style>
+.legacy{
+    --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6; 
+    --ink: #1e1a14; --ink-light: #3d3628; --sepia: #7a6548; 
+    --sepia-light: #b09a7e; --sepia-pale: #e8ddd0; --gold: #9b7d4a; 
+    --gold-light: #c8a96e; --green-dark: #2c3e2d; --line: rgba(122, 101, 72, 0.2); 
+  }
+.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+.legacy{ scroll-behavior: smooth; }
+.legacy{ font-family: "Jost", sans-serif; font-weight: 300; background-color: var(--warm-white); color: var(--ink); line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.legacy nav{ background-color: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 30px rgba(0,0,0,.4); }
+.legacy .nav-inner{ max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; }
+.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.3rem; letter-spacing: 3px; font-weight: 400; }
+.legacy .btn-back{ font-family: "Jost", sans-serif; color: var(--gold-light); text-decoration: none; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; transition: 0.3s; display: flex; align-items: center; gap: 8px; }
+.legacy .btn-back:hover{ color: var(--cream); }
+.legacy main{ max-width: 1200px; margin: 0 auto; padding: 60px 24px 100px; }
+.legacy .s-label{ font-size: .7rem; letter-spacing: .4em; text-transform: uppercase; color: var(--sepia-light); margin-bottom: 12px; display: block; text-align: center; }
+.legacy .s-title{ font-family: "Cormorant Garamond", serif; font-size: clamp(2.5rem, 6vw, 3.5rem); margin-bottom: 10px; color: var(--ink); text-align: center; font-weight: 300; line-height: 1.1; }
+.legacy .s-line{ width: 50px; height: 1.5px; background: var(--gold); margin: 0 auto 45px; }
+.legacy .map-layout{ display: flex; gap: 30px; align-items: flex-start; }
+.legacy .map-column{ flex: 3; min-width: 0; }
+.legacy .sidebar-column{ flex: 1; height: 550px; overflow-y: auto; background: var(--parchment); padding: 10px; border: 1px solid var(--sepia-pale); }
+.legacy .sidebar-column::-webkit-scrollbar{ width: 4px; }
+.legacy .sidebar-column::-webkit-scrollbar-thumb{ background: var(--sepia); border-radius: 2px; }
+.legacy #map{ 
+    height: 550px; width: 100%; border: 1px solid var(--sepia-pale); border-radius: 2px; margin-bottom: 20px; 
+    filter: sepia(10%) contrast(98%) brightness(98%); 
+    box-shadow: 0 15px 45px rgba(0,0,0,0.05); 
+    z-index: 1; 
+  }
+.legacy .geo-grid{ display: grid; grid-template-columns: 1fr; gap: 8px; }
+.legacy .geo-box{ 
+    background: #fff; border: 1px solid var(--sepia-pale); padding: 6px 10px; 
+    position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 2px;
+    transition: all 0.3s;
+  }
+.legacy .geo-box:hover{ border-color: var(--gold); transform: translateX(5px); }
+.legacy .ribbon{ 
+    position: absolute; top: 0; right: 15px; width: 14px; height: 28px; 
+    background: var(--gold); z-index: 2; 
+  }
+.legacy .ribbon::after{ 
+    content: ""; position: absolute; bottom: 0; left: 0; width: 0; height: 0; 
+    border-left: 7px solid transparent; border-right: 7px solid transparent; border-bottom: 5px solid #fff; 
+  }
+.legacy .box-title{ font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 0.9rem; color: var(--ink); padding-right: 25px; line-height: 1.2; }
+.legacy .box-rod{ font-family: "Jost", sans-serif; font-size: 0.55rem; color: var(--sepia); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; margin-top: 4px; }
+.legacy .box-actions{ display: flex; justify-content: space-between; align-items: center; margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--line); }
+.legacy .btn-locate{ font-size: 0.6rem; color: var(--sepia); cursor: pointer; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; transition: 0.3s; }
+.legacy .btn-locate:hover{ color: var(--gold); }
+.legacy .btn-more{ font-size: 0.6rem; background: var(--ink); color: var(--cream); padding: 3px 10px; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; border-radius: 1px; transition: 0.3s; }
+.legacy .btn-more:hover{ background: var(--gold); }
+.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.85rem; letter-spacing: 1px; margin-top: 80px; }
+@media (max-width: 900px) {.legacy main{ padding: 40px 24px 60px; }
+.legacy .map-layout{ flex-direction: column; }
+.legacy .map-column{ width: 100%; }
+.legacy .sidebar-column{ height: 400px; width: 100%; }
+.legacy #map{ height: 400px; }}
+</style>
+<main>
+<span class="s-label">Pielęgnując Pamięć</span>
+<h2 class="s-title">Miejsca Pochówku</h2>
+<div class="s-line"></div>
+<div class="map-layout">
+<div class="map-column">
+<div id="map"></div>
+</div>
+<div class="sidebar-column">
+<div class="geo-grid" id="geoGrid"></div>
+</div>
+</div>
+</main>
+<script src="{{ROOT}}assets/vendor/leaflet/leaflet.js"></script>
+<script> 
+  const gData = [
+    { id: 1, p: "Antoni, Albina i Zofa z Włodków Antoniowa Kraińscy", l: "Katowice", c: [50.238836, 19.014169] },
+    { id: 2, p: "Amalia z Schützów Gołębiewska", l: "Lwów", c: [49.832605, 24.056187] },
+    { id: 3, p: "Feliks Domański", l: "Ubinie", c: [49.927123, 24.424722] },
+    { id: 4, p: "Feliks Paweł Hilary Domański", l: "Piotrków Trybunalski", c: [51.414133, 19.693865] },
+    { id: 5, p: "Jan Alojzy Gołębski", l: "Lwów", c: [49.832605, 24.056187] },
+    { id: 6, p: "Kazimierz, Anna i Teofil Ładomirscy", l: "Krzywcze", c: [50.0754, 19.9558] },
+    { id: 7, p: "Ludwik Zakrzewski", l: "Dąbrowa Tarnowska", c: [50.171909, 20.993973] },
+    { id: 8, p: "Leonnard Adolf Ładomirski", l: "Kozłów k/Tarnopola", c: [51.1168, 17.0592] },
+    { id: 9, p: "Ludmiła z Zakrzewskich Wiszniewska", l: "Point-Claire", c: [45.443479, -73.836034] },
+    { id: 10, p: "Leopold Wiszniewski", l: "Żytomierz", c: [50.266593, 28.633534] },
+    { id: 11, p: "Maciej i Rafaela z Malczewskich Gołaszewscy", l: "Podstolice", c: [49.391182, 24.789788] },
+    { id: 12, p: "Tytus i Anna z Węgleńskich Trzecieskich", l: "Jedlicz", c: [49.715591, 21.639887] },
+    { id: 13, p: "Teofilia Józefa z Gołaszewskich Krobicka", l: "Kołomyja", c: [49.4385, 20.7162] },
+    { id: 14, p: "Walenty Konstaty Brutus i Emeryk Stanisław Ładomiski", l: "Markowce", c: [48.830704, 24.815289] },
+    { id: 15, p: "Władysław Marian Walenty i Stanisław Kraiński", l: "Dydnia", c: [49.683153, 22.173459] },
+    { id: 16, p: "grobowiec rodziny Krobickich", l: "Kraków", c: [49.7765, 22.7845] },
+    { id: 17, p: "grobowiec rodziny Fedorowiczów", l: "Laski", c: [52.299464, 20.836395] },
+    { id: 18, p: "grobowiec rodziny Domańskich", l: "Warszawa", c: [52.252565, 20.977947] },
+    { id: 19, p: "grobowiec rodziny Kraińskich", l: "Wyszatyce", c: [49.841679, 22.889653] },
+    { id: 20, p: "grobowiec rodziny Onyszkiewiczów", l: "Zakopane", c: [49.301683, 19.952873] },
+    { id: 21, p: "grobowiec Trzecieskich i Kraińskich", l: "Lwów", c: [49.832605, 24.056187] },
+    { id: 22, p: "grobowiec Zdańskich", l: "Lwów", c: [49.832605, 24.056187] }, 
+    { id: 23, p: "grobowiec rodziny Wąsowskich", l: "Nowy Sącz", c: [49.617184, 20.705146] },
+    { id: 24, p: "grobowiec rodziny Węgleńskich i Morawieckich", l: "Pawłów", c: [51.141377, 23.211578] },
+    { id: 25, p: "grobowiec rodziny Włodków", l: "Podstolice", c: [49.958369, 19.988736] },
+    { id: 26, p: "kaplica grobowa Sulima Włodków z Dąbrowicy", l: "Niegowici", c: [49.940033, 20.239058] },
+    { id: 27, p: "krypta z trumnami zmarłych z rodziny Götz-Okocimskich", l: "Okocim", c: [49.948805, 20.602759] },
+    { id: 28, p: "krypta s.Marii Anieli (Jadwiga Kraińska)", l: "Szymanów", c: [52.163478, 20.380888] },
+    { id: 29, p: "Gołębski, Szczerba, Gruszecki", l: "Bytom", c: [50.354185, 18.918094] },
+    { id: 30, p: "Ładomirski", l: "Canberra", c: [-35.217088, 149.134745] },
+    { id: 31, p: "Domański, Gawliński", l: "Chorzelów", c: [50.332339, 21.442899] },
+    { id: 32, p: "Domański, Kopacz", l: "Chorzelów", c: [50.332267, 21.443100] },
+    { id: 33, p: "Zakrzewski", l: "Dąbrowa Tarnowska", c: [50.171915, 20.993961] },
+    { id: 34, p: "Kraiński", l: "Dydnia", c: [49.683365, 22.174740] },
+    { id: 35, p: "Ładomirski", l: "Jarosław", c: [50.011304, 22.703354] },
+    { id: 36, p: "Trzecieski", l: "Jedlicze", c: [49.715593, 21.639709] },
+    { id: 37, p: "Kraiński", l: "Katowice", c: [50.224525, 18.960541] },
+    { id: 38, p: "Ładomirski, Trąbczyński", l: "Kiełpin", c: [52.353275, 20.874258] },
+    { id: 39, p: "Krobicki, Gołaszewski", l: "Kołomyja", c: [48.526716, 25.051206] },
+    { id: 40, p: "Ładomirski", l: "Kozłów", c: [49.560873, 25.340557] },
+    { id: 41, p: "Gołębski, Siemaszko, Gumiński", l: "Kraków", c: [50.099313, 19.984136] },
+    { id: 42, p: "Kraiński, Czartoryski, Mączyński, Bezrąk", l: "Kraków", c: [50.052259, 19.903078] },
+    { id: 43, p: "Krobicki, Nowotny", l: "Kraków", c: [50.073855, 19.954818] },
+    { id: 44, p: "Ładomirski, Jurczyński, Romer", l: "Kraków", c: [50.074801, 19.955626] },
+    { id: 45, p: "Ładomirski", l: "Krzywcze", c: [48.700006, 26.098249] },
+    { id: 46, p: "Fedorowicz", l: "Laski", c: [52.298711, 20.836329] },
+    { id: 47, p: "Kozłowski Zaremba", l: "Lipa", c: [49.699079, 22.378587] },
+    { id: 48, p: "Gołębski, Bogdanowicz", l: "Lwów", c: [49.833797, 24.052265] },
+    { id: 49, p: "Gołębski", l: "Lwów", c: [49.833733, 24.052421] },
+    { id: 50, p: "Trzecieski, Kraiński, Tyszkiewicz", l: "Lwów", c: [49.833633, 24.052421] },
+    { id: 51, p: "Gołaszewski, Zdański", l: "Lwów", c: [49.833697, 24.052265] },
+    { id: 52, p: "Ładomirski", l: "Markowce", c: [48.830740, 24.815650] },
+    { id: 53, p: "Krobicki i inni", l: "Montreal", c: [45.504192, -73.608785] },
+    { id: 54, p: "Włodek", l: "Niegowić", c: [49.940045, 20.239039] },
+    { id: 55, p: "Wiszniewski, Wąsowski", l: "Nowy Sącz", c: [49.617689, 20.703546] },
+    { id: 56, p: "Götz-Okocimski", l: "Okocim", c: [49.948777, 20.602787] },
+    { id: 57, p: "Węgleński, Radwański, Moraczewski", l: "Pawłów", c: [51.141163, 23.212249] },
+    { id: 58, p: "Krobicki", l: "Piaseczno", c: [52.083392, 21.041709] },
+    { id: 59, p: "Domański", l: "Piotrków Tryb.", c: [51.413742, 19.693527] },
+    { id: 60, p: "Włodek", l: "Podstolice", c: [49.958359, 19.989157] },
+    { id: 61, p: "Gołaszewski, Malczewski", l: "Podwysokie", c: [49.394574, 24.790652] },
+    { id: 62, p: "Wiszniewski", l: "Pointe-Claire k/Montrealu", c: [45.443735, -73.836705] },
+    { id: 63, p: "Ładomirski, Kozłowski", l: "Poznań", c: [52.448193, 16.915544] },
+    { id: 64, p: "Ładomirski, Teleżyński, Spychała i inne", l: "Poznań", c: [52.389438, 16.826642] },
+    { id: 65, p: "Ładomirski, Komarnicki", l: "Przeworsk", c: [50.061427, 22.496099] },
+    { id: 66, p: "Ładomirski, Nagórzański", l: "Rzeszów", c: [50.042889, 22.043209] },
+    { id: 67, p: "Tyszkiewicz", l: "Sopot", c: [54.449350, 18.547155] },
+    { id: 68, p: "Kraiński", l: "Szymanów", c: [52.163557, 20.380982] },
+    { id: 69, p: "Domański", l: "Ubinie", c: [49.928126, 24.425789] },
+    { id: 70, p: "Domański, Krechowiecki", l: "Warszawa", c: [52.252583, 20.977948] },
+    { id: 71, p: "Ładomirski, Jurczyński", l: "Warszawa", c: [52.257191, 20.951755] },
+    { id: 72, p: "Ładomirski, Nagórzański i inne", l: "Wietrzychowice", c: [50.194838, 20.755883] },
+    { id: 73, p: "Kraiński", l: "Wyszatyce", c: [49.841733, 22.889854] },
+    { id: 74, p: "Wiśniewski, Onyszkiewicz i inne", l: "Zakopane", c: [49.301696, 19.952858] },
+    { id: 75, p: "Krobicki", l: "Złotów", c: [53.358750, 17.034917] },
+    { id: 76, p: "Wiszniewski", l: "Żytomierz", c: [50.266575, 28.633481] }
+  ];
+
+  const initialCenter = [52.0, 19.0];
+  const initialZoom = window.innerWidth <= 900 ? 5 : 6;
+  
+  // 1. Inicjalizacja z wyłączonym wbudowanym, skokowym zoomem z rolki myszy
+  const map = L.map('map', { 
+    center: initialCenter, 
+    zoom: initialZoom,
+    zoomSnap: 0,             // Konieczne, by mapa przyjmowała wartości ułamkowe
+    scrollWheelZoom: false   // Wyłączamy problematyczny wbudowany system
+  }); 
+  
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap' }).addTo(map); 
+
+  // =========================================================================
+  // WŁASNY SILNIK CIĄGŁEGO I PŁYNNEGO ZOOMA (idealny dla Gładzików i Kółka)
+  // =========================================================================
+  let targetZoom = initialZoom;
+  let mousePoint = map.getCenter();
+
+  // Śledzimy pozycję kursora, by zbliżać tam, gdzie użytkownik celuje
+  map.on('mousemove', function(e) {
+    mousePoint = e.latlng;
+  });
+
+  // Utrzymujemy synchronizację zooma, kiedy użytkownik kliknie "Namierz"
+  // lub użyje przycisków mapy (+ / -)
+  map.on('zoom', function() {
+    targetZoom = map.getZoom();
+  });
+
+  const mapDiv = document.getElementById('map');
+  mapDiv.addEventListener('wheel', function(e) {
+    e.preventDefault(); // Zatrzymuje przewijanie całej strony www
+    
+    if (!mousePoint) return;
+    
+    // Ustawiamy bardzo precyzyjną czułość.
+    // Gładzik wysyła bardzo małe deltaY (np. 3), kółko myszy duże (np. 100)
+    const sensitivity = 0.01; 
+    
+    targetZoom -= e.deltaY * sensitivity;
+    
+    // Ograniczenia oddalenia i przybliżenia, żeby nie uciec w kosmos
+    const minZ = 3;
+    const maxZ = 18;
+    targetZoom = Math.max(minZ, Math.min(maxZ, targetZoom));
+    
+    // Aplikujemy docelowy zoom bez korzystania z szarpiącej animacji klatkowej
+    map.setZoomAround(mousePoint, targetZoom, { animate: false });
+  }, { passive: false });
+  // =========================================================================
+
+  const markerMap = {}; 
+  const grid = document.getElementById('geoGrid'); 
+
+  function init() { 
+    gData.forEach(g => { 
+      const marker = L.circleMarker(g.c, { 
+        radius: 8, fillColor: "#9b7d4a", color: "#fff", weight: 2, fillOpacity: 0.9 
+      }).addTo(map).bindPopup(`<strong>${g.p}</strong><br>${g.l}`); 
+        
+      markerMap[g.id] = marker; 
+
+      grid.innerHTML += ` 
+        <div class="geo-box"> 
+          <div class="ribbon"></div> 
+          <div class="box-title" title="${g.p}">${g.p}</div> 
+          <div class="box-rod">${g.l}</div>
+          <div class="box-actions"> 
+            <span class="btn-locate" onclick="highlightMarker(${g.id})">Namierz</span> 
+            <a href="grob${g.id}.html" class="btn-more">Więcej</a> 
+          </div> 
+        </div>`; 
+    }); 
+
+    setTimeout(() => { map.invalidateSize(); }, 300);
+  } 
+
+  function highlightMarker(id) { 
+    const m = markerMap[id]; 
+    if (!m) return; 
+    map.flyTo(m.getLatLng(), 14, { duration: 1.0 }); 
+    m.openPopup(); 
+    
+    // Przewijanie do mapy na urządzeniach mobilnych
+    if (window.innerWidth <= 900) {
+      document.getElementById('map').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  } 
+
+  window.addEventListener('resize', () => { 
+    map.invalidateSize(); 
+  });
+
+  window.addEventListener('load', () => {
+    map.invalidateSize();
+  });
+
+  init(); 
+</script>

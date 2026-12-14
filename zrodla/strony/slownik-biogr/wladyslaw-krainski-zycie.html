@@ -1,0 +1,180 @@
+<!--strona
+{
+ "tytul": "Władysław Marian Kraiński - Biografia",
+ "opis": "",
+ "zrodlo": "slownik-biogr/wladyslaw-krainski-zycie.html",
+ "head": []
+}
+-->
+<style>
+.legacy{
+            --cream: #f8f4ee; 
+            --parchment: #ede8df; 
+            --warm-white: #fdfaf6;
+            --ink: #1e1a14; 
+            --ink-light: #3d3628;
+            --sepia: #7a6548; 
+            --sepia-light: #b09a7e; 
+            --sepia-pale: #e8ddd0;
+            --gold: #9b7d4a; 
+            --gold-light: #c8a96e; 
+            --green-dark: #2c3e2d;
+            --line: rgba(122, 101, 72, 0.2);
+        }
+.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+.legacy{ font-family: "Jost", sans-serif; background-color: var(--warm-white); color: var(--ink); line-height: 1.8; }
+.legacy nav{ background-color: var(--ink); padding: 16px 24px; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid var(--gold); }
+.legacy .nav-inner{ max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.2rem; letter-spacing: 2px; }
+.legacy .back-link{ color: var(--cream); text-decoration: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; }
+.legacy .back-link:hover{ color: var(--gold-light); }
+.legacy .article-header{ max-width: 900px; margin: 80px auto 40px; padding: 0 24px; text-align: center; }
+.legacy .meta-top{ font-size: 0.8rem; text-transform: uppercase; letter-spacing: 4px; color: var(--sepia); margin-bottom: 15px; display: block; }
+.legacy h1{ font-family: "Cormorant Garamond", serif; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 15px; letter-spacing: 1px; color: var(--ink); }
+.legacy .dates{ font-family: "Cormorant Garamond", serif; font-size: 1.8rem; color: var(--gold); font-style: italic; position: relative; display: inline-block; padding: 0 40px; }
+.legacy .dates::before, .legacy .dates::after{ content: ""; position: absolute; top: 50%; width: 30px; height: 1px; background: var(--gold-light); }
+.legacy .dates::before{ left: 0; }
+.legacy .dates::after{ right: 0; }
+.legacy .content-container{ max-width: 850px; margin: 0 auto; padding: 0 24px; }
+.legacy .life-stage{ margin-bottom: 60px; position: relative; }
+.legacy .life-stage p{ margin-bottom: 25px; text-align: justify; font-size: 1.1rem; color: #333; }
+.legacy .life-stage p:first-of-type::first-letter{
+            float: left; font-family: "Cormorant Garamond", serif;
+            font-size: 4.5rem; line-height: 0.8; padding: 8px 12px 4px 0;
+            color: var(--gold); font-weight: 300;
+        }
+.legacy .section-tag{ font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; color: var(--gold); display: block; margin-bottom: 10px; font-weight: 500; }
+.legacy .family-box{
+            background: var(--parchment);
+            padding: 40px;
+            border: 1px solid var(--line);
+            margin: 60px 0;
+        }
+.legacy .family-box h3{ font-family: "Cormorant Garamond", serif; font-size: 1.6rem; margin-bottom: 20px; color: var(--ink); border-bottom: 1px solid var(--gold-light); display: inline-block; }
+.legacy .family-list{ list-style: none; font-size: 1.05rem; }
+.legacy .family-list li{ margin-bottom: 10px; }
+.legacy .family-note{ font-size: 0.85rem; font-style: italic; color: var(--sepia); margin-top: 20px; border-top: 1px solid var(--line); padding-top: 10px; line-height: 1.6; }
+.legacy .media-section{ max-width: 1000px; margin: 100px auto; padding: 0 24px; border-top: 1px solid var(--line); padding-top: 60px; }
+.legacy .media-title{ font-family: "Cormorant Garamond", serif; font-size: 2.2rem; text-align: center; margin-bottom: 40px; color: var(--ink); }
+.legacy .photo-grid{ display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
+.legacy .photo-card{ position: relative; overflow: hidden; background: #fff; padding: 10px; border: 1px solid var(--line); transition: 0.4s; cursor: pointer; }
+.legacy .photo-card img{ width: 100%; height: 100%; aspect-ratio: 1/1; object-fit: cover; filter: grayscale(50%); transition: 0.5s; }
+.legacy .photo-card:hover{ transform: translateY(-10px); border-color: var(--gold); }
+.legacy .photo-card:hover img{ filter: grayscale(0%); }
+.legacy .sources-section{ max-width: 850px; margin: 80px auto; padding: 40px; background: #fff; border: 1px solid var(--line); }
+.legacy .sources-section h3{ font-family: "Cormorant Garamond", serif; font-size: 1.4rem; margin-bottom: 20px; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; }
+.legacy .sources-list{ list-style: none; }
+.legacy .sources-list li{ font-size: 0.9rem; margin-bottom: 12px; padding-left: 25px; position: relative; color: var(--sepia); line-height: 1.5; }
+.legacy .sources-list li::before{ content: "•"; position: absolute; left: 0; color: var(--gold); font-size: 1.5rem; top: -5px; }
+.legacy .sub-pagination{ max-width: 900px; margin: 40px auto 100px; padding: 40px 24px; border-top: 1px solid var(--line); display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+.legacy .sub-btn{ text-decoration: none; color: var(--sepia); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 2px; padding: 12px 24px; border: 1px solid var(--line); transition: 0.3s; background: white; }
+.legacy .sub-btn:hover{ border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+.legacy .pictogram-link{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            vertical-align: middle;
+            margin: 0 4px;
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            background: var(--cream);
+            border: 1px solid var(--sepia-pale);
+            border-radius: 4px;
+            padding: 4px;
+        }
+.legacy .pictogram-link:hover{
+            border-color: var(--gold);
+            background: var(--warm-white);
+            transform: translateY(-2px);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            color: var(--gold-light);
+        }
+.legacy .pictogram-link svg{
+            width: 14px;
+            height: 14px;
+        }
+.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase; }
+@media (max-width: 600px) {.legacy .photo-grid{ grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.legacy .article-header{ margin-top: 40px; }
+.legacy .family-box{ padding: 25px; }}
+</style>
+<article>
+<header class="article-header">
+<span class="meta-top">Prawnik • Poseł • Prezes TKZ</span>
+<h1>Władysław Marian Walenty Kraiński</h1>
+<div class="dates">1841 – 1926</div>
+</header>
+<div class="content-container">
+<section class="life-stage">
+<span class="section-tag">Początki i Edukacja</span>
+<p>Prawnik, poseł, prezes Towarzystwa Kredytowego Ziemskiego (TKZ). Urodził się 15 sierpnia 1841r. w Sakowej Woli <a class="pictogram-link" href="../archiwum/archiwum.html?doc=kraarch3" title="Zobacz dokument powiązany"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" x2="8" y1="13" y2="13"></line><line x1="16" x2="8" y1="17" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg></a> w pow. sanockim jako jedyny syn (pogrobowiec) Władysława Jerzego Wojciecha, urzędnika gubernialnego we Lwowie, współwłaściciela Hermanowic i Wyszatyc, i Anieli z Wiktorów, właścicielki Niebocka w pow. brzozowskim, która wnet poślubiła brata zmarłego męża, Eugeniusza Feliksa Walentego Kraińskiego. Do szkół średnich uczęszczał w Przemyślu, następnie ukończył studia prawnicze na Uniwersytecie we Lwowie, uzyskując w r. 1864 doktorat obojga praw.</p>
+<p>Dzięki pomocy i opiece stryja Eustachego Maurycego Walentego Kraińskiego, którego był sukcesorem, wyjechał do Paryża, gdzie na Sorbonie kształcił się w kierunku ekonomicznym, pracując jednocześnie w tamtejszych bankach (w tym przez rok w Londynie). W r. 1869 wrócił do Lwowa i objął tam stanowisko wicedyrektora filii Anglobanku, w l. 1870-73 pracował jako dyrektor banku w Paryżu.</p>
+</section>
+<section class="life-stage">
+<span class="section-tag">Gospodarstwo i Rodzina</span>
+<p>Do kraju powrócił w r. 1873 i objąwszy majątek matki w Niebocku, ożenił się z Marią Trzecieską, córką Tytusa, pioniera przemysłu naftowego w Krośnieńskim, właścicielką Miejsca <a class="pictogram-link" href="../slownik-geo/geografia.html" title="Przejdź do: Miejsce"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></a> i Lubatówki w pow. krośnieńskim. Kraińscy zamieszkali w Miejscu, gdzie Władysław prowadził wzorowo gospodarstwo rolne, biorąc również udział w pracach wydziału powiatowego w Krośnie.</p>
+<p>W r. 1877 wraz z rodziną przeniósł się do Wyszatyc w pow. Przemyskim, majątku stryja Maurycego, który wycofawszy się z życia politycznego, oddał posiadłość bratankowi, zastrzegając sobie dożywocie.</p>
+</section>
+<section class="life-stage">
+<span class="section-tag">Działalność Publiczna i Polityczna</span>
+<p>Gospodarując w Wyszatycach, rozwinął ożywioną działalność publiczną: był członkiem rady powiatowej i wydziału powiatowego w Przemyślu, prezesem Tow. Zaliczkowego i członkiem Oddziału Galicyjskiego Tow. Gospodarskiego w Przemyślu, zasiadał w radach nadzorczych Banku Krajowego we Lwowie i Tow. Wzajemnych Ubezpieczeń w Krakowie.</p>
+<p>W r. 1891 wybrany został posłem do parlamentu wiedeńskiego w kadencji 1892-97 z kurii wielkiej własności w okręgu Przemyśl-Jarosław; na terenie Rady Państwa, jak i w Kole Polskim zajmował pozycje „ultramontańskiego szlachcica”, szukał też związków z klerykałami niemieckimi (z V. Fuchsem). W latach 1900-13 był posłem do Sejmu Krajowego we Lwowie z okręgu przemyskiego i lwowskiego, w r. 1904 został mianowany dożywotnim członkiem austriackiej Izby Panów, a w r. 1912 tajnym radcą.</p>
+</section>
+<section class="life-stage">
+<span class="section-tag">Prezesura i Ostatnie Lata</span>
+<p>Główną wszakże domeną działalności Władysława była prezesura TKZ we Lwowie, którą sprawował przez 20 lat (1897-1917), zabiegając m. in. o korzystną lokatę funduszu rezerwowego, zakup parcel, budowę gmachu TKZ itp. Do końca 1919 r. mieszkał we Lwowie, w r. 1920 przeniósł się do Niebocka, gdzie zmarł 2 grudnia 1926 r. i pochowany został na cmentarzu w Dydni.</p>
+</section>
+<section class="family-box">
+<h3>Rodzina</h3>
+<ul class="family-list">
+<li><strong>Małżonka:</strong> Maria z Trzecieskich Kraińska</li>
+<li><strong>Córki:</strong> Anna (Ładomirska), Zofia (Fedorowiczowa), Teresa (Wiszniewska), Jadwiga (siostra Aniela), Aniela, Maria.</li>
+<li><strong>Synowie:</strong> Antoni, Władysław, Stanisław.</li>
+</ul>
+<p class="family-note">* W drzewie genealogicznym sporządzonym przez Antoniego Kraińskiego występuje pod imionami Władysław Maurycy Walenty, w innych źródłach zaś pod imionami Władysław Marjan Walenty (np. w "Herbarzu Polskim" Bonieckiego <a class="pictogram-link" href="pdfy/Krainscy_u_Bonieckiego.pdf" rel="noopener" target="_blank" title="Zobacz PDF: Herbarz Polski"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M9 15v-6h2.5a1.5 1.5 0 0 1 0 3H9"></path></svg></a> i w prasowym ogłoszeniu o zaginięciu jego polisy na życie <a class="pictogram-link" href="pdfy/zaginiona_polisa_W_Krainskiego.pdf" rel="noopener" target="_blank" title="Zobacz PDF: Zaginiona polisa na życie"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M9 15v-6h2.5a1.5 1.5 0 0 1 0 3H9"></path></svg></a>).</p>
+</section>
+</div>
+<section class="media-section">
+<h2 class="media-title">Archiwum Fotograficzne</h2>
+<div class="photo-grid">
+<div class="photo-card"><img alt="Portret" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Portret+Władysława'" src="img/wk_portret_1.jpg"/></div>
+<div class="photo-card"><img alt="Wyszatyce" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Dwór+Wyszatyce'" src="img/wk_foto_2.jpg"/></div>
+<div class="photo-card"><img alt="Rodzina" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Rodzina+Kraińskich'" src="img/wk_foto_3.jpg"/></div>
+<div class="photo-card"><img alt="Lwów TKZ" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Gmach+TKZ+Lwów'" src="img/wk_foto_4.jpg"/></div>
+<div class="photo-card"><img alt="Dokumenty" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Dokumenty+archiwalne'" src="img/wk_foto_5.jpg"/></div>
+<div class="photo-card"><img alt="Foto 6" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Foto+6'" src="img/wk_foto_6.jpg"/></div>
+<div class="photo-card"><img alt="Foto 7" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Foto+7'" src="img/wk_foto_7.jpg"/></div>
+<div class="photo-card"><img alt="Foto 8" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Foto+8'" src="img/wk_foto_8.jpg"/></div>
+<div class="photo-card"><img alt="Foto 9" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Foto+9'" src="img/wk_foto_9.jpg"/></div>
+<div class="photo-card"><img alt="Nagrobek" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Cmentarz+w+Dydni'" src="img/wk_foto_10.jpg"/></div>
+</div>
+</section>
+<section class="sources-section">
+<h3>Wybrane źródła</h3>
+<ul class="sources-list">
+<li>"Polski Słownik Biograficzny", Tom XV, Wrocław 1970</li>
+<li>"Polscy członkowie austryackiej Izby Panów i członkowie Koła Polskiego w Wiedniu"</li>
+<li>Adam Boniecki, "Herbarz Polski"</li>
+<li>Archiwum rodzinne klanu Ładomirskich i Kraińskich</li>
+</ul>
+</section>
+<div class="sub-pagination">
+<a class="sub-btn" href="biografie.html">← Powrót do biografii</a>
+<a class="sub-btn" href="rodzina_krainscy.html">Rodzina Kraińskich</a>
+<a class="sub-btn" href="../slownik-geo/geografia.html">Majątek Wyszatyce</a>
+</div>
+</article>
+<script>
+    // Inicjalizacja bocznego menu (drawer) - dodane zgodnie z wytycznymi Systemu Designu
+    document.addEventListener('DOMContentLoaded', () => {
+        const drawerToggle = document.querySelector('.drawer-toggle');
+        const drawer = document.querySelector('.drawer');
+        
+        if(drawerToggle && drawer) {
+            drawerToggle.addEventListener('click', () => {
+                drawer.classList.toggle('active');
+            });
+        }
+    });
+</script>

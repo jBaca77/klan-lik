@@ -1,0 +1,61 @@
+{
+  "_opis": "Menu strony. Każdy dział ma nazwę i listę podstron. Adresy są liczone od głównego folderu strony. Po zmianie uruchom: python3 zbuduj.py",
+  "na_gorze": [
+    { "nazwa": "Strona Główna", "url": "index.html" },
+    { "nazwa": "Aktualności", "url": "aktualnosci.html" }
+  ],
+  "dzialy": [
+    { "nazwa": "Ród", "foldery": ["genealogia", "slownik-geo"], "strony": ["historia.html"], "linki": [
+      { "nazwa": "Historia Klanu", "url": "historia.html" },
+      { "nazwa": "Genealogia", "url": "genealogia/genealogia.html" },
+      { "nazwa": "Drzewo klanowe", "url": "genealogia/drzewo-klanowe.html" },
+      { "nazwa": "Drzewo Ładomirskich", "url": "genealogia/drzewo-ladomirskich.html" },
+      { "nazwa": "Drzewo Kraińskich", "url": "genealogia/drzewo-krainskich.html" },
+      { "podtytul": "Wywody przodków" },
+      { "nazwa": "Ładomirscy i Kraińscy", "url": "genealogia/ladomirscy-krainscy.html" },
+      { "nazwa": "Domańscy i Ładomirscy", "url": "genealogia/domanscy-ladomirscy.html" },
+      { "nazwa": "Gołębscy i Ładomirscy", "url": "genealogia/golebscy-ladomirscy.html" },
+      { "nazwa": "Krobiccy i Ładomirscy", "url": "genealogia/krobiccy-ladomirscy.html" },
+      { "nazwa": "Fedorowiczowie i Kraińscy", "url": "genealogia/fedorowiczowie-krainscy.html" },
+      { "nazwa": "Wiszniewscy i Kraińscy", "url": "genealogia/wiszniewscy-krainscy.html" },
+      { "nazwa": "Kraińscy i Włodkowie", "url": "genealogia/krainscy-wlodkowie.html" },
+      { "podtytul": "Miejsca" },
+      { "nazwa": "Geografia Rodowa", "url": "slownik-geo/geografia.html" }
+    ]},
+    { "nazwa": "Zjazdy", "foldery": ["zjazdy"], "linki": [
+      { "nazwa": "Kronika Zjazdów", "url": "zjazdy/zjazdy.html" },
+      { "nazwa": "XXIV Zjazd — Bocheniec 2026", "url": "zjazdy/zjazd24.html" },
+      { "nazwa": "XXIII Zjazd — Borowice 2024", "url": "zjazdy/zjazd23.html" },
+      { "nazwa": "I Zjazd — Modlin 1975", "url": "zjazdy/zjazd1.html" }
+    ]},
+    { "nazwa": "Biografie", "foldery": ["slownik-biogr"], "linki": [
+      { "nazwa": "Wszystkie biografie", "url": "slownik-biogr/biografie.html" },
+      { "podtytul": "ks. Tadeusz Fedorowicz" },
+      { "nazwa": "Życie", "url": "slownik-biogr/zycie.html" },
+      { "nazwa": "Nauki", "url": "slownik-biogr/naukiTF.html" },
+      { "nazwa": "Książki", "url": "slownik-biogr/ksiazkiTF.html" },
+      { "nazwa": "Błogosławieństwa", "url": "slownik-biogr/blogoslawienstwaTF.html" },
+      { "nazwa": "Na zjazdach", "url": "slownik-biogr/na-zjazdachTF.html" },
+      { "podtytul": "Biografie" },
+      { "nazwa": "Władysław Marian Kraiński", "url": "slownik-biogr/wladyslaw-krainski-zycie.html" },
+      { "nazwa": "Jadwiga Kraińska (s. Maria Aniela)", "url": "slownik-biogr/jadwiga-krainska-zycie.html" },
+      { "podtytul": "Monografie rodzin" },
+      { "nazwa": "Fedorowiczowie z Klebanówki i Kamionek", "url": "slownik-biogr/antoni-tom-1.html" },
+      { "nazwa": "Ładomirscy z Markowiec", "url": "slownik-biogr/antoni-tom-2.html" },
+      { "nazwa": "Wiszniewscy z Horyhlad i Dźwiniacza Dolnego", "url": "slownik-biogr/antoni-tom-3.html" }
+    ]},
+    { "nazwa": "Pamięć i Groby", "foldery": ["pamiec"], "linki": [
+      { "nazwa": "Pamięć", "url": "pamiec/pamiec.html" },
+      { "nazwa": "Oś czasu pamięci", "url": "pamiec/wspomnienie-zmarlych.html" },
+      { "nazwa": "Miejsca pochówku", "url": "pamiec/miejsca-pochowku.html" }
+    ]},
+    { "nazwa": "Archiwum", "foldery": ["archiwum", "biblioteka"], "linki": [
+      { "nazwa": "Archiwum Cyfrowe", "url": "archiwum/archiwum.html" },
+      { "nazwa": "Biblioteczka", "url": "biblioteka/biblioteczka.html" }
+    ]}
+  ],
+  "na_dole": [
+    { "nazwa": "Szukaj", "url": "szukaj.html" },
+    { "nazwa": "Kontakt", "url": "index.html#kontakt" }
+  ]
+}

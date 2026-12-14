@@ -1,0 +1,210 @@
+<!--strona
+{
+ "tytul": "Jak powstał Klan",
+ "opis": "",
+ "zrodlo": "historia.html",
+ "head": []
+}
+-->
+<style>
+.legacy{
+            --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
+            --ink: #1e1a14; --ink-light: #3d3628; --sepia: #7a6548;
+            --sepia-light: #b09a7e; --sepia-pale: #e8ddd0; --gold: #9b7d4a;
+            --gold-light: #c8a96e; --green-dark: #2c3e2d; --line: rgba(122, 101, 72, 0.2);
+        }
+.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+.legacy{ scroll-behavior: smooth; }
+.legacy{ font-family: "Jost", sans-serif; font-weight: 300; background-color: var(--warm-white); color: var(--ink); line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.legacy header{ background-color: var(--green-dark); color: var(--cream); text-align: center; padding: 75px 24px 70px; position: relative; overflow: hidden; }
+.legacy header::before{ content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px), repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px); pointer-events: none; }
+.legacy .header-ornament{ font-family: "Cormorant Garamond", serif; font-size: 13px; letter-spacing: .4em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 25px; display: block; position: relative; z-index: 1; }
+.legacy header h1{ font-family: "Cormorant Garamond", serif; font-weight: 300; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.1; margin-bottom: 20px; position: relative; z-index: 1; max-width: 900px; margin-left: auto; margin-right: auto; }
+.legacy .header-quote{ font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.2rem; color: rgba(248,244,238,.7); max-width: 650px; margin: 0 auto; position: relative; z-index: 1; line-height: 1.5; }
+.legacy nav{ background-color: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 30px rgba(0,0,0,.4); }
+.legacy .nav-inner{ max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; }
+.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.3rem; letter-spacing: 3px; font-weight: 400; }
+.legacy .menu-btn{ background: none; border: none; cursor: pointer; display: flex; flex-direction: column; gap: 6px; z-index: 1100; padding: 5px; }
+.legacy .menu-btn span{ display: block; width: 30px; height: 1.5px; background: var(--gold-light); transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.legacy .drawer{ 
+            position: fixed; top: 0; right: -340px; width: 340px; height: 100vh; 
+            background: var(--ink); z-index: 1050; padding: 50px 0; 
+            transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1); 
+            box-shadow: -15px 0 40px rgba(0,0,0,0.6); 
+            display: flex; flex-direction: column; overflow-y: auto;
+        }
+.legacy .drawer::-webkit-scrollbar{ width: 4px; }
+.legacy .drawer::-webkit-scrollbar-thumb{ background: var(--sepia); border-radius: 10px; }
+.legacy .drawer.open{ right: 0; }
+.legacy .drawer-header{ padding: 0 40px 35px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 25px; }
+.legacy .drawer-header span{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-transform: uppercase; letter-spacing: 4px; font-size: 0.7rem; display: block; margin-bottom: 8px; opacity: 0.8; }
+.legacy .drawer-header h2{ font-family: "Cormorant Garamond", serif; color: var(--cream); font-size: 1.8rem; font-weight: 300; letter-spacing: 1px; }
+.legacy .drawer-links{ list-style: none; padding: 0 25px; }
+.legacy .drawer-links li{ margin-bottom: 4px; }
+.legacy .drawer-links a{ 
+            color: rgba(248,244,238, 0.85); text-decoration: none; font-size: 0.85rem; 
+            text-transform: uppercase; letter-spacing: 2px; padding: 14px 25px; 
+            display: block; transition: all 0.3s; position: relative; border-radius: 2px;
+        }
+.legacy .drawer-links a::before{ content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 0; height: 50%; background: var(--gold); transition: 0.3s; }
+.legacy .drawer-links a:hover{ color: var(--gold-light); background: rgba(255,255,255,0.04); padding-left: 35px; }
+.legacy .drawer-links a:hover::before{ width: 3px; }
+.legacy .drawer-links a.active{ color: var(--gold-light) !important; background: rgba(255,255,255,0.1) !important; padding-left: 35px; font-weight: 500; }
+.legacy .drawer-links a.active::before{ width: 3px !important; }
+.legacy .drawer-footer{ margin-top: auto; padding: 40px; border-top: 1px solid rgba(255,255,255,0.05); }
+.legacy .drawer-footer p{ font-size: 0.6rem; color: var(--sepia-light); letter-spacing: 2px; text-transform: uppercase; opacity: 0.6; }
+.legacy .overlay{ position: fixed; inset: 0; background: rgba(10, 8, 6, 0.75); backdrop-filter: blur(6px); z-index: 1040; opacity: 0; pointer-events: none; transition: 0.4s; }
+.legacy .overlay.active{ opacity: 1; pointer-events: auto; }
+.legacy main{ max-width: 900px; margin: 0 auto; padding: 80px 24px 100px; }
+.legacy .story-section p{ font-family: "Jost", sans-serif; font-size: 1.1rem; color: var(--ink-light); text-align: justify; margin-bottom: 25px; line-height: 1.8; font-weight: 300; }
+.legacy .timeline{
+            position: relative;
+            margin: 40px 0 60px 20px;
+            padding-left: 45px;
+            border-left: 2px solid var(--gold);
+        }
+.legacy .timeline-item{
+            position: relative;
+            margin-bottom: 70px;
+        }
+.legacy .timeline-item:last-child{
+            margin-bottom: 0;
+        }
+.legacy .timeline-item::before{
+            content: "";
+            position: absolute;
+            left: -52px; 
+            top: 4px;
+            width: 12px;
+            height: 12px;
+            background-color: var(--gold);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px var(--warm-white), 0 0 0 6px var(--sepia-light);
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+.legacy .timeline-item:hover::before{
+            transform: scale(1.3);
+            background-color: var(--gold-light);
+            box-shadow: 0 0 0 4px var(--warm-white), 0 0 0 6px var(--gold);
+        }
+.legacy .s-label{ font-size: .75rem; letter-spacing: .4em; text-transform: uppercase; color: var(--sepia-light); margin-bottom: 10px; display: block; font-weight: 500;}
+.legacy .s-title{ font-family: "Cormorant Garamond", serif; font-size: clamp(2rem, 5vw, 2.6rem); margin-bottom: 25px; color: var(--ink); font-weight: 400; line-height: 1.1; }
+.legacy .image-container{ margin: 40px 0; text-align: center; background: var(--cream); padding: 25px; border: 1px solid var(--sepia-pale); transition: border-color 0.3s; }
+.legacy .image-container:hover{ border-color: var(--gold); }
+.legacy .image-container img{ max-width: 100%; height: auto; display: block; margin: 0 auto; box-shadow: 0 10px 40px rgba(0,0,0,0.08); }
+.legacy .img-label{ display: block; margin-top: 18px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; color: var(--sepia); font-weight: 500; }
+.legacy .author-note{ margin-top: 80px; padding-top: 35px; border-top: 1px solid var(--line); font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.25rem; color: var(--sepia); }
+.legacy .dictionary-box{ margin-top: 60px; padding: 45px; background: var(--parchment); border-left: 5px solid var(--gold); }
+.legacy .dictionary-box h3{ font-family: "Cormorant Garamond", serif; font-size: 1.4rem; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 3px; color: var(--ink); font-weight: 400; }
+.legacy .dictionary-content{ font-size: 1rem; color: var(--ink-light); line-height: 1.7; }
+.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.85rem; letter-spacing: 1px; }
+@media (max-width: 900px) {.legacy .drawer{ width: 100%; right: -100%; }
+.legacy main{ padding: 50px 24px; }
+.legacy .dictionary-box{ padding: 30px; }}
+@media (max-width: 600px) {.legacy .timeline{
+                margin-left: 5px;
+                padding-left: 25px;
+            }
+.legacy .timeline-item::before{
+                left: -32px; 
+            }}
+</style>
+<header>
+<span class="header-ornament">Geneza powstania</span>
+<h1>Jak nieformalnie powołano do życia Klan Ładomirskich i Kraińskich</h1>
+<p class="header-quote">„Rodzina to nie tylko krew. To duma z tych, którzy byli przed nami, i odpowiedzialność za tych, którzy przyjdą po nas.” — Aleksander Kamiński</p>
+</header>
+
+
+<main>
+<section class="story-section timeline">
+<div class="timeline-item">
+<span class="s-label">28 września 1974</span>
+<h2 class="s-title">Początek drogi</h2>
+<p>Była polska złota jesień, dzień 28 września roku 1974. W Wielichowie, w Wielkopolsce, na ślubnym kobiercu, w kościele pw. św. Marii Magdaleny, stanęli: Maria Ładomirska, panna lat 24 i Marek Szczepaniak, kawaler lat 26. Po zaślubinach Młodzi oraz zaproszeni goście udali się do Pałacu IUNGu. Tamże wieczorem odbyło się huczne wesele.</p>
+<div class="image-container">
+<img alt="Młoda Para Wielichowo 1974" loading="lazy" onerror="this.src='https://placehold.co/600x400?text=Młoda+Para+1974'" src="./img/historia/mloda_para_1974.jpg"/>
+<span class="img-label">Młoda para — Wielichowo 1974</span>
+</div>
+<p>Moi rodzice, Jerzy i Marta z Ładomirskich małżonkowie Niewęgłowscy o mały włos na powyższe uroczystości by nie dotarli, gdyż w tym samym dniu w Radochowie, w Kotlinie Kłodzkiej, wraz z dyrektorem Kombinatu Trzebieszowice Jerzym Janickim omawiali możliwość realizacji swojej idei budowy w Radochowie ośrodka hodowli pstrągów. Szczęśliwie jednak rozmowy zakończyły się na tyle wcześnie, aby możliwym stało się pokonanie 250 km dzielących południe Polski z Wielichowem i wzięcie przez nich udziału choćby w weselu.</p>
+</div>
+<div class="timeline-item">
+<span class="s-label">Jesień 1974</span>
+<h2 class="s-title">Dlaczego to istotne?</h2>
+<p>Otóż tak się złożyło, że ojciec mój, w rodzinie oraz wśród koleżeństwa po fachu rybackim zwany Jackiem, był świeżo po lekturze artykułu o zjazdach rodzinnych organizowanych przez cieszyński ród Guziurów, do którego to należał jego kolega ze studiów. To właśnie ta idea spotkań rodzinnych, na gruncie uprawionym dyskusjami prowadzonymi w trakcie organizacji ślubu oraz w czasie samego wesela, zaowocowała decyzją zorganizowania zjazdu rodziny Ładomirskich.</p>
+<p>Wieczoru owego nie tylko podjęto decyzję, ale także ukonstytuowano zespół organizacyjny oraz ustalono zasady finansowania. Zorganizowania pierwszego zjazdu podjął się wuj Tomasz Ładomirski zaś „skarbniczką” została praciotka Anna Ładomirska. Aby ułatwić krewnym odłożenie środków na opłaty zjazdowe praciotka Anna jako skarbniczka niebawem otworzyła subkonto, na które każdy członek rodziny mógł deponować wg uznania i w dowolnym czasie oszczędności, z których później pokrywał koszty swojego udziału w zjeździe.</p>
+</div>
+<div class="timeline-item">
+<span class="s-label">Wrzesień 1975</span>
+<h2 class="s-title">I Zjazd w Modlinie</h2>
+<p>Równo rok później tj. we wrześniu roku 1975 w Modlinie pod Warszawą decyzja doczekała się realizacji. Odbył się I Zjazd Rodziny Ładomirskich.</p>
+<div class="image-container">
+<img alt="Uczestnicy I Zjazdu" loading="lazy" onerror="this.src='https://placehold.co/800x400?text=I+Zjazd+w+Modlinie'" src="./img/zjazdy/zjazdi/foto_zjazdi_00.jpg"/>
+<span class="img-label">Uczestnicy I Zjazdu w Modlinie</span>
+</div>
+<p>Na pierwszy Zjazd przybyli potomkowie Zdzisława i Anny z Kraińskich małżonków Ładomirskich. Z odwiedzinami wpadł nań także z pobliskiej Warszawy, bratanek Anny z Kraińskich Ładomirskiej, prawuj Stanisław Kraiński. Wizyta ta, choć krótka okazała się być brzemienną w skutkach.</p>
+</div>
+<div class="timeline-item">
+<span class="s-label">Od 1980 roku</span>
+<h2 class="s-title">Narodziny Klanu</h2>
+<p>Gdy 5 lat później ruszyły prace nad organizacją drugiego zjazdu, ze strony potomków rodzeństwa Zdzisława Ładomirskiego oraz rodzeństwa Anny z Kraińskich Ładomirskiej padło pytanie – a my? My także jesteśmy przecież rodziną! Tak, więc Zjazd nr II odbył się już w rozszerzonym gronie tj. przybyli nań zarówno potomkowie Ładomirskich jak i Kraińskich. W ten też sposób nieformalnie narodził się Klan.</p>
+<p>Istniejące od lat więzy rodzinne zyskały zewnętrzną formę cyklicznych, zjazdów. Zjazdów, które okazały się mieć ogromne znaczenie dla podtrzymywania i konsolidacji tychże więzów. Dzięki nim, mimo upływającego czasu, pojawiania się kolejnych pokoleń oraz przeróżnych migracji członków rodziny po kraju i świecie potomkowie Zdzisława i Anny oraz ich krewni nie stracili z sobą kontaktu.</p>
+<p>Zjazdy od numeru III odbywają się co dwa lata, we wrześniu lub październiku.</p>
+<p>Przez te blisko już 40 lat Klan nie wypracował żadnej formalnej struktury, choć były do tego przymiarki. Spontaniczność, wsparta odrobiną zwyczajowego już nadzoru wuja Tomasza Ładomirskiego (pierwszego organizatora), okazuje się w zupełności wystarczającą a może i optymalną formułą jego funkcjonowania.</p>
+</div>
+</section>
+<div class="author-note">
+<p><strong>Hubert Niewęgłowski</strong>, Radochów 2012 r.</p>
+</div>
+<div class="dictionary-box">
+<h3>Słownik języka polskiego</h3>
+<div class="dictionary-content">
+<p><strong>KLAN</strong> - (1) związek osób oparty na pokrewieństwie bądź powinowactwie; (2) grupa osób popierających się, mających wspólne interesy, w jakiś sposób związanych ze sobą.</p>
+</div>
+</div>
+</main>
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const drawer = document.getElementById('drawer');
+    const overlay = document.getElementById('overlay');
+
+    function toggleSidebar() {
+        drawer.classList.toggle('open');
+        overlay.classList.toggle('active');
+        
+        const spans = menuBtn.querySelectorAll('span');
+        if(drawer.classList.contains('open')) {
+            spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+            spans[1].style.opacity = '0';
+            spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+        } else {
+            spans[0].style.transform = 'none';
+            spans[1].style.opacity = '1';
+            spans[2].style.transform = 'none';
+        }
+    }
+
+    menuBtn.addEventListener('click', toggleSidebar);
+    overlay.addEventListener('click', toggleSidebar);
+
+    // Podświetlanie aktualnej strony w menu (drawer)
+    function highlightCurrentPage() {
+        const currentPath = window.location.pathname;
+        let currentPage = currentPath.split("/").pop();
+        if (currentPage === "" || currentPage === "/") currentPage = "index.html";
+        
+        const links = document.querySelectorAll('#sidebarLinks a');
+        links.forEach(link => {
+            const linkHref = link.getAttribute('href');
+            link.classList.remove('active');
+            
+            if (!linkHref.startsWith('#')) {
+                if (linkHref.endsWith(currentPage) || (currentPage === "index.html" && linkHref === "index.html")) {
+                    link.classList.add('active');
+                }
+            }
+        });
+    }
+    
+    window.addEventListener('DOMContentLoaded', highlightCurrentPage);
+</script>

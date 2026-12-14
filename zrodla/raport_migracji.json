@@ -1,0 +1,234 @@
+{
+ "aktualnosci.html": [
+  "overlay",
+  "nav",
+  "drawer",
+  "footer"
+ ],
+ "historia.html": [
+  "overlay",
+  "nav",
+  "drawer",
+  "footer"
+ ],
+ "pamiec/miejsca-pochowku.html": [
+  "nav",
+  "footer"
+ ],
+ "pamiec/pamiec.html": [
+  "overlay",
+  "nav",
+  "drawer",
+  "footer"
+ ],
+ "pamiec/wspomnienie-zmarlych.html": [
+  "nav",
+  "footer"
+ ],
+ "slownik-biogr/naukiTF.html": [
+  "nav",
+  "footer"
+ ],
+ "slownik-biogr/antoni-tom-2.html": [
+  "nav",
+  "overlay"
+ ],
+ "slownik-biogr/na-zjazdachTF.html": [
+  "nav",
+  "footer"
+ ],
+ "slownik-biogr/wladyslaw-krainski-zycie.html": [
+  "nav",
+  "footer"
+ ],
+ "slownik-biogr/antoni-tom-1.html": [
+  "nav",
+  "overlay"
+ ],
+ "slownik-biogr/jadwiga-krainska-zycie.html": [
+  "nav",
+  "footer"
+ ],
+ "slownik-biogr/antoni-tom-3.html": [
+  "nav",
+  "overlay"
+ ],
+ "slownik-biogr/ksiazkiTF.html": [
+  "nav",
+  "footer"
+ ],
+ "slownik-biogr/biografie.html": [
+  "overlay",
+  "nav",
+  "drawer",
+  "footer"
+ ],
+ "slownik-biogr/blogoslawienstwaTF.html": [
+  "nav",
+  "footer"
+ ],
+ "slownik-biogr/zycie.html": [
+  "nav",
+  "footer"
+ ],
+ "archiwum/archiwum.html": [
+  "overlay",
+  "nav",
+  "drawer",
+  "footer"
+ ],
+ "genealogia/wiszniewscy-krainscy.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/golebscy-ladomirscy.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/genealogia.html": [
+  "overlay",
+  "nav",
+  "drawer",
+  "footer"
+ ],
+ "genealogia/krobiccy-ladomirscy.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/drzewo-krainskich.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/fedorowiczowie-krainscy.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/drzewo-ladomirskich.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/krainscy-wlodkowie.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/domanscy-ladomirscy.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/drzewo-klanowe.html": [
+  "nav",
+  "footer"
+ ],
+ "genealogia/ladomirscy-krainscy.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd1.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd21.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd22.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd2.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd12.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd14.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd13.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazdy.html": [
+  "overlay",
+  "nav",
+  "drawer",
+  "footer"
+ ],
+ "zjazdy/zjazd5.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd9.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd16.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd17.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd24.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd10.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd15.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd7.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd11.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd20.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd23.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd4.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd3.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd8.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd6.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd19.html": [
+  "nav",
+  "footer"
+ ],
+ "zjazdy/zjazd18.html": [
+  "nav",
+  "footer"
+ ],
+ "slownik-geo/geografia.html": [
+  "overlay",
+  "nav",
+  "drawer",
+  "footer"
+ ]
+}

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drzewo Kraińskich | Klan Ładomirskich i Kraińskich</title>
+<meta name="description" content="Tablice genealogiczne klanu Kraińskich. Poznaj historię i powiązania rodzinne (15 pokoleń).">
+<meta property="og:title" content="Drzewo Kraińskich | Klan Ładomirskich i Kraińskich">
+<meta property="og:description" content="Tablice genealogiczne klanu Kraińskich. Poznaj historię i powiązania rodzinne (15 pokoleń).">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2c3e2d">
+<link rel="stylesheet" href="../assets/css/styl.css">
+
+</head>
+<body class="strona-legacy">
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+<header class="naglowek">
+  <div class="belka">
+    <a href="../index.html" class="belka__logo">ARCHIWUM L&amp;K</a>
+    <div class="belka__akcje">
+      <a href="../szukaj.html" class="ikona-btn" aria-label="Szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></a>
+      <button type="button" class="menu-btn" data-menu-otworz aria-expanded="false" aria-controls="menuPanel" aria-label="Otwórz menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e1a14" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span class="napis">Menu</span></button>
+    </div>
+  </div>
+  <nav class="okruszki" aria-label="Okruszki"><ol><li><a href="../index.html">Strona główna</a></li><li><a href="../historia.html">Ród</a></li><li aria-current="page">Drzewo Kraińskich</li></ol></nav>
+</header>
+
+<div id="tresc" class="legacy">
+<style>
+.legacy{
+    --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
+    --ink: #1e1a14; --ink-light: #3d3628; --sepia: #7a6548;
+    --sepia-light: #b09a7e; --sepia-pale: #e8ddd0; --gold: #9b7d4a;
+    --gold-light: #c8a96e; --green-dark: #2c3e2d; --line: rgba(122, 101, 72, 0.2);
+  }
+.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+.legacy{ scroll-behavior: smooth; }
+.legacy{ 
+    font-family: "Jost", sans-serif; 
+    font-weight: 300; 
+    background-color: var(--warm-white); 
+    color: var(--ink); 
+    line-height: 1.7; 
+    overflow-x: hidden; 
+    -webkit-font-smoothing: antialiased; 
+  }
+.legacy a:focus-visible, .legacy button:focus-visible{ outline: 2px solid var(--gold); outline-offset: 4px; }
+.legacy nav{ 
+    background-color: var(--ink); 
+    padding: 16px 24px; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    border-bottom: 1px solid var(--gold); 
+  }
+.legacy .nav-inner{ 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+  }
+.legacy .nav-logo{ 
+    font-family: "Cormorant Garamond", serif; 
+    color: var(--gold-light); 
+    text-decoration: none; 
+    font-size: 1.3rem; 
+    letter-spacing: 3px; 
+    font-weight: 400; 
+  }
+.legacy .back-link{ 
+    color: var(--cream); 
+    text-decoration: none; 
+    font-size: 0.8rem; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    transition: color 0.3s; 
+  }
+.legacy .back-link:hover{ 
+    color: var(--gold-light); 
+  }
+.legacy .article-header{ 
+    max-width: 900px; 
+    margin: 60px auto 20px; 
+    text-align: center; 
+    padding: 0 24px;
+  }
+.legacy .meta-top{ 
+    font-size: 0.8rem; 
+    text-transform: uppercase; 
+    letter-spacing: 3px; 
+    color: var(--sepia); 
+    margin-bottom: 15px; 
+    display: block; 
+  }
+.legacy h1{ 
+    font-family: "Cormorant Garamond", serif; 
+    font-size: clamp(2.2rem, 5vw, 3.5rem); 
+    font-weight: 400; 
+    margin-bottom: 10px; 
+    color: var(--ink); 
+  }
+.legacy .s-line-main{ 
+    width: 50px; 
+    height: 1px; 
+    background: var(--gold-light); 
+    margin: 15px auto; 
+  }
+.legacy main{ max-width: 1200px; margin: 0 auto; padding: 20px 24px 80px; }
+.legacy .actions-wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+  }
+.legacy .btn-action{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+    cursor: pointer;
+    font-family: "Jost", sans-serif;
+    border: 1px solid var(--gold);
+  }
+.legacy .btn-pdf{
+    background-color: var(--gold);
+    color: var(--warm-white);
+    box-shadow: 0 4px 15px rgba(155, 125, 74, 0.2);
+  }
+.legacy .btn-pdf:hover, .legacy .btn-pdf:focus-visible{
+    background-color: var(--gold-light);
+    border-color: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(155, 125, 74, 0.3);
+  }
+.legacy .btn-outline{
+    background-color: transparent;
+    color: var(--gold);
+  }
+.legacy .btn-outline:hover, .legacy .btn-outline:focus-visible{
+    background-color: var(--gold);
+    color: var(--warm-white);
+    transform: translateY(-2px);
+  }
+.legacy .btn-outline.active{
+    background-color: var(--ink);
+    border-color: var(--ink);
+    color: var(--warm-white);
+  }
+.legacy .btn-action svg{
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+  }
+.legacy .tree-wrapper{
+    background: var(--cream);
+    border: 1px solid var(--sepia-pale);
+    padding: 24px;
+    border-radius: 4px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+    text-align: center;
+  }
+.legacy .zoom-container{
+    position: relative;
+    overflow: hidden;
+    display: block;
+    width: 100%;
+    cursor: default;
+    border-radius: 2px;
+    border: 1px solid var(--line);
+    background: var(--warm-white);
+  }
+.legacy .zoom-container.is-zooming{
+    cursor: crosshair;
+  }
+.legacy .tree-image{
+    width: 100%; 
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.15s ease-out; 
+    transform-origin: 50% 50%;
+  }
+.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.85rem; letter-spacing: 1px; margin-top: 100px; }
+@media (max-width: 900px) {.legacy main{ padding: 20px 24px 50px; }
+.legacy .tree-wrapper{ padding: 16px; }}
+@media (max-width: 480px) {.legacy .actions-wrapper{ flex-direction: column; gap: 10px; }
+.legacy .btn-action{ width: 100%; justify-content: center; text-align: center; font-size: 0.75rem; padding: 14px 20px; }
+.legacy .tree-wrapper{ padding: 10px; }}
+</style>
+<header class="article-header">
+<span class="meta-top">Tablice Genealogiczne</span>
+<h1>Drzewo Klanu Kraińskich</h1>
+<div class="s-line-main"></div>
+</header>
+<main>
+<section aria-labelledby="drzewo-tytul">
+<div class="actions-wrapper">
+<button aria-pressed="false" class="btn-action btn-outline" id="zoomToggleBtn">
+<svg id="zoomIcon" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zm.5-7H9v2H7v1h2v2h1v-2h2V9h-2z"></path>
+</svg>
+<span id="zoomText">Włącz przybliżanie</span>
+</button>
+<a class="btn-action btn-pdf" href="pdfy/drzewo_15_pok_Krainskich.pdf" rel="noopener" target="_blank">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"></path>
+</svg>
+        Pobierz PDF (15 Pokoleń)
+      </a>
+</div>
+<div class="tree-wrapper">
+<div class="zoom-container" id="zoomContainer">
+<img alt="Zeskanowane drzewo genealogiczne klanu Kraińskich" class="tree-image" id="treeImg" loading="lazy" src="../img/genealogia/drzewo_kr.jpg"/>
+</div>
+</div>
+</section>
+</main>
+
+
+</div>
+<footer class="stopka">
+  <p class="stopka__nazwa">Klan Ładomirskich i Kraińskich</p>
+  <p>© 1975 – 2026 · Pamięć | Tożsamość | Wspólnota</p>
+  <p style="margin-top:10px"><a href="mailto:klan@lik.info.pl">klan@lik.info.pl</a></p>
+</footer>
+
+<div class="zaslona" id="menuZaslona" aria-hidden="true"></div>
+<aside class="panel" id="menuPanel" aria-label="Menu rodowe" aria-hidden="true">
+  <div class="panel__gora">
+    <div><span>Nawigacja Archiwum</span><h2>Menu Rodowe</h2></div>
+    <button type="button" class="zamknij" data-menu-zamknij aria-label="Zamknij menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="panel__szukaj">
+    <form action="../szukaj.html" method="get" role="search">
+      <label class="sr" for="panelSzukaj">Szukaj w archiwum</label>
+      <input id="panelSzukaj" type="search" name="q" placeholder="Szukaj osoby, miejsca, roku…">
+    </form>
+  </div>
+  <nav class="panel__lista" aria-label="Menu główne">
+    <a href="../index.html">Strona Główna</a>
+    <a href="../aktualnosci.html">Aktualności</a>
+    <div class="dzial on"><button type="button" class="dzial__btn" aria-expanded="true" aria-controls="dzial0">Ród<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial0"><div><ul><li><a href="../historia.html">Historia Klanu</a></li><li><a href="../genealogia/genealogia.html">Genealogia</a></li><li><a href="../genealogia/drzewo-klanowe.html">Drzewo klanowe</a></li><li><a href="../genealogia/drzewo-ladomirskich.html">Drzewo Ładomirskich</a></li><li><a href="../genealogia/drzewo-krainskich.html" aria-current="page">Drzewo Kraińskich</a></li><li><span class="dzial__podtytul">Wywody przodków</span></li><li><a href="../genealogia/ladomirscy-krainscy.html">Ładomirscy i Kraińscy</a></li><li><a href="../genealogia/domanscy-ladomirscy.html">Domańscy i Ładomirscy</a></li><li><a href="../genealogia/golebscy-ladomirscy.html">Gołębscy i Ładomirscy</a></li><li><a href="../genealogia/krobiccy-ladomirscy.html">Krobiccy i Ładomirscy</a></li><li><a href="../genealogia/fedorowiczowie-krainscy.html">Fedorowiczowie i Kraińscy</a></li><li><a href="../genealogia/wiszniewscy-krainscy.html">Wiszniewscy i Kraińscy</a></li><li><a href="../genealogia/krainscy-wlodkowie.html">Kraińscy i Włodkowie</a></li><li><span class="dzial__podtytul">Miejsca</span></li><li><a href="../slownik-geo/geografia.html">Geografia Rodowa</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial1">Zjazdy<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial1"><div><ul><li><a href="../zjazdy/zjazdy.html">Kronika Zjazdów</a></li><li><a href="../zjazdy/zjazd24.html">XXIV Zjazd — Bocheniec 2026</a></li><li><a href="../zjazdy/zjazd23.html">XXIII Zjazd — Borowice 2024</a></li><li><a href="../zjazdy/zjazd1.html">I Zjazd — Modlin 1975</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial2">Biografie<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial2"><div><ul><li><a href="../slownik-biogr/biografie.html">Wszystkie biografie</a></li><li><span class="dzial__podtytul">ks. Tadeusz Fedorowicz</span></li><li><a href="../slownik-biogr/zycie.html">Życie</a></li><li><a href="../slownik-biogr/naukiTF.html">Nauki</a></li><li><a href="../slownik-biogr/ksiazkiTF.html">Książki</a></li><li><a href="../slownik-biogr/blogoslawienstwaTF.html">Błogosławieństwa</a></li><li><a href="../slownik-biogr/na-zjazdachTF.html">Na zjazdach</a></li><li><span class="dzial__podtytul">Biografie</span></li><li><a href="../slownik-biogr/wladyslaw-krainski-zycie.html">Władysław Marian Kraiński</a></li><li><a href="../slownik-biogr/jadwiga-krainska-zycie.html">Jadwiga Kraińska (s. Maria Aniela)</a></li><li><span class="dzial__podtytul">Monografie rodzin</span></li><li><a href="../slownik-biogr/antoni-tom-1.html">Fedorowiczowie z Klebanówki i Kamionek</a></li><li><a href="../slownik-biogr/antoni-tom-2.html">Ładomirscy z Markowiec</a></li><li><a href="../slownik-biogr/antoni-tom-3.html">Wiszniewscy z Horyhlad i Dźwiniacza Dolnego</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial3">Pamięć i Groby<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial3"><div><ul><li><a href="../pamiec/pamiec.html">Pamięć</a></li><li><a href="../pamiec/wspomnienie-zmarlych.html">Oś czasu pamięci</a></li><li><a href="../pamiec/miejsca-pochowku.html">Miejsca pochówku</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial4">Archiwum<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial4"><div><ul><li><a href="../archiwum/archiwum.html">Archiwum Cyfrowe</a></li><li><a href="../biblioteka/biblioteczka.html">Biblioteczka</a></li></ul></div></div></div>
+    <a href="../szukaj.html">Szukaj</a>
+    <a href="../index.html#kontakt">Kontakt</a>
+  </nav>
+  <div class="panel__dol">Klan L&amp;K © 1975 – 2026</div>
+</aside>
+
+<!-- elementy zastępcze dla skryptów ze starych stron (stare menu zostało usunięte) -->
+<div hidden id="menuBtn"><span></span><span></span><span></span></div><div hidden id="drawer"></div><div hidden id="overlay"></div><ul hidden id="sidebarLinks"></ul><div hidden id="navDrawer"></div><div hidden id="menuToggle"></div><div hidden id="drawerOverlay"></div><div hidden id="drawerClose"></div>
+<script src="../assets/js/strona.js"></script>
+<script>
+  const zoomToggleBtn = document.getElementById('zoomToggleBtn');
+  const zoomText = document.getElementById('zoomText');
+  const zoomIcon = document.getElementById('zoomIcon');
+  const zoomContainer = document.getElementById('zoomContainer');
+  const treeImage = document.getElementById('treeImg');
+
+  let isZoomEnabled = false;
+
+  // Ikona lupy z plusem (Włącz) i lupy z minusem (Wyłącz)
+  const iconPlus = '<path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zm.5-7H9v2H7v1h2v2h1v-2h2V9h-2z"/>';
+  const iconMinus = '<path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM7 9h5v1H7z"/>';
+
+  zoomToggleBtn.addEventListener('click', () => {
+    isZoomEnabled = !isZoomEnabled;
+    zoomToggleBtn.setAttribute('aria-pressed', isZoomEnabled);
+    
+    if (isZoomEnabled) {
+      zoomToggleBtn.classList.add('active');
+      zoomContainer.classList.add('is-zooming');
+      zoomText.textContent = 'Wyłącz przybliżanie';
+      zoomIcon.innerHTML = iconMinus;
+    } else {
+      zoomToggleBtn.classList.remove('active');
+      zoomContainer.classList.remove('is-zooming');
+      zoomText.textContent = 'Włącz przybliżanie';
+      zoomIcon.innerHTML = iconPlus;
+      
+      // Reset przybliżenia
+      treeImage.style.transform = 'scale(1)';
+      treeImage.style.transformOrigin = 'center center';
+    }
+  });
+
+  zoomContainer.addEventListener('mousemove', (e) => {
+    if (!isZoomEnabled) return;
+    
+    // Obliczanie współrzędnych myszki wewnątrz kontenera (procentowo)
+    const rect = zoomContainer.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 100;
+    const y = ((e.clientY - rect.top) / rect.height) * 100;
+    
+    // Ustawienie punktu centralnego przybliżenia i samej skali (tutaj: 3-krotne)
+    treeImage.style.transformOrigin = `${x}% ${y}%`;
+    treeImage.style.transform = 'scale(3)'; 
+  });
+
+  zoomContainer.addEventListener('mouseleave', () => {
+    if (!isZoomEnabled) return;
+    // Płynny powrót po wyjechaniu myszką poza obszar zdjęcia
+    treeImage.style.transform = 'scale(1)';
+    treeImage.style.transformOrigin = 'center center';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drzewo Klanowe | Klan Ładomirskich i Kraińskich</title>
+<meta name="description" content="Drzewo Klanowe — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
+<meta property="og:title" content="Drzewo Klanowe | Klan Ładomirskich i Kraińskich">
+<meta property="og:description" content="Drzewo Klanowe — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2c3e2d">
+<link rel="stylesheet" href="../assets/css/styl.css">
+<script src="../assets/vendor/pdfjs/pdf.min.js"></script>
+</head>
+<body class="strona-legacy">
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+<header class="naglowek">
+  <div class="belka">
+    <a href="../index.html" class="belka__logo">ARCHIWUM L&amp;K</a>
+    <div class="belka__akcje">
+      <a href="../szukaj.html" class="ikona-btn" aria-label="Szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></a>
+      <button type="button" class="menu-btn" data-menu-otworz aria-expanded="false" aria-controls="menuPanel" aria-label="Otwórz menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e1a14" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span class="napis">Menu</span></button>
+    </div>
+  </div>
+  <nav class="okruszki" aria-label="Okruszki"><ol><li><a href="../index.html">Strona główna</a></li><li><a href="../historia.html">Ród</a></li><li aria-current="page">Drzewo Klanowe</li></ol></nav>
+</header>
+
+<div id="tresc" class="legacy">
+<style>
+.legacy{
+            --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
+            --ink: #1e1a14; --gold: #9b7d4a; --gold-light: #c8a96e; 
+            --sepia: #7a6548; --sepia-light: #b09a7e; --sepia-pale: #e8ddd0; 
+            --line: rgba(122, 101, 72, 0.2);
+        }
+.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+.legacy{ font-family: "Jost", sans-serif; font-weight: 300; background-color: var(--warm-white); color: var(--ink); line-height: 1.7; }
+.legacy nav{ background-color: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 20px rgba(0,0,0,0.1); }
+.legacy .nav-inner{ 
+            max-width: 1200px; margin: 0 auto; display: flex; 
+            align-items: center; justify-content: space-between; 
+            padding: 16px 24px; 
+        }
+.legacy .nav-logo{ 
+            font-family: "Cormorant Garamond", serif; color: var(--gold-light); 
+            text-decoration: none; font-size: 1.2rem; letter-spacing: 2px; font-weight: 400;
+            border-right: 1px solid rgba(200, 169, 110, 0.3); padding-right: 20px;
+        }
+.legacy .nav-back-link{
+            display: flex; align-items: center; gap: 8px; color: var(--gold-light);
+            text-decoration: none; font-size: 0.7rem; text-transform: uppercase;
+            letter-spacing: 2px; transition: 0.3s;
+        }
+.legacy .nav-back-link:hover{ color: var(--cream); }
+.legacy main{ max-width: 1200px; margin: 0 auto; padding: 60px 24px; }
+.legacy .intro-section{ text-align: center; margin-bottom: 50px; }
+.legacy .s-label{ font-size: .7rem; letter-spacing: .4em; text-transform: uppercase; color: var(--sepia-light); display: block; margin-bottom: 15px; }
+.legacy .intro-section h1{ 
+            font-family: "Cormorant Garamond", serif; font-size: clamp(2.4rem, 6vw, 3.8rem); 
+            font-weight: 300; margin-bottom: 25px; color: var(--ink);
+        }
+.legacy .intro-description{ 
+            max-width: 700px; margin: 0 auto; font-family: "Cormorant Garamond", serif; 
+            font-style: italic; font-size: 1.3rem; color: var(--sepia); line-height: 1.6;
+        }
+.legacy .intro-author{ 
+            display: block; font-size: 0.9rem; text-transform: uppercase; 
+            letter-spacing: 1px; color: var(--sepia-light); margin-top: 10px; 
+        }
+.legacy .s-line{ width: 60px; height: 1px; background: var(--gold-light); margin: 30px auto; opacity: 0.6; }
+.legacy .tree-container{
+            background: var(--cream);
+            border: 1px solid var(--sepia-pale);
+            padding: 12px;
+            box-shadow: 0 15px 45px rgba(122, 101, 72, 0.08);
+            position: relative;
+            margin-bottom: 20px;
+        }
+.legacy .tree-container::after{
+            content: ""; position: absolute; inset: 8px;
+            border: 1px solid var(--line); pointer-events: none;
+        }
+.legacy .viewer-box{
+            position: relative;
+            height: 75vh;
+            width: 100%;
+            background: #525659;
+            z-index: 1;
+            overflow: auto; 
+            border-radius: 2px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+            cursor: grab;
+            touch-action: none; 
+        }
+.legacy .viewer-box:active{ cursor: grabbing; }
+.legacy #pdf-canvas{
+            display: block;
+            margin: 0;
+            transform-origin: top left;
+        }
+.legacy .control-bar{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 40px;
+            background: var(--parchment);
+            padding: 15px;
+            border: 1px solid var(--sepia-pale);
+        }
+.legacy .zoom-btn{
+            background: var(--ink);
+            color: var(--gold-light);
+            border: 1px solid var(--gold);
+            width: 50px;
+            height: 40px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+            border-radius: 2px;
+        }
+.legacy .zoom-btn:hover{ background: var(--gold); color: white; }
+.legacy .zoom-info{
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--sepia);
+            min-width: 80px;
+            text-align: center;
+        }
+.legacy .action-area{ text-align: center; padding-bottom: 40px; }
+.legacy .btn-download{
+            display: inline-flex; align-items: center; padding: 16px 32px;
+            background-color: var(--ink); color: var(--gold-light);
+            text-decoration: none; font-size: 0.75rem; text-transform: uppercase;
+            letter-spacing: 2px; transition: all 0.4s; border: 1px solid var(--ink);
+        }
+.legacy .btn-download:hover{
+            background-color: var(--gold); color: var(--cream); border-color: var(--gold);
+            transform: translateY(-2px);
+        }
+.legacy .btn-download svg{ margin-right: 12px; }
+.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.3); text-align: center; padding: 60px 24px; font-size: 0.75rem; letter-spacing: 1px; }
+@media (max-width: 768px) {.legacy .viewer-box{ height: 60vh; }}
+</style>
+<main>
+<section class="intro-section">
+<span class="s-label">Księgi i Rodowody</span>
+<h1>Drzewo Klanowe</h1>
+<p class="intro-description">
+            „Rodzina to nie tylko krew. To pamięć o tych, którzy byli przed nami, i fundament dla tych, którzy przyjdą po nas.”
+            <span class="intro-author">Autor Nieznany</span>
+</p>
+<div class="s-line"></div>
+</section>
+<div class="tree-container">
+<div class="viewer-box" id="viewer-container">
+<canvas id="pdf-canvas"></canvas>
+</div>
+</div>
+<div class="control-bar">
+<button class="zoom-btn" onclick="changeZoom(-0.25)" title="Pomniejsz">−</button>
+<div class="zoom-info" id="zoom-percent">120%</div>
+<button class="zoom-btn" onclick="changeZoom(0.25)" title="Powiększ">+</button>
+</div>
+<div class="action-area">
+<a class="btn-download" download="" href="../img/Dokumenty/drzewo_kol_20_08_2024.pdf">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+<polyline points="7 10 12 15 17 10"></polyline>
+<line x1="12" x2="12" y1="15" y2="3"></line>
+</svg>
+            Pobierz pełne drzewo (PDF)
+        </a>
+</div>
+</main>
+
+
+</div>
+<footer class="stopka">
+  <p class="stopka__nazwa">Klan Ładomirskich i Kraińskich</p>
+  <p>© 1975 – 2026 · Pamięć | Tożsamość | Wspólnota</p>
+  <p style="margin-top:10px"><a href="mailto:klan@lik.info.pl">klan@lik.info.pl</a></p>
+</footer>
+
+<div class="zaslona" id="menuZaslona" aria-hidden="true"></div>
+<aside class="panel" id="menuPanel" aria-label="Menu rodowe" aria-hidden="true">
+  <div class="panel__gora">
+    <div><span>Nawigacja Archiwum</span><h2>Menu Rodowe</h2></div>
+    <button type="button" class="zamknij" data-menu-zamknij aria-label="Zamknij menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="panel__szukaj">
+    <form action="../szukaj.html" method="get" role="search">
+      <label class="sr" for="panelSzukaj">Szukaj w archiwum</label>
+      <input id="panelSzukaj" type="search" name="q" placeholder="Szukaj osoby, miejsca, roku…">
+    </form>
+  </div>
+  <nav class="panel__lista" aria-label="Menu główne">
+    <a href="../index.html">Strona Główna</a>
+    <a href="../aktualnosci.html">Aktualności</a>
+    <div class="dzial on"><button type="button" class="dzial__btn" aria-expanded="true" aria-controls="dzial0">Ród<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial0"><div><ul><li><a href="../historia.html">Historia Klanu</a></li><li><a href="../genealogia/genealogia.html">Genealogia</a></li><li><a href="../genealogia/drzewo-klanowe.html" aria-current="page">Drzewo klanowe</a></li><li><a href="../genealogia/drzewo-ladomirskich.html">Drzewo Ładomirskich</a></li><li><a href="../genealogia/drzewo-krainskich.html">Drzewo Kraińskich</a></li><li><span class="dzial__podtytul">Wywody przodków</span></li><li><a href="../genealogia/ladomirscy-krainscy.html">Ładomirscy i Kraińscy</a></li><li><a href="../genealogia/domanscy-ladomirscy.html">Domańscy i Ładomirscy</a></li><li><a href="../genealogia/golebscy-ladomirscy.html">Gołębscy i Ładomirscy</a></li><li><a href="../genealogia/krobiccy-ladomirscy.html">Krobiccy i Ładomirscy</a></li><li><a href="../genealogia/fedorowiczowie-krainscy.html">Fedorowiczowie i Kraińscy</a></li><li><a href="../genealogia/wiszniewscy-krainscy.html">Wiszniewscy i Kraińscy</a></li><li><a href="../genealogia/krainscy-wlodkowie.html">Kraińscy i Włodkowie</a></li><li><span class="dzial__podtytul">Miejsca</span></li><li><a href="../slownik-geo/geografia.html">Geografia Rodowa</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial1">Zjazdy<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial1"><div><ul><li><a href="../zjazdy/zjazdy.html">Kronika Zjazdów</a></li><li><a href="../zjazdy/zjazd24.html">XXIV Zjazd — Bocheniec 2026</a></li><li><a href="../zjazdy/zjazd23.html">XXIII Zjazd — Borowice 2024</a></li><li><a href="../zjazdy/zjazd1.html">I Zjazd — Modlin 1975</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial2">Biografie<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial2"><div><ul><li><a href="../slownik-biogr/biografie.html">Wszystkie biografie</a></li><li><span class="dzial__podtytul">ks. Tadeusz Fedorowicz</span></li><li><a href="../slownik-biogr/zycie.html">Życie</a></li><li><a href="../slownik-biogr/naukiTF.html">Nauki</a></li><li><a href="../slownik-biogr/ksiazkiTF.html">Książki</a></li><li><a href="../slownik-biogr/blogoslawienstwaTF.html">Błogosławieństwa</a></li><li><a href="../slownik-biogr/na-zjazdachTF.html">Na zjazdach</a></li><li><span class="dzial__podtytul">Biografie</span></li><li><a href="../slownik-biogr/wladyslaw-krainski-zycie.html">Władysław Marian Kraiński</a></li><li><a href="../slownik-biogr/jadwiga-krainska-zycie.html">Jadwiga Kraińska (s. Maria Aniela)</a></li><li><span class="dzial__podtytul">Monografie rodzin</span></li><li><a href="../slownik-biogr/antoni-tom-1.html">Fedorowiczowie z Klebanówki i Kamionek</a></li><li><a href="../slownik-biogr/antoni-tom-2.html">Ładomirscy z Markowiec</a></li><li><a href="../slownik-biogr/antoni-tom-3.html">Wiszniewscy z Horyhlad i Dźwiniacza Dolnego</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial3">Pamięć i Groby<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial3"><div><ul><li><a href="../pamiec/pamiec.html">Pamięć</a></li><li><a href="../pamiec/wspomnienie-zmarlych.html">Oś czasu pamięci</a></li><li><a href="../pamiec/miejsca-pochowku.html">Miejsca pochówku</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial4">Archiwum<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial4"><div><ul><li><a href="../archiwum/archiwum.html">Archiwum Cyfrowe</a></li><li><a href="../biblioteka/biblioteczka.html">Biblioteczka</a></li></ul></div></div></div>
+    <a href="../szukaj.html">Szukaj</a>
+    <a href="../index.html#kontakt">Kontakt</a>
+  </nav>
+  <div class="panel__dol">Klan L&amp;K © 1975 – 2026</div>
+</aside>
+
+<!-- elementy zastępcze dla skryptów ze starych stron (stare menu zostało usunięte) -->
+<div hidden id="menuBtn"><span></span><span></span><span></span></div><div hidden id="drawer"></div><div hidden id="overlay"></div><ul hidden id="sidebarLinks"></ul><div hidden id="navDrawer"></div><div hidden id="menuToggle"></div><div hidden id="drawerOverlay"></div><div hidden id="drawerClose"></div>
+<script src="../assets/js/strona.js"></script>
+<script>
+    const url = '../img/Dokumenty/drzewo_kol_20_08_2024.pdf';
+    let pdfDoc = null, scale = 1.2, canvas = document.getElementById('pdf-canvas'), ctx = canvas.getContext('2d'), container = document.getElementById('viewer-container');
+
+    pdfjsLib.GlobalWorkerOptions.workerSrc = '../assets/vendor/pdfjs/pdf.worker.min.js';
+
+    function renderPage() {
+        pdfDoc.getPage(1).then(page => {
+            const viewport = page.getViewport({ scale: scale });
+            canvas.height = viewport.height;
+            canvas.width = viewport.width;
+            page.render({ canvasContext: ctx, viewport: viewport });
+            document.getElementById('zoom-percent').innerText = Math.round(scale * 100) + "%";
+        });
+    }
+
+    function changeZoom(delta) {
+        scale = Math.min(Math.max(scale + delta, 0.3), 4);
+        renderPage();
+    }
+
+    pdfjsLib.getDocument(url).promise.then(pdfDoc_ => {
+        pdfDoc = pdfDoc_;
+        renderPage();
+    });
+
+    // --- STEROWANIE MYSZKĄ (Panning) ---
+    let isMouseDown = false, startX, startY, scrollLeft, scrollTop;
+    container.onmousedown = (e) => {
+        isMouseDown = true;
+        startX = e.pageX - container.offsetLeft; startY = e.pageY - container.offsetTop;
+        scrollLeft = container.scrollLeft; scrollTop = container.scrollTop;
+    };
+    window.onmouseup = () => isMouseDown = false;
+    container.onmousemove = (e) => {
+        if (!isMouseDown) return;
+        e.preventDefault();
+        container.scrollLeft = scrollLeft - (e.pageX - container.offsetLeft - startX) * 1.5;
+        container.scrollTop = scrollTop - (e.pageY - container.offsetTop - startY) * 1.5;
+    };
+
+    // --- STEROWANIE KÓŁKIEM (Ctrl + Scroll) ---
+    container.addEventListener('wheel', (e) => {
+        if (e.ctrlKey) {
+            e.preventDefault();
+            changeZoom(e.deltaY > 0 ? -0.1 : 0.1);
+        }
+    }, { passive: false });
+
+    // --- STEROWANIE DOTYKIEM (Gesty & Pinch-to-zoom) ---
+    let initialDist = null;
+    container.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) {
+            startX = e.touches[0].pageX - container.offsetLeft;
+            startY = e.touches[0].pageY - container.offsetTop;
+            scrollLeft = container.scrollLeft;
+            scrollTop = container.scrollTop;
+        } else if (e.touches.length === 2) {
+            initialDist = Math.hypot(e.touches[0].pageX - e.touches[1].pageX, e.touches[0].pageY - e.touches[1].pageY);
+        }
+    }, { passive: false });
+
+    container.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 1) {
+            const x = e.touches[0].pageX - container.offsetLeft;
+            const y = e.touches[0].pageY - container.offsetTop;
+            container.scrollLeft = scrollLeft - (x - startX);
+            container.scrollTop = scrollTop - (y - startY);
+        } else if (e.touches.length === 2 && initialDist) {
+            e.preventDefault();
+            const currentDist = Math.hypot(e.touches[0].pageX - e.touches[1].pageX, e.touches[0].pageY - e.touches[1].pageY);
+            const diff = currentDist / initialDist;
+            if (Math.abs(diff - 1) > 0.05) { // Próg czułości
+                changeZoom(diff > 1 ? 0.05 : -0.05);
+                initialDist = currentDist;
+            }
+        }
+    }, { passive: false });
+</script>
+</body>
+</html>

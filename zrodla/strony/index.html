@@ -1,0 +1,102 @@
+<!--strona
+{
+ "tytul": "Klan Ładomirskich i Kraińskich | Archiwum Rodzinne",
+ "opis": "Archiwum Rodzinne Klanu Ładomirskich i Kraińskich. Historia rodu, genealogia, biografie oraz kronika zjazdów rodzinnych organizowanych od 1975 roku.",
+ "uklad": "glowna"
+}
+-->
+<div class="glowna">
+<header class="hero">
+  <div class="belka">
+    <a href="index.html" class="belka__logo">ARCHIWUM L&amp;K</a>
+    <div class="belka__akcje">
+      <a href="szukaj.html" class="ikona-btn" aria-label="Szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></a>
+      <button type="button" class="menu-btn" data-menu-otworz aria-expanded="false" aria-controls="menuPanel" aria-label="Otwórz menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e1a14" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span class="napis">Menu</span></button>
+    </div>
+  </div>
+  <span class="hero__znak">Tradycja Rodzinna od 1975 Roku</span>
+  <h1>Ładomirscy &amp; <em>Kraińscy</em></h1>
+  <p class="hero__cytat">„Kto nie szanuje i nie ceni swojej przeszłości, ten nie jest godzien szacunku teraźniejszości...”</p>
+</header>
+
+<div class="szukajka">
+  <form action="szukaj.html" method="get" role="search">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9b7d4a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
+    <label class="sr" for="szukajGlowna">Wyszukaj w archiwum</label>
+    <input id="szukajGlowna" type="search" name="q" placeholder="Szukaj (np. Modlin, 1980, Antoni)...">
+    <button type="submit" class="btn-zielony">Szukaj</button>
+  </form>
+</div>
+
+<section class="wrap karta licznik" aria-label="Najbliższy zjazd">
+  <div style="flex:1 1 320px;min-width:0">
+    <span class="etykieta">Kolejne spotkanie</span>
+    <h2>{{ZJAZD_NUMER}} Zjazd Rodzinny</h2>
+    <p>{{ZJAZD_MIEJSCE}} · Organizator: {{ZJAZD_ORGANIZATOR}}</p>
+  </div>
+  <div class="licznik__cyfry" data-licznik="{{ZJAZD_DATA}}">
+    <div><b>—</b><small>dni</small></div>
+    <div><b>—</b><small>godz</small></div>
+    <div><b>—</b><small>min</small></div>
+    <div><b>—</b><small>sek</small></div>
+  </div>
+</section>
+
+<section class="wrap sekcja" id="dzialy">
+  <div class="tytul-sekcji">
+    <span class="etykieta">Działy Serwisu</span>
+    <h2>Eksploruj Archiwum</h2>
+    <div class="kreska"></div>
+  </div>
+  <div class="dzialy">
+    <a href="aktualnosci.html" class="karta dzial-karta"><span class="dzial-karta__gora"><span class="znaczek">Ak</span><span class="strzalka" aria-hidden="true">→</span></span><span><strong>Aktualności</strong><span class="opis">Bieżące informacje, zapowiedzi zjazdów i nowe wpisy w archiwum.</span></span></a>
+    <a href="historia.html" class="karta dzial-karta"><span class="dzial-karta__gora"><span class="znaczek">H</span><span class="strzalka" aria-hidden="true">→</span></span><span><strong>Historia Klanu</strong><span class="opis">Dzieje rodu, ślub w Wielichowie i fundamenty naszych zjazdów.</span></span></a>
+    <a href="genealogia/genealogia.html" class="karta dzial-karta"><span class="dzial-karta__gora"><span class="znaczek">G</span><span class="strzalka" aria-hidden="true">→</span></span><span><strong>Genealogia</strong><span class="opis">Drzewo rodowe, tablice przodków i wywody linii rodu.</span></span></a>
+    <a href="zjazdy/zjazdy.html" class="karta dzial-karta"><span class="dzial-karta__gora"><span class="znaczek">Z</span><span class="strzalka" aria-hidden="true">→</span></span><span><strong>Zjazdy Rodzinne</strong><span class="opis">Pół wieku spotkań — kronika wszystkich XXIV zjazdów.</span></span></a>
+    <a href="slownik-biogr/biografie.html" class="karta dzial-karta"><span class="dzial-karta__gora"><span class="znaczek">B</span><span class="strzalka" aria-hidden="true">→</span></span><span><strong>Biografie</strong><span class="opis">Życiorysy, wspomnienia, nauki i monografie rodzin.</span></span></a>
+    <a href="pamiec/pamiec.html" class="karta dzial-karta"><span class="dzial-karta__gora"><span class="znaczek">P</span><span class="strzalka" aria-hidden="true">→</span></span><span><strong>Miejsce Pamięci</strong><span class="opis">Wspomnienie o tych, którzy odeszli, i lokalizacje grobów.</span></span></a>
+  </div>
+</section>
+
+<section class="wrap sekcja dwie" id="pochodzenie">
+  <div class="karta korzenie">
+    <span class="etykieta">Nasze Korzenie</span>
+    <h2>Początki Wspólnoty</h2>
+    <p>Klan Ładomirskich i Kraińskich to wspólnota rodzinna, której fundamentem stały się więzi krewne potomków Zdzisława Ładomirskiego i Anny z Kraińskich Ładomirskiej.</p>
+    <p>Wszystko zaczęło się od pamiętnego dnia 28 września 1974 roku. Ślub Marii Ładomirskiej i Marka Szczepaniaka w Wielichowie stał się impulsem do zjednoczenia rodziny rozproszonej po kraju.</p>
+    <p style="margin:0">Już rok później, w 1975 roku, odbył się pierwszy oficjalny zjazd w Modlinie, zapoczątkowując tradycję, która trwa do dziś i łączy kolejne pokolenia.</p>
+  </div>
+  <ol class="os" aria-label="Oś czasu">
+    <li><b>1974</b><span>Wielichowo: ślub Marii i Marka</span></li>
+    <li><b>1975</b><span>I Zjazd Rodziny w Modlinie</span></li>
+    <li><b>2024</b><span>XXIII Zjazd w Borowicach</span></li>
+    <li><b>2026</b><span>XXIV Zjazd w Bocheńcu</span></li>
+  </ol>
+</section>
+
+<section class="wrap dwie" style="margin-top:22px" id="konto">
+  <div class="blok blok--piasek">
+    <span class="etykieta">Fundusz Rodowy</span>
+    <h2>Wsparcie Zjazdów</h2>
+    <p>Organizacja naszych spotkań opiera się na dobrowolnych składkach. Dzięki nim możemy rezerwować ośrodki i przygotowywać pamiątki zjazdowe.</p>
+    <div class="konto">
+      <span>07 1050 1588 1000 0097 6819 4954</span>
+      <button type="button" data-kopiuj="07 1050 1588 1000 0097 6819 4954">Kopiuj numer</button>
+    </div>
+    <p class="dopisek">ING Bank Śląski · tytuł przelewu: Zjazd Rodzinny</p>
+  </div>
+  <div class="blok karta" id="kontakt">
+    <span class="etykieta">Kontakt</span>
+    <h2>Napisz do nas</h2>
+    <p>Pytania dotyczące zjazdów, aktualizacji danych w drzewie genealogicznym oraz przesyłanie nowych materiałów archiwalnych.</p>
+    <a href="mailto:klan@lik.info.pl" class="btn-zloty">klan@lik.info.pl →</a>
+  </div>
+</section>
+
+<section class="wrap rodo">
+  <button type="button" class="rodo__btn" aria-expanded="false" aria-controls="rodoTresc">Nota prawna i RODO<span class="pm" aria-hidden="true"><i></i><i></i></span></button>
+  <div class="rodo__tresc" id="rodoTresc"><div>
+    <p>Strona służy integracji rodziny i podtrzymywaniu tradycji. Dane pochodzą z dokumentacji zjazdowej oraz prywatnych zbiorów archiwalnych. Każdy członek rodziny ma prawo do wglądu, poprawienia lub usunięcia swoich danych i zdjęć — wystarczy napisać na <a href="mailto:klan@lik.info.pl">klan@lik.info.pl</a>. Strona nie używa plików cookies ani narzędzi śledzących. Czcionki i biblioteki są wczytywane z tego samego serwera co strona; podkłady map pochodzą z OpenStreetMap.</p>
+  </div></div>
+</section>
+</div>

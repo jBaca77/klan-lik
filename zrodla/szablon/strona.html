@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{TYTUL_PELNY}}</title>
+<meta name="description" content="{{OPIS}}">
+<meta property="og:title" content="{{TYTUL_PELNY}}">
+<meta property="og:description" content="{{OPIS}}">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2c3e2d">
+<link rel="stylesheet" href="{{ROOT}}assets/css/styl.css">
+{{HEAD}}
+</head>
+<body class="{{KLASA_BODY}}">
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+{{NAGLOWEK}}
+<{{TAG}} id="tresc" class="{{KLASA_MAIN}}">
+{{TRESC}}
+</{{TAG}}>
+<footer class="stopka">
+  <p class="stopka__nazwa">Klan Ładomirskich i Kraińskich</p>
+  <p>© 1975 – {{ROK}} · Pamięć | Tożsamość | Wspólnota</p>
+  <p style="margin-top:10px"><a href="mailto:klan@lik.info.pl">klan@lik.info.pl</a></p>
+</footer>
+
+<div class="zaslona" id="menuZaslona" aria-hidden="true"></div>
+<aside class="panel" id="menuPanel" aria-label="Menu rodowe" aria-hidden="true">
+  <div class="panel__gora">
+    <div><span>Nawigacja Archiwum</span><h2>Menu Rodowe</h2></div>
+    <button type="button" class="zamknij" data-menu-zamknij aria-label="Zamknij menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="panel__szukaj">
+    <form action="{{ROOT}}szukaj.html" method="get" role="search">
+      <label class="sr" for="panelSzukaj">Szukaj w archiwum</label>
+      <input id="panelSzukaj" type="search" name="q" placeholder="Szukaj osoby, miejsca, roku…">
+    </form>
+  </div>
+  <nav class="panel__lista" aria-label="Menu główne">
+{{MENU}}
+  </nav>
+  <div class="panel__dol">Klan L&amp;K © 1975 – {{ROK}}</div>
+</aside>
+
+<!-- elementy zastępcze dla skryptów ze starych stron (stare menu zostało usunięte) -->
+<div hidden id="menuBtn"><span></span><span></span><span></span></div><div hidden id="drawer"></div><div hidden id="overlay"></div><ul hidden id="sidebarLinks"></ul><div hidden id="navDrawer"></div><div hidden id="menuToggle"></div><div hidden id="drawerOverlay"></div><div hidden id="drawerClose"></div>
+<script src="{{ROOT}}assets/js/strona.js"></script>
+{{SKRYPTY}}
+</body>
+</html>

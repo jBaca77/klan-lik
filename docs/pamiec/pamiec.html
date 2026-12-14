@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pamięć | Klan Ładomirskich i Kraińskich</title>
+<meta name="description" content="Pamięć — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
+<meta property="og:title" content="Pamięć | Klan Ładomirskich i Kraińskich">
+<meta property="og:description" content="Pamięć — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2c3e2d">
+<link rel="stylesheet" href="../assets/css/styl.css">
+
+</head>
+<body class="strona-legacy">
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+<header class="naglowek">
+  <div class="belka">
+    <a href="../index.html" class="belka__logo">ARCHIWUM L&amp;K</a>
+    <div class="belka__akcje">
+      <a href="../szukaj.html" class="ikona-btn" aria-label="Szukaj"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></a>
+      <button type="button" class="menu-btn" data-menu-otworz aria-expanded="false" aria-controls="menuPanel" aria-label="Otwórz menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e1a14" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span class="napis">Menu</span></button>
+    </div>
+  </div>
+  <nav class="okruszki" aria-label="Okruszki"><ol><li><a href="../index.html">Strona główna</a></li><li aria-current="page">Pamięć</li></ol></nav>
+</header>
+
+<div id="tresc" class="legacy">
+<style>
+.legacy{
+    --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
+    --ink: #1e1a14; --ink-light: #3d3628; --sepia: #7a6548;
+    --sepia-light: #b09a7e; --sepia-pale: #e8ddd0; --gold: #9b7d4a;
+    --gold-light: #c8a96e; --green-dark: #2c3e2d; --line: rgba(122, 101, 72, 0.2);
+  }
+.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
+.legacy{ scroll-behavior: smooth; }
+.legacy{ font-family: "Jost", sans-serif; font-weight: 300; background-color: var(--warm-white); color: var(--ink); line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.legacy header{ background-color: var(--green-dark); color: var(--cream); text-align: center; padding: 120px 24px 100px; position: relative; overflow: hidden; }
+.legacy header::before{ content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px), repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px); pointer-events: none; }
+.legacy .header-ornament{ font-family: "Cormorant Garamond", serif; font-size: 13px; letter-spacing: .4em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 25px; display: block; position: relative; z-index: 1; }
+.legacy header h1{ font-family: "Cormorant Garamond", serif; font-weight: 300; font-size: clamp(2.8rem, 7vw, 5.2rem); line-height: 1; margin-bottom: 15px; position: relative; z-index: 1; }
+.legacy .header-quote{ font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.2rem; color: rgba(248,244,238,.7); max-width: 600px; margin: 0 auto; position: relative; z-index: 1; }
+.legacy nav{ background-color: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 30px rgba(0,0,0,.4); }
+.legacy .nav-inner{ max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; }
+.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.3rem; letter-spacing: 3px; font-weight: 400; }
+.legacy .menu-btn{ background: none; border: none; cursor: pointer; display: flex; flex-direction: column; gap: 6px; z-index: 1100; padding: 5px; }
+.legacy .menu-btn span{ display: block; width: 30px; height: 1.5px; background: var(--gold-light); transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.legacy .drawer{ 
+    position: fixed; top: 0; right: -340px; width: 340px; height: 100vh; 
+    background: var(--ink); z-index: 1050; padding: 50px 0; 
+    transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1); 
+    box-shadow: -15px 0 40px rgba(0,0,0,0.6); 
+    display: flex; flex-direction: column; overflow-y: auto;
+  }
+.legacy .drawer::-webkit-scrollbar{ width: 4px; }
+.legacy .drawer::-webkit-scrollbar-thumb{ background: var(--sepia); border-radius: 10px; }
+.legacy .drawer.open{ right: 0; }
+.legacy .drawer-header{ padding: 0 40px 35px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 25px; }
+.legacy .drawer-header span{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-transform: uppercase; letter-spacing: 4px; font-size: 0.7rem; display: block; margin-bottom: 8px; opacity: 0.8; }
+.legacy .drawer-header h2{ font-family: "Cormorant Garamond", serif; color: var(--cream); font-size: 1.8rem; font-weight: 300; letter-spacing: 1px; }
+.legacy .drawer-links{ list-style: none; padding: 0 25px; }
+.legacy .drawer-links li{ margin-bottom: 4px; }
+.legacy .drawer-links a{ 
+    color: rgba(248,244,238, 0.85); text-decoration: none; font-size: 0.85rem; 
+    text-transform: uppercase; letter-spacing: 2px; padding: 14px 25px; 
+    display: block; transition: all 0.3s; position: relative; border-radius: 2px;
+  }
+.legacy .drawer-links a::before{ content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 0; height: 50%; background: var(--gold); transition: 0.3s; }
+.legacy .drawer-links a:hover{ color: var(--gold-light); background: rgba(255,255,255,0.04); padding-left: 35px; }
+.legacy .drawer-links a:hover::before{ width: 3px; }
+.legacy .drawer-links a.active{ color: var(--gold-light) !important; background: rgba(255,255,255,0.1) !important; padding-left: 35px; font-weight: 500; }
+.legacy .drawer-links a.active::before{ width: 3px !important; }
+.legacy .drawer-footer{ margin-top: auto; padding: 40px; border-top: 1px solid rgba(255,255,255,0.05); }
+.legacy .drawer-footer p{ font-size: 0.6rem; color: var(--sepia-light); letter-spacing: 2px; text-transform: uppercase; opacity: 0.6; }
+.legacy .overlay{ position: fixed; inset: 0; background: rgba(10, 8, 6, 0.75); backdrop-filter: blur(6px); z-index: 1040; opacity: 0; pointer-events: none; transition: 0.4s; }
+.legacy .overlay.active{ opacity: 1; pointer-events: auto; }
+.legacy main{ max-width: 1100px; margin: 0 auto; padding: 80px 24px 120px; text-align: center; }
+.legacy .s-label{ font-size: .7rem; letter-spacing: .4em; text-transform: uppercase; color: var(--sepia-light); margin-bottom: 12px; display: block; }
+.legacy .s-title{ font-family: "Cormorant Garamond", serif; font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 10px; color: var(--ink); font-weight: 400; }
+.legacy .s-line{ width: 50px; height: 1.5px; background: var(--gold); margin: 0 auto 45px; }
+.legacy .s-description{ max-width: 700px; margin: 0 auto 60px; color: var(--ink-light); font-size: 1.1rem; font-weight: 300; }
+.legacy .m-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 20px; }
+.legacy .m-card{ 
+    background: var(--cream); padding: 60px 40px; border: 1px solid var(--sepia-pale); 
+    text-decoration: none; color: inherit; transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    min-height: 380px;
+  }
+.legacy .m-card::after{ content: ""; position: absolute; inset: 15px; border: 1px solid var(--line); pointer-events: none; transition: 0.4s; }
+.legacy .m-card:hover{ transform: translateY(-8px); background-color: #fff; border-color: var(--gold); box-shadow: 0 15px 40px rgba(0,0,0,0.05); }
+.legacy .m-card:hover::after{ border-color: var(--gold-light); inset: 20px; }
+.legacy .m-card .icon-box{ font-family: "Cormorant Garamond", serif; font-size: 3.5rem; color: var(--gold-light); margin-bottom: 25px; line-height: 1; opacity: 0.8; transition: 0.3s; }
+.legacy .m-card:hover .icon-box{ transform: scale(1.1); opacity: 1; }
+.legacy .m-card h3{ font-family: "Cormorant Garamond", serif; font-size: 2.2rem; margin-bottom: 15px; font-weight: 400; color: var(--ink); }
+.legacy .m-card p{ font-size: 1rem; color: var(--sepia); font-weight: 300; max-width: 300px; line-height: 1.6; }
+.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.85rem; letter-spacing: 1px; }
+@media (max-width: 900px) {.legacy .drawer{ width: 100%; right: -100%; }
+.legacy main{ padding: 60px 24px; }}
+</style>
+<header>
+<span class="header-ornament">Pielęgnując historię</span>
+<h1>Pamięć</h1>
+<p class="header-quote">„Umarłych wieczność dotąd trwa, dokąd pamięcią im się płaci.” — Wisława Szymborska</p>
+</header>
+
+
+<main>
+<span class="s-label">Tożsamość i Wspólnota</span>
+<h2 class="s-title">Wspomnienie Przodków</h2>
+<div class="s-line"></div>
+<p class="s-description">Miejsce poświęcone tym, którzy budowali fundamenty naszej rodziny. Pielęgnujemy ich historię oraz otaczamy opieką miejsca, w których spoczywają, by pamięć o nich trwała przez pokolenia.</p>
+<div class="m-grid">
+<a class="m-card" href="miejsca-pochowku.html">
+<div class="icon-box">†</div>
+<h3>Miejsca Pochówku</h3>
+<p>Lokalizacje grobów, dokumentacja fotograficzna nekropolii oraz informacje o miejscach spoczynku naszych bliskich.</p>
+</a>
+<a class="m-card" href="wspomnienie-zmarlych.html">
+<div class="icon-box">❦</div>
+<h3>Wspomnienie Zmarłych</h3>
+<p>Biogramy, nekrologi oraz osobiste wspomnienia o członkach klanu, którzy odeszli na wieczną wartę.</p>
+</a>
+</div>
+</main>
+
+
+</div>
+<footer class="stopka">
+  <p class="stopka__nazwa">Klan Ładomirskich i Kraińskich</p>
+  <p>© 1975 – 2026 · Pamięć | Tożsamość | Wspólnota</p>
+  <p style="margin-top:10px"><a href="mailto:klan@lik.info.pl">klan@lik.info.pl</a></p>
+</footer>
+
+<div class="zaslona" id="menuZaslona" aria-hidden="true"></div>
+<aside class="panel" id="menuPanel" aria-label="Menu rodowe" aria-hidden="true">
+  <div class="panel__gora">
+    <div><span>Nawigacja Archiwum</span><h2>Menu Rodowe</h2></div>
+    <button type="button" class="zamknij" data-menu-zamknij aria-label="Zamknij menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c8a96e" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="panel__szukaj">
+    <form action="../szukaj.html" method="get" role="search">
+      <label class="sr" for="panelSzukaj">Szukaj w archiwum</label>
+      <input id="panelSzukaj" type="search" name="q" placeholder="Szukaj osoby, miejsca, roku…">
+    </form>
+  </div>
+  <nav class="panel__lista" aria-label="Menu główne">
+    <a href="../index.html">Strona Główna</a>
+    <a href="../aktualnosci.html">Aktualności</a>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial0">Ród<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial0"><div><ul><li><a href="../historia.html">Historia Klanu</a></li><li><a href="../genealogia/genealogia.html">Genealogia</a></li><li><a href="../genealogia/drzewo-klanowe.html">Drzewo klanowe</a></li><li><a href="../genealogia/drzewo-ladomirskich.html">Drzewo Ładomirskich</a></li><li><a href="../genealogia/drzewo-krainskich.html">Drzewo Kraińskich</a></li><li><span class="dzial__podtytul">Wywody przodków</span></li><li><a href="../genealogia/ladomirscy-krainscy.html">Ładomirscy i Kraińscy</a></li><li><a href="../genealogia/domanscy-ladomirscy.html">Domańscy i Ładomirscy</a></li><li><a href="../genealogia/golebscy-ladomirscy.html">Gołębscy i Ładomirscy</a></li><li><a href="../genealogia/krobiccy-ladomirscy.html">Krobiccy i Ładomirscy</a></li><li><a href="../genealogia/fedorowiczowie-krainscy.html">Fedorowiczowie i Kraińscy</a></li><li><a href="../genealogia/wiszniewscy-krainscy.html">Wiszniewscy i Kraińscy</a></li><li><a href="../genealogia/krainscy-wlodkowie.html">Kraińscy i Włodkowie</a></li><li><span class="dzial__podtytul">Miejsca</span></li><li><a href="../slownik-geo/geografia.html">Geografia Rodowa</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial1">Zjazdy<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial1"><div><ul><li><a href="../zjazdy/zjazdy.html">Kronika Zjazdów</a></li><li><a href="../zjazdy/zjazd24.html">XXIV Zjazd — Bocheniec 2026</a></li><li><a href="../zjazdy/zjazd23.html">XXIII Zjazd — Borowice 2024</a></li><li><a href="../zjazdy/zjazd1.html">I Zjazd — Modlin 1975</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial2">Biografie<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial2"><div><ul><li><a href="../slownik-biogr/biografie.html">Wszystkie biografie</a></li><li><span class="dzial__podtytul">ks. Tadeusz Fedorowicz</span></li><li><a href="../slownik-biogr/zycie.html">Życie</a></li><li><a href="../slownik-biogr/naukiTF.html">Nauki</a></li><li><a href="../slownik-biogr/ksiazkiTF.html">Książki</a></li><li><a href="../slownik-biogr/blogoslawienstwaTF.html">Błogosławieństwa</a></li><li><a href="../slownik-biogr/na-zjazdachTF.html">Na zjazdach</a></li><li><span class="dzial__podtytul">Biografie</span></li><li><a href="../slownik-biogr/wladyslaw-krainski-zycie.html">Władysław Marian Kraiński</a></li><li><a href="../slownik-biogr/jadwiga-krainska-zycie.html">Jadwiga Kraińska (s. Maria Aniela)</a></li><li><span class="dzial__podtytul">Monografie rodzin</span></li><li><a href="../slownik-biogr/antoni-tom-1.html">Fedorowiczowie z Klebanówki i Kamionek</a></li><li><a href="../slownik-biogr/antoni-tom-2.html">Ładomirscy z Markowiec</a></li><li><a href="../slownik-biogr/antoni-tom-3.html">Wiszniewscy z Horyhlad i Dźwiniacza Dolnego</a></li></ul></div></div></div>
+    <div class="dzial on"><button type="button" class="dzial__btn" aria-expanded="true" aria-controls="dzial3">Pamięć i Groby<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial3"><div><ul><li><a href="../pamiec/pamiec.html" aria-current="page">Pamięć</a></li><li><a href="../pamiec/wspomnienie-zmarlych.html">Oś czasu pamięci</a></li><li><a href="../pamiec/miejsca-pochowku.html">Miejsca pochówku</a></li></ul></div></div></div>
+    <div class="dzial"><button type="button" class="dzial__btn" aria-expanded="false" aria-controls="dzial4">Archiwum<span class="pm" aria-hidden="true"><i></i><i></i></span></button><div class="dzial__lista" id="dzial4"><div><ul><li><a href="../archiwum/archiwum.html">Archiwum Cyfrowe</a></li><li><a href="../biblioteka/biblioteczka.html">Biblioteczka</a></li></ul></div></div></div>
+    <a href="../szukaj.html">Szukaj</a>
+    <a href="../index.html#kontakt">Kontakt</a>
+  </nav>
+  <div class="panel__dol">Klan L&amp;K © 1975 – 2026</div>
+</aside>
+
+<!-- elementy zastępcze dla skryptów ze starych stron (stare menu zostało usunięte) -->
+<div hidden id="menuBtn"><span></span><span></span><span></span></div><div hidden id="drawer"></div><div hidden id="overlay"></div><ul hidden id="sidebarLinks"></ul><div hidden id="navDrawer"></div><div hidden id="menuToggle"></div><div hidden id="drawerOverlay"></div><div hidden id="drawerClose"></div>
+<script src="../assets/js/strona.js"></script>
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const drawer = document.getElementById('drawer');
+  const overlay = document.getElementById('overlay');
+
+  function toggleSidebar() {
+      drawer.classList.toggle('open');
+      overlay.classList.toggle('active');
+      
+      const spans = menuBtn.querySelectorAll('span');
+      if(drawer.classList.contains('open')) {
+          spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+          spans[1].style.opacity = '0';
+          spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+      } else {
+          spans[0].style.transform = 'none';
+          spans[1].style.opacity = '1';
+          spans[2].style.transform = 'none';
+      }
+  }
+
+  menuBtn.addEventListener('click', toggleSidebar);
+  overlay.addEventListener('click', toggleSidebar);
+
+  // Podświetlanie aktualnej strony w menu (drawer)
+  function highlightCurrentPage() {
+      const currentPath = window.location.pathname;
+      let currentPage = currentPath.split("/").pop();
+      if (currentPage === "" || currentPage === "/") currentPage = "index.html";
+      
+      const links = document.querySelectorAll('#sidebarLinks a');
+      links.forEach(link => {
+          const linkHref = link.getAttribute('href');
+          link.classList.remove('active');
+          
+          if (!linkHref.startsWith('#')) {
+              // Sprawdzanie czy href kończy się na nazwę aktualnego pliku (np. "pamiec.html")
+              if (linkHref.endsWith(currentPage) || (currentPage === "index.html" && linkHref === "index.html")) {
+                  link.classList.add('active');
+              }
+          }
+      });
+  }
+  
+  window.addEventListener('DOMContentLoaded', highlightCurrentPage);
+</script>
+</body>
+</html>
