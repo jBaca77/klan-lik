@@ -1,285 +1,212 @@
-/* Interaktywne drzewo klanowe: przybliżanie, przesuwanie, wyszukiwanie, zwijanie gałęzi.
-   Dane: genealogia/drzewo-dane.json (osoby: [id, rodzic, linia, małżeństwo, pokolenie, opis]) */
+/* Drzewo klanowe — wykres pokoleń: wyszukiwanie, zwijanie gałęzi, przesuwanie jak w mapach, przybliżanie.
+   Dane: genealogia/drzewo-dane.json */
 (function () {
-  var kontener = document.getElementById('drzewo');
-  if (!kontener) return;
-  var scena = document.getElementById('drzewoScena');
-  var svg = document.getElementById('drzewoLinie');
-  var wezlyBox = document.getElementById('drzewoWezly');
-  var pole = document.getElementById('drzewoSzukaj');
-  var podpowiedzi = document.getElementById('drzewoPodpowiedzi');
-  var karta = document.getElementById('drzewoKarta');
-  var skalaInfo = document.getElementById('drzewoSkala');
+var DK = document.getElementById('dkRamka');
+if (!DK) return;
+fetch(DK.getAttribute('data-dane')).then(function (r) { return r.json(); }).then(function (D) {
+const L = D.linie, ON = [];
+const W = 204, H = 84, GX = 28, GY = 8;
+let k = 1;
+const norm = s => (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bb = s => esc(s).replace(/&lt;(\/?)b&gt;/g,'<$1b>');
+const P = D.osoby.map(o => {
+  let cz = o[5].split('|'), f = cz.shift(), m = f.match(/^(.*?)\s*(\*.*)$/), im = m?m[1]:f, dt = m?m[2]:'';
+  if (!dt && cz[0] && /^\(.*\)\s*\*/.test(cz[0])) { const d = cz.shift().match(/^(\(.*?\))\s*(\*.*)$/); im += ' '+d[1]; dt = d[2]; }
+  dt = dt.replace(/^\*\s*/,'').replace('†',' – †');
+  return {id:o[0],rodz:o[1],lin:o[2],malz:o[3],pok:o[4],im:im.trim(),dt:dt.trim(),mz:cz.map(x=>x.trim()).filter(Boolean),dz:[],zw:false,s:norm(o[5].replace(/<\/?b>/g,''))};
+});
+P.forEach(o => { if (o.rodz>=0) P[o.rodz].dz.push(o); });
+const KOR = P.filter(o => o.rodz<0);
+const ile = o => o.dz.reduce((n,c)=>n+1+ile(c),0);
+const siatka = document.getElementById('dkSiatka'), svg = document.getElementById('dkLin'), wn = document.getElementById('dkWn'), ramka = document.getElementById('dkRamka');
+const maxPok = Math.max(...P.map(o=>o.pok));
+const rzym = ['I','II','III','IV','V','VI','VII','VIII','IX'];
+document.getElementById('dkPok').innerHTML = Array.from({length:maxPok+1},(_,i)=>`<span style="width:${W+GX}px;padding-left:${i?16:16}px">${rzym[i]} pokolenie</span>`).join('');
 
-  var SZER = 250, WYS = 56, ODST_X = 56, ODST_Y = 8;
-  var osoby = [], wgId = {}, linie = {}, korzenie = [];
-  var skala = 1, tx = 0, ty = 0, szerokosc = 0, wysokosc = 0;
-
-  function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l'); }
-  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function bezpieczne(s) { return esc(s).replace(/&lt;(\/?)b&gt;/g, '<$1b>'); } // tylko <b> z danych
-
-  function rozbierz(tekst) {
-    var czesci = tekst.split('|');
-    var pierwsza = czesci.shift();
-    var m = pierwsza.match(/^(.*?)\s*(\*.*)$/);
-    var imie = m ? m[1] : pierwsza, daty = m ? m[2] : '';
-    // s. Olga ... |(Franciszkanka) *1908†2000
-    if (!daty && czesci.length && /^\(.*\)\s*\*/.test(czesci[0])) { var d = czesci.shift().match(/^(\(.*?\))\s*(\*.*)$/); imie += ' ' + d[1]; daty = d[2]; }
-    daty = daty.replace(/^\*\s*/, '').replace('†', ' – †');
-    return { imie: imie.trim(), daty: daty.trim(), malzonkowie: czesci.map(function (c) { return c.trim(); }).filter(Boolean) };
-  }
-
-  fetch(kontener.getAttribute('data-dane')).then(function (r) { return r.json(); }).then(function (d) {
-    linie = d.linie;
-    d.osoby.forEach(function (o) {
-      var r = rozbierz(o[5]);
-      var os = { id: o[0], rodzic: o[1], linia: o[2], malz: o[3], pok: o[4], tekst: o[5], imie: r.imie, daty: r.daty, malzonkowie: r.malzonkowie, dzieci: [], zwiniete: false };
-      os.szukaj = norm(o[5].replace(/<\/?b>/g, ''));
-      osoby.push(os); wgId[os.id] = os;
-    });
-    osoby.forEach(function (o) { if (o.rodzic >= 0) wgId[o.rodzic].dzieci.push(o); else korzenie.push(o); });
-    var l = kontener.querySelector('.drzewo__ladowanie'); if (l) l.remove();
-    budujWezly(); uklad(); legenda();
-    dopasujSzerokosc();
-    var cel = new URLSearchParams(location.search).get('osoba');
-    if (cel && wgId[cel]) pokazOsobe(wgId[cel]);
-  }).catch(function () { kontener.querySelector('.drzewo__ladowanie').textContent = 'Nie udało się wczytać drzewa.'; });
-
-  // ---------- węzły ----------
-  function budujWezly() {
-    osoby.forEach(function (o) {
-      var el = document.createElement('div');
-      el.className = 'wezel';
-      el.style.setProperty('--kolor', (linie[o.linia] || {}).kolor || '#9b8f7c');
-      el.setAttribute('role', 'button'); el.tabIndex = 0;
-      el.setAttribute('aria-label', o.imie + ' ' + o.daty);
-      var malz = o.malzonkowie.length ? '<span class="wezel__malz">' + bezpieczne(o.malzonkowie[0]) + (o.malzonkowie.length > 1 ? ' <i>+' + (o.malzonkowie.length - 1) + '</i>' : '') + '</span>' : '';
-      el.innerHTML = '<span class="wezel__imie">' + bezpieczne(o.imie) + '</span><span class="wezel__daty">' + esc(o.daty) + '</span>' + malz;
-      if (o.dzieci.length) {
-        var t = document.createElement('button');
-        t.type = 'button'; t.className = 'wezel__zwin';
-        t.setAttribute('aria-label', 'Zwiń lub rozwiń potomków: ' + o.imie);
-        t.textContent = '−';
-        t.addEventListener('click', function (e) { e.stopPropagation(); o.zwiniete = !o.zwiniete; t.textContent = o.zwiniete ? '+' + liczPotomkow(o) : '−'; el.classList.toggle('zwiniety', o.zwiniete); uklad(); });
-        el.appendChild(t);
-      }
-      el.addEventListener('click', function (e) { if (przesunieto || skala < 0.16) return; e.stopPropagation(); otworzKarte(o); });
-      el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); otworzKarte(o); } });
-      o.el = el; wezlyBox.appendChild(el);
-    });
-  }
-  function liczPotomkow(o) { var n = 0; o.dzieci.forEach(function (c) { n += 1 + liczPotomkow(c); }); return n; }
-
-  // ---------- układ (drzewo poziome, rodzic na środku dzieci) ----------
-  function uklad() {
-    var y = 0;
-    function poloz(o, x, widoczny) {
-      o.widoczny = widoczny;
-      o.x = x;
-      var dzieci = (!o.zwiniete && widoczny) ? o.dzieci : [];
-      o.dzieci.forEach(function (c) { if (o.zwiniete || !widoczny) ukryj(c); });
-      if (!dzieci.length) { o.y = y; y += WYS + ODST_Y; }
-      else {
-        var gora = y;
-        dzieci.forEach(function (c) { poloz(c, x + SZER + ODST_X, true); });
-        o.y = gora; // rodzic na wysokości pierwszego dziecka — jak w dawnym drzewie
-      }
-    }
-    function ukryj(o) { o.widoczny = false; o.dzieci.forEach(ukryj); }
-    korzenie.forEach(function (k, i) { if (i) y += 60; poloz(k, 0, true); });
-    var maxPok = 0;
-    osoby.forEach(function (o) {
-      o.el.style.display = o.widoczny ? '' : 'none';
-      if (o.widoczny) { o.el.style.transform = 'translate(' + o.x + 'px,' + o.y + 'px)'; if (o.x > maxPok) maxPok = o.x; }
-    });
-    szerokosc = maxPok + SZER; wysokosc = y;
-    scena.style.width = szerokosc + 'px'; scena.style.height = wysokosc + 'px';
-    svg.setAttribute('width', szerokosc); svg.setAttribute('height', wysokosc);
-    rysujLinie();
-  }
-  function rysujLinie() {
-    var sciezki = [];
-    osoby.forEach(function (o) {
-      if (!o.widoczny || o.zwiniete || !o.dzieci.length) return;
-      var x1 = o.x + SZER, y1 = o.y + WYS / 2;
-      o.dzieci.forEach(function (c) {
-        var x2 = c.x, y2 = c.y + WYS / 2, xm = x1 + ODST_X / 2;
-        var kol = (linie[c.linia] || {}).kolor || '#9b8f7c';
-        var d = y2 === y1 ? 'M' + x1 + ' ' + y1 + ' H' + x2
-          : 'M' + xm + ' ' + y1 + ' V' + (y2 - 10) + ' Q' + xm + ' ' + y2 + ' ' + (xm + 10) + ' ' + y2 + ' H' + x2;
-        sciezki.push('<path d="' + d + '" stroke="' + kol + '" vector-effect="non-scaling-stroke"/>');
-      });
-    });
-    svg.innerHTML = sciezki.join('');
-  }
-
-  // ---------- przybliżanie i przesuwanie ----------
-  function zastosuj(anim) {
-    scena.style.transition = anim ? 'transform .45s cubic-bezier(.22,.8,.24,1)' : 'none';
-    scena.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + skala + ')';
-    if (skalaInfo) skalaInfo.textContent = Math.round(skala * 100) + '%';
-    kontener.classList.toggle('drzewo--daleko', skala < 0.45);
-    kontener.classList.toggle('drzewo--mapa', skala < 0.16);
-  }
-  function przybliz(wsp, cx, cy, anim) {
-    var r = kontener.getBoundingClientRect();
-    if (cx === undefined) { cx = r.width / 2; cy = r.height / 2; }
-    var nowa = Math.min(2.2, Math.max(0.06, skala * wsp));
-    tx = cx - (cx - tx) * (nowa / skala); ty = cy - (cy - ty) * (nowa / skala); skala = nowa; zastosuj(anim);
-  }
-  function dopasujSzerokosc() {
-    var r = kontener.getBoundingClientRect();
-    skala = Math.max(0.55, Math.min(1, (r.width - 40) / szerokosc)); tx = 20; ty = 20; zastosuj(true);
-  }
-  function caleDrzewo() {
-    var r = kontener.getBoundingClientRect();
-    skala = Math.min((r.width - 40) / szerokosc, (r.height - 40) / wysokosc); tx = (r.width - szerokosc * skala) / 2; ty = 20; zastosuj(true);
-  }
-  document.getElementById('drzewoPlus').addEventListener('click', function () { przybliz(1.3, undefined, undefined, true); });
-  document.getElementById('drzewoMinus').addEventListener('click', function () { przybliz(1 / 1.3, undefined, undefined, true); });
-  document.getElementById('drzewoCale').addEventListener('click', caleDrzewo);
-  document.getElementById('drzewoSzerokosc').addEventListener('click', dopasujSzerokosc);
-  document.getElementById('drzewoRozwin').addEventListener('click', function () {
-    osoby.forEach(function (o) { o.zwiniete = false; o.el.classList.remove('zwiniety'); var t = o.el.querySelector('.wezel__zwin'); if (t) t.textContent = '−'; }); uklad();
+P.forEach(o => {
+  const e = document.createElement('div');
+  e.className = 'dk-os'; e.tabIndex = 0; e.setAttribute('role','button');
+  e.style.setProperty('--k', L[o.lin].kolor); e.style.setProperty('--w', W+'px'); e.style.setProperty('--h', H+'px');
+  e.innerHTML = `<b class="dk-im">${bb(o.im)}</b><span class="dk-dt">${esc(o.dt)}</span>` + (o.mz[0]?`<span class="dk-mz">∞ ${bb(o.mz[0].replace(/^\/?(\d?[mżp]\.|b\.ż\.)\s*/,'').replace(/\/$/,''))}${o.mz.length>1?' +'+(o.mz.length-1):''}</span>`:'') + (o.dz.length?`<span class="dk-zw" role="button" aria-label="Zwiń potomków">−</span>`:'');
+  e.addEventListener('click', ev => {
+    if (ev.target.classList.contains('dk-zw')) {
+      ev.stopPropagation();
+      const przed = o.e.getBoundingClientRect().top;
+      przelacz(o); uklad();
+      window.scrollBy(0, o.e.getBoundingClientRect().top - przed); // osoba zostaje w tym samym miejscu ekranu
+    } else karta(o);
   });
-  // kółko myszy = przybliżanie; gładzik (małe kroki) = przesuwanie, gest szczypania = przybliżanie
-  kontener.addEventListener('wheel', function (e) {
-    e.preventDefault();
-    var r = kontener.getBoundingClientRect();
-    var mysz = e.deltaMode === 1 || (Math.abs(e.deltaY) >= 40 && Math.abs(e.deltaX) < 2);
-    if (e.ctrlKey || e.metaKey || mysz) przybliz(Math.exp(-e.deltaY * (e.deltaMode === 1 ? 0.05 : 0.0018)), e.clientX - r.left, e.clientY - r.top, false);
-    else { tx -= e.deltaX; ty -= e.deltaY; zastosuj(false); }
-  }, { passive: false });
+  e.addEventListener('keydown', ev => { if (ev.key==='Enter') karta(o); });
+  o.e = e; siatka.appendChild(e);
+});
+function przelacz(o, stan) {
+  o.zw = stan===undefined ? !o.zw : stan;
+  o.e.classList.toggle('dk-zwi', o.zw);
+  const z = o.e.querySelector('.dk-zw'); if (z) z.textContent = o.zw ? '+'+ile(o) : '−';
+}
+function uklad() {
+  let y = 0;
+  const poloz = (o, vis) => {
+    o.v = vis; o.x = o.pok*(W+GX)+12;
+    const dz = (vis && !o.zw) ? o.dz : [];
+    if (!dz.length) { o.y = y; y += H+GY; o.dz.forEach(c=>ukryj(c)); }
+    else { const g = y; dz.forEach(c=>poloz(c,true)); o.y = g; }
+  };
+  const ukryj = o => { o.v = false; o.dz.forEach(ukryj); };
+  KOR.forEach((r,i) => { if (i) y += 40; poloz(r,true); });
+  P.forEach(o => { o.e.style.display = o.v?'':'none'; if (o.v) { o.e.style.left = o.x+'px'; o.e.style.top = (o.y+12)+'px'; } });
+  const w = (maxPok+1)*(W+GX)+12, h = y+24;
+  siatka.style.width = w+'px'; siatka.style.height = h+'px';
+  svg.setAttribute('width',w); svg.setAttribute('height',h);
+  svg.innerHTML = P.filter(o=>o.v&&!o.zw&&o.dz.length).map(o => o.dz.map(c => {
+    const x1=o.x+W, y1=o.y+12+H/2, x2=c.x, y2=c.y+12+H/2, xm=x1+GX/2;
+    const r = Math.min(8, Math.abs(y2-y1)/2), s = y2>y1?1:-1;
+    const d = Math.abs(y2-y1)<1 ? `M${x1} ${y1}H${x2}` : `M${x1} ${y1}H${xm-r}Q${xm} ${y1} ${xm} ${y1+s*r}V${y2-s*r}Q${xm} ${y2} ${xm+r} ${y2}H${x2}`;
+    return `<path d="${d}" stroke="${L[c.lin].kolor}"/>`;
+  }).join('')).join('');
+  skaluj();
+}
+function skaluj() {
+  wn.style.transform = `scale(${k})`;
+  const w = siatka.offsetWidth, h = siatka.offsetHeight + 44;
+  wn.style.width = w+'px';
+  ramka.style.height = (h*k)+'px';
+  document.getElementById('dkZoom').textContent = Math.round(k*100)+'%';
+}
+function dopasuj() { k = innerWidth < 700 ? 0.75 : 0.9; }
+function zoomDo(nowe, cx, cy) {
+  // cx, cy: punkt na ekranie, który ma zostać w miejscu
+  const r = ramka.getBoundingClientRect();
+  if (cx === undefined) { cx = r.left + ramka.clientWidth/2; cy = Math.min(innerHeight, r.bottom)/2 + Math.max(0, r.top)/2; }
+  nowe = Math.max(0.35, Math.min(1.6, nowe));
+  const px = (ramka.scrollLeft + cx - r.left) / k, py = (cy - r.top) / k;
+  k = nowe; skaluj();
+  ramka.scrollLeft = px*k - (cx - r.left);
+  const r2 = ramka.getBoundingClientRect();
+  window.scrollBy(0, (r2.top + py*k) - cy);
+}
+document.getElementById('dkWiecej').onclick = () => zoomDo(+(k+0.1).toFixed(2));
+document.getElementById('dkMniej').onclick = () => zoomDo(+(k-0.1).toFixed(2));
 
-  var wskazniki = {}, start = null, przesunieto = false;
-  kontener.addEventListener('pointerdown', function (e) {
-    if (e.target.closest('.wezel__zwin')) return;
-    wskazniki[e.pointerId] = { x: e.clientX, y: e.clientY };
-    kontener.setPointerCapture(e.pointerId);
-    przesunieto = false;
-    start = { tx: tx, ty: ty, skala: skala, p: kopiuj() };
-  });
-  function kopiuj() { var o = {}; for (var k in wskazniki) o[k] = { x: wskazniki[k].x, y: wskazniki[k].y }; return o; }
-  kontener.addEventListener('pointermove', function (e) {
-    if (!wskazniki[e.pointerId] || !start) return;
-    wskazniki[e.pointerId] = { x: e.clientX, y: e.clientY };
-    var ids = Object.keys(wskazniki);
-    if (ids.length === 1) {
-      var p0 = start.p[ids[0]]; if (!p0) return;
-      var dx = e.clientX - p0.x, dy = e.clientY - p0.y;
-      if (Math.abs(dx) + Math.abs(dy) > 4) { przesunieto = true; kontener.classList.add('przesuwanie'); }
-      tx = start.tx + dx; ty = start.ty + dy; zastosuj(false);
-    } else if (ids.length === 2) {
-      var a = wskazniki[ids[0]], b = wskazniki[ids[1]], a0 = start.p[ids[0]], b0 = start.p[ids[1]];
-      if (!a0 || !b0) { start = { tx: tx, ty: ty, skala: skala, p: kopiuj() }; return; }
-      var d0 = Math.hypot(a0.x - b0.x, a0.y - b0.y), d1 = Math.hypot(a.x - b.x, a.y - b.y);
-      var r = kontener.getBoundingClientRect();
-      var cx = (a.x + b.x) / 2 - r.left, cy = (a.y + b.y) / 2 - r.top;
-      var nowa = Math.min(2.2, Math.max(0.06, start.skala * d1 / d0));
-      tx = cx - (cx - start.tx) * (nowa / start.skala); ty = cy - (cy - start.ty) * (nowa / start.skala); skala = nowa;
-      przesunieto = true; zastosuj(false);
-    }
-  });
-  function koniec(e) {
-    delete wskazniki[e.pointerId];
-    start = Object.keys(wskazniki).length ? { tx: tx, ty: ty, skala: skala, p: kopiuj() } : null;
-    kontener.classList.remove('przesuwanie');
-    setTimeout(function () { przesunieto = false; }, 0);
+// Przesuwanie jak w mapach: mysz — przeciąganie z rozpędem; palce — natywne przewijanie; szczypanie — przybliżanie
+let ciag = null, ruszyl = false, rozped = null;
+const punkty = new Map();
+ramka.addEventListener('pointerdown', e => {
+  if (e.target.closest('.dk-zw')) return;
+  cancelAnimationFrame(rozped);
+  punkty.set(e.pointerId, {x:e.clientX, y:e.clientY});
+  if (e.pointerType === 'mouse' && e.button === 0) {
+    ciag = {x:e.clientX, y:e.clientY, t:performance.now(), vx:0, vy:0};
+    ruszyl = false;
   }
-  kontener.addEventListener('click', function (e) {
-    if (przesunieto || skala >= 0.16 || e.target.closest('.drzewo-karta')) return;
-    var r = kontener.getBoundingClientRect();
-    var cx = e.clientX - r.left, cy = e.clientY - r.top;
-    var nowa = 0.85; tx = cx - (cx - tx) * (nowa / skala); ty = cy - (cy - ty) * (nowa / skala); skala = nowa;
-    tx += r.width / 2 - cx; ty += r.height / 2 - cy; zastosuj(true);
-  });
-  kontener.addEventListener('pointerup', koniec);
-  kontener.addEventListener('pointercancel', koniec);
-
-  // ---------- wyszukiwanie ----------
-  var trafienia = [], aktywny = -1;
-  pole.addEventListener('input', function () {
-    var q = norm(pole.value.trim());
-    podpowiedzi.innerHTML = ''; aktywny = -1;
-    if (q.length < 2) { podpowiedzi.hidden = true; return; }
-    var slowa = q.split(/\s+/);
-    trafienia = osoby.filter(function (o) { return slowa.every(function (s) { return o.szukaj.indexOf(s) >= 0; }); }).slice(0, 12);
-    if (!trafienia.length) { podpowiedzi.innerHTML = '<li class="brak">Nie znaleziono — spróbuj samego imienia lub nazwiska</li>'; podpowiedzi.hidden = false; return; }
-    trafienia.forEach(function (o, i) {
-      var li = document.createElement('li');
-      li.setAttribute('role', 'option'); li.id = 'podp' + i;
-      li.innerHTML = '<span class="kropka" style="background:' + ((linie[o.linia] || {}).kolor) + '"></span><span><strong>' + bezpieczne(o.imie) + '</strong> <small>' + esc(o.daty) + '</small>' + (o.malzonkowie[0] ? '<br><small>' + bezpieczne(o.malzonkowie[0]) + '</small>' : '') + '</span>';
-      li.addEventListener('mousedown', function (e) { e.preventDefault(); wybierz(o); });
-      podpowiedzi.appendChild(li);
-    });
-    podpowiedzi.hidden = false; pole.setAttribute('aria-expanded', 'true');
-  });
-  pole.addEventListener('keydown', function (e) {
-    var el = podpowiedzi.querySelectorAll('li[role=option]');
-    if (e.key === 'ArrowDown') { e.preventDefault(); aktywny = Math.min(el.length - 1, aktywny + 1); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); aktywny = Math.max(0, aktywny - 1); }
-    else if (e.key === 'Enter') { e.preventDefault(); if (trafienia[Math.max(0, aktywny)]) wybierz(trafienia[Math.max(0, aktywny)]); return; }
-    else if (e.key === 'Escape') { podpowiedzi.hidden = true; return; }
-    el.forEach(function (x, i) { x.classList.toggle('on', i === aktywny); });
-    pole.setAttribute('aria-activedescendant', aktywny >= 0 ? 'podp' + aktywny : '');
-  });
-  pole.addEventListener('blur', function () { setTimeout(function () { podpowiedzi.hidden = true; }, 150); });
-  function wybierz(o) { podpowiedzi.hidden = true; pole.value = o.imie.replace(/<\/?b>/g, ''); pokazOsobe(o); }
-
-  function pokazOsobe(o) {
-    var p = o, zmiana = false;
-    while (p.rodzic >= 0) { p = wgId[p.rodzic]; if (p.zwiniete) { p.zwiniete = false; p.el.classList.remove('zwiniety'); p.el.querySelector('.wezel__zwin').textContent = '−'; zmiana = true; } }
-    if (zmiana) uklad();
-    var r = kontener.getBoundingClientRect();
-    skala = Math.max(skala, 0.9);
-    tx = r.width / 2 - (o.x + SZER / 2) * skala; ty = r.height / 2 - (o.y + WYS / 2) * skala;
-    zastosuj(true);
-    osoby.forEach(function (x) { x.el.classList.remove('wyrozniony', 'sciezka'); });
-    var q = o; while (q.rodzic >= 0) { q = wgId[q.rodzic]; q.el.classList.add('sciezka'); }
-    o.el.classList.add('wyrozniony');
-    otworzKarte(o);
+  if (punkty.size === 2) { const [a,b] = [...punkty.values()]; szczyp = {d:Math.hypot(a.x-b.x,a.y-b.y), k}; }
+});
+let szczyp = null;
+ramka.addEventListener('pointermove', e => {
+  if (punkty.has(e.pointerId)) punkty.set(e.pointerId, {x:e.clientX, y:e.clientY});
+  if (szczyp && punkty.size === 2) {
+    const [a,b] = [...punkty.values()];
+    zoomDo(szczyp.k * Math.hypot(a.x-b.x,a.y-b.y) / szczyp.d, (a.x+b.x)/2, (a.y+b.y)/2);
+    return;
   }
-
-  // ---------- karta osoby ----------
-  function otworzKarte(o) {
-    var lin = linie[o.linia] || {};
-    var przodkowie = [], q = o;
-    while (q.rodzic >= 0) { q = wgId[q.rodzic]; przodkowie.unshift(q); }
-    var h = '<button type="button" class="drzewo-karta__zamknij" aria-label="Zamknij">×</button>';
-    h += '<span class="drzewo-karta__linia"><span class="kropka" style="background:' + lin.kolor + '"></span>' + esc(lin.nazwa || '') + ' · ' + (o.pok + 1) + '. pokolenie</span>';
-    h += '<h3>' + bezpieczne(o.imie) + '</h3>';
-    if (o.daty) h += '<p class="drzewo-karta__daty">' + esc(o.daty.replace('–', '·')) + '</p>';
-    if (o.malzonkowie.length) h += '<ul class="drzewo-karta__malz">' + o.malzonkowie.map(function (m) { return '<li>' + bezpieczne(m.replace(/^\//, '').replace(/\/$/, '')) + '</li>'; }).join('') + '</ul>';
-    if (o.malz) h += '<p class="drzewo-karta__uwaga">Dziecko z ' + o.malz + '. małżeństwa rodzica</p>';
-    if (przodkowie.length) h += '<p class="drzewo-karta__tyt">Przodkowie</p><ol class="drzewo-karta__sciezka">' + przodkowie.map(function (a) { return '<li><a href="#" data-id="' + a.id + '">' + bezpieczne(a.imie) + '</a></li>'; }).join('') + '</ol>';
-    if (o.dzieci.length) h += '<p class="drzewo-karta__tyt">Dzieci (' + o.dzieci.length + ')</p><ul class="drzewo-karta__dzieci">' + o.dzieci.map(function (c) { return '<li><a href="#" data-id="' + c.id + '">' + bezpieczne(c.imie) + '</a> <small>' + esc(c.daty) + '</small></li>'; }).join('') + '</ul>';
-    karta.innerHTML = h;
-    karta.hidden = false;
-    karta.querySelector('.drzewo-karta__zamknij').addEventListener('click', function () { karta.hidden = true; osoby.forEach(function (x) { x.el.classList.remove('wyrozniony', 'sciezka'); }); });
-    karta.querySelectorAll('a[data-id]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); pokazOsobe(wgId[a.getAttribute('data-id')]); }); });
+  if (!ciag) return;
+  const dx = e.clientX - ciag.x, dy = e.clientY - ciag.y, t = performance.now(), dt = Math.max(1, t - ciag.t);
+  if (!ruszyl && Math.abs(dx) + Math.abs(dy) < 5) return;
+  if (!ruszyl) { ruszyl = true; ramka.classList.add('dk-ciagnie'); ramka.setPointerCapture(e.pointerId); }
+  ramka.scrollLeft -= dx; window.scrollBy(0, -dy);
+  ciag.vx = 0.8*(dx/dt) + 0.2*ciag.vx; ciag.vy = 0.8*(dy/dt) + 0.2*ciag.vy;
+  ciag.x = e.clientX; ciag.y = e.clientY; ciag.t = t;
+});
+function puscil(e) {
+  punkty.delete(e.pointerId);
+  if (punkty.size < 2) szczyp = null;
+  if (!ciag) return;
+  ramka.classList.remove('dk-ciagnie');
+  if (ruszyl && performance.now() - ciag.t < 80) {
+    let vx = ciag.vx*16, vy = ciag.vy*16;
+    const leci = () => {
+      vx *= 0.94; vy *= 0.94;
+      ramka.scrollLeft -= vx; window.scrollBy(0, -vy);
+      if (Math.abs(vx) + Math.abs(vy) > 0.4) rozped = requestAnimationFrame(leci);
+    };
+    rozped = requestAnimationFrame(leci);
   }
+  ciag = null;
+  setTimeout(() => { ruszyl = false; }, 0);
+}
+ramka.addEventListener('pointerup', puscil);
+ramka.addEventListener('pointercancel', puscil);
+ramka.addEventListener('click', e => { if (ruszyl) { e.stopPropagation(); e.preventDefault(); } }, true);
+// szczypanie na gładziku (przeglądarka zgłasza je jako kółko z Ctrl) i Ctrl + kółko myszy
+ramka.addEventListener('wheel', e => {
+  if (!e.ctrlKey && !e.metaKey) return;
+  e.preventDefault();
+  zoomDo(k * Math.exp(-Math.max(-40, Math.min(40, e.deltaY)) * 0.006), e.clientX, e.clientY);
+}, {passive:false});
+// Safari na Macu: gest szczypania
+let gk = null;
+ramka.addEventListener('gesturestart', e => { e.preventDefault(); gk = k; });
+ramka.addEventListener('gesturechange', e => { e.preventDefault(); zoomDo(gk * e.scale, e.clientX, e.clientY); });
+const zwBtn = document.getElementById('dkZwin'); let zwiniete = false;
+zwBtn.onclick = () => { zwiniete = !zwiniete; P.forEach(o => { if (o.dz.length) przelacz(o, zwiniete && o.pok>=2); }); zwBtn.textContent = zwiniete ? 'Rozwiń wszystko' : 'Zwiń do 3 pokoleń'; uklad(); };
 
-  // ---------- legenda: kliknięcie podświetla linię ----------
-  function legenda() {
-    var box = document.getElementById('drzewoLegenda');
-    var aktywna = null;
-    Object.keys(linie).forEach(function (k) {
-      if (k === 's') return;
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'linia-chip';
-      b.innerHTML = '<span class="kropka" style="background:' + linie[k].kolor + '"></span>' + esc(linie[k].nazwa);
-      b.addEventListener('click', function () {
-        aktywna = aktywna === k ? null : k;
-        box.querySelectorAll('.linia-chip').forEach(function (x) { x.classList.toggle('on', x === b && aktywna); });
-        kontener.classList.toggle('drzewo--filtr', !!aktywna);
-        osoby.forEach(function (o) { o.el.classList.toggle('w-linii', o.linia === aktywna); });
-        if (aktywna) {
-          var pierwsza = osoby.filter(function (o) { return o.linia === k && o.widoczny; }).sort(function (a, c) { return a.pok - c.pok; })[0];
-          if (pierwsza) { var r = kontener.getBoundingClientRect(); skala = Math.max(Math.min(skala, 0.7), 0.35); tx = 30 - pierwsza.x * skala + 20; ty = r.height / 3 - pierwsza.y * skala; zastosuj(true); }
-        }
-      });
-      box.appendChild(b);
-    });
-  }
+// linie rodu
+const ln = document.getElementById('dkLinie');
+Object.entries(L).filter(([k])=>k!=='s').forEach(([kl,v]) => {
+  const b = document.createElement('button'); b.className = 'dk-chip';
+  b.innerHTML = `<span class="dk-kr" style="background:${v.kolor}"></span>${esc(v.nazwa)}`;
+  b.onclick = () => { const o = P.filter(p=>p.lin===kl).sort((a,c)=>a.pok-c.pok)[0]; pokaz(o,false); };
+  ln.appendChild(b);
+});
+
+// karta osoby
+const K = document.getElementById('dkKarta');
+function karta(o) {
+  const prz = []; let q = o; while (q.rodz>=0) { q = P[q.rodz]; prz.unshift(q); }
+  K.innerHTML = `<button class="dk-x" aria-label="Zamknij">×</button><span class="dk-ln"><span class="dk-kr" style="background:${L[o.lin].kolor}"></span>${esc(L[o.lin].nazwa)} · ${rzym[o.pok]} pokolenie</span><h2>${bb(o.im)}</h2><div style="color:var(--sep)">${esc(o.dt.replace('–','·'))}</div>`
+   + (o.mz.length?`<ul class="dk-mzl">${o.mz.map(m=>`<li>${bb(m.replace(/^\//,'').replace(/\/$/,''))}</li>`).join('')}</ul>`:'')
+   + (o.malz?`<p style="font-size:13px;color:var(--sep);margin:8px 0 0">Dziecko z ${o.malz}. małżeństwa rodzica</p>`:'')
+   + (prz.length?`<h3>Przodkowie</h3><ul>${prz.map(a=>`<li><a data-id="${a.id}">${bb(a.im)}</a></li>`).join('')}</ul>`:'')
+   + (o.dz.length?`<h3>Dzieci (${o.dz.length})</h3><ul>${o.dz.map(c=>`<li><a data-id="${c.id}">${bb(c.im)}</a> <small style="color:var(--sep)">${esc(c.dt)}</small></li>`).join('')}</ul>`:'');
+  K.hidden = false;
+  K.querySelector('.dk-x').onclick = () => { K.hidden = true; P.forEach(p=>p.e.classList.remove('dk-hl','przodek')); };
+  K.querySelectorAll('a[data-id]').forEach(a => a.onclick = () => pokaz(P[a.dataset.id], true));
+  P.forEach(p=>p.e.classList.remove('dk-hl','przodek')); o.e.classList.add('dk-hl'); prz.forEach(a=>a.e.classList.add('dk-przodek'));
+}
+function pokaz(o, otworz) {
+  let q = o, zm = false; while (q.rodz>=0) { q = P[q.rodz]; if (q.zw) { przelacz(q,false); zm = true; } }
+  if (zm) uklad();
+  const r = ramka.getBoundingClientRect();
+  ramka.scrollTo({left: Math.max(0, o.x*k - ramka.clientWidth/2 + W*k/2), behavior:'smooth'});
+  window.scrollTo({top: window.scrollY + r.top + (o.y+56)*k - innerHeight/2, behavior:'smooth'});
+  if (otworz!==false) karta(o); else { P.forEach(p=>p.e.classList.remove('dk-hl','przodek')); o.e.classList.add('dk-hl'); }
+}
+
+// wyszukiwarka
+const q = document.getElementById('dkSzukaj'), pd = document.getElementById('dkPodp'); let tr = [], ak = -1;
+q.addEventListener('input', () => {
+  const s = norm(q.value.trim()).split(/\s+/).filter(Boolean); ak = -1;
+  if (!s.length || q.value.trim().length<2) { pd.hidden = true; return; }
+  tr = P.filter(o => s.every(w => o.s.includes(w))).slice(0,12);
+  pd.innerHTML = tr.length ? tr.map((o,i)=>`<li data-i="${i}"><span class="dk-kr" style="background:${L[o.lin].kolor}"></span><span><strong>${bb(o.im)}</strong> <small>${esc(o.dt)}</small>${o.mz[0]?'<br><small>'+bb(o.mz[0])+'</small>':''}</span></li>`).join('') : '<li><small>Nie znaleziono — spróbuj samego nazwiska</small></li>';
+  pd.hidden = false;
+  pd.querySelectorAll('li[data-i]').forEach(li => li.onmousedown = e => { e.preventDefault(); wybierz(tr[li.dataset.i]); });
+});
+q.addEventListener('keydown', e => {
+  const li = pd.querySelectorAll('li[data-i]');
+  if (e.key==='ArrowDown') { e.preventDefault(); ak = Math.min(li.length-1, ak+1); }
+  else if (e.key==='ArrowUp') { e.preventDefault(); ak = Math.max(0, ak-1); }
+  else if (e.key==='Enter') { e.preventDefault(); if (tr[Math.max(0,ak)]) wybierz(tr[Math.max(0,ak)]); return; }
+  else if (e.key==='Escape') { pd.hidden = true; return; }
+  li.forEach((x,i)=>x.classList.toggle('on', i===ak));
+});
+q.addEventListener('blur', () => setTimeout(()=>pd.hidden = true, 150));
+function wybierz(o) { pd.hidden = true; q.value = o.im.replace(/<\/?b>/g,''); pokaz(o, true); }
+
+uklad(); dopasuj(); skaluj();
+addEventListener('resize', () => skaluj());
+var cel = new URLSearchParams(location.search).get('osoba');
+if (cel && P[cel]) setTimeout(function () { pokaz(P[cel], true); }, 200);
+}).catch(function () { DK.insertAdjacentHTML('afterbegin', '<p style="padding:24px;color:#7a6548">Nie udało się wczytać drzewa.</p>'); });
 })();
