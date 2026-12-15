@@ -63,8 +63,9 @@ function uklad() {
     const x1=o.x+W, y1=o.y+12+H/2, x2=c.x, y2=c.y+12+H/2, xm=x1+GX/2;
     const r = Math.min(8, Math.abs(y2-y1)/2), s = y2>y1?1:-1;
     const d = Math.abs(y2-y1)<1 ? `M${x1} ${y1}H${x2}` : `M${x1} ${y1}H${xm-r}Q${xm} ${y1} ${xm} ${y1+s*r}V${y2-s*r}Q${xm} ${y2} ${xm+r} ${y2}H${x2}`;
-    return `<path d="${d}" stroke="${L[c.lin].kolor}"/>`;
+    return `<path data-c="${c.id}" d="${d}" stroke="${L[c.lin].kolor}"/>`;
   }).join('')).join('');
+  if (wybrana) { const prz = []; let a = wybrana; while (a.rodz>=0) { a = P[a.rodz]; prz.unshift(a); } zaznacz(wybrana, prz); }
   skaluj();
 }
 function skaluj() {
@@ -170,17 +171,43 @@ function karta(o) {
    + (prz.length?`<h3>Przodkowie</h3><ul>${prz.map(a=>`<li><a data-id="${a.id}">${bb(a.im)}</a></li>`).join('')}</ul>`:'')
    + (o.dz.length?`<h3>Dzieci (${o.dz.length})</h3><ul>${o.dz.map(c=>`<li><a data-id="${c.id}">${bb(c.im)}</a> <small style="color:var(--sep)">${esc(c.dt)}</small></li>`).join('')}</ul>`:'');
   K.hidden = false;
-  K.querySelector('.dk-x').onclick = () => { K.hidden = true; P.forEach(p=>p.e.classList.remove('dk-hl','przodek')); };
+  K.querySelector('.dk-x').onclick = () => { K.hidden = true; odznacz(); };
   K.querySelectorAll('a[data-id]').forEach(a => a.onclick = () => pokaz(P[a.dataset.id], true));
-  P.forEach(p=>p.e.classList.remove('dk-hl','przodek')); o.e.classList.add('dk-hl'); prz.forEach(a=>a.e.classList.add('dk-przodek'));
+  zaznacz(o, prz);
 }
 function pokaz(o, otworz) {
   let q = o, zm = false; while (q.rodz>=0) { q = P[q.rodz]; if (q.zw) { przelacz(q,false); zm = true; } }
   if (zm) uklad();
   const r = ramka.getBoundingClientRect();
-  ramka.scrollTo({left: Math.max(0, o.x*k - ramka.clientWidth/2 + W*k/2), behavior:'smooth'});
-  window.scrollTo({top: window.scrollY + r.top + (o.y+56)*k - innerHeight/2, behavior:'smooth'});
-  if (otworz!==false) karta(o); else { P.forEach(p=>p.e.classList.remove('dk-hl','przodek')); o.e.classList.add('dk-hl'); }
+  ramka.scrollLeft = Math.max(0, o.x*k - ramka.clientWidth/2 + W*k/2);
+  const celY = innerWidth < 700 ? innerHeight*0.36 : innerHeight/2;
+  window.scrollTo({top: window.scrollY + r.top + (o.y+56)*k - celY, behavior:'smooth'});
+  if (otworz!==false) karta(o); else { const prz = []; let a = o; while (a.rodz>=0) { a = P[a.rodz]; prz.unshift(a); } zaznacz(o, prz); }
+}
+// Zaznaczenie osoby: jej linia (przodkowie i łączące ich kreski) w złocie, reszta przygaszona, pasek „Jesteś tu”
+var wybrana = null;
+const SC = document.getElementById('dkSciezka');
+function zaznacz(o, prz) {
+  wybrana = o;
+  P.forEach(p => p.e.classList.remove('dk-hl','dk-przodek'));
+  o.e.classList.add('dk-hl'); prz.forEach(a => a.e.classList.add('dk-przodek'));
+  ramka.classList.add('dk-zazn');
+  const naSciezce = new Set(prz.map(a=>a.id).concat(o.id));
+  svg.querySelectorAll('path').forEach(pth => pth.classList.toggle('dk-sc', naSciezce.has(+pth.dataset.c)));
+  if (SC) {
+    SC.innerHTML = '<span class="dk-sc-tyt">Jesteś tu:</span>' + prz.concat(o).map((a,i,arr) => `<button type="button" class="dk-sc-os${i===arr.length-1?' dk-sc-ja':''}" data-id="${a.id}"><span class="dk-kr" style="background:${L[a.lin].kolor}"></span>${bb(a.im)}</button>`).join('<span class="dk-sc-strz" aria-hidden="true">›</span>') + '<button type="button" class="dk-sc-x" aria-label="Wyczyść zaznaczenie">×</button>';
+    SC.hidden = false;
+    SC.querySelectorAll('[data-id]').forEach(b => b.onclick = () => pokaz(P[b.dataset.id], true));
+    SC.querySelector('.dk-sc-x').onclick = () => { K.hidden = true; odznacz(); };
+    SC.scrollLeft = SC.scrollWidth;
+  }
+}
+function odznacz() {
+  wybrana = null;
+  P.forEach(p => p.e.classList.remove('dk-hl','dk-przodek'));
+  ramka.classList.remove('dk-zazn');
+  svg.querySelectorAll('path.dk-sc').forEach(pth => pth.classList.remove('dk-sc'));
+  if (SC) SC.hidden = true;
 }
 
 // wyszukiwarka

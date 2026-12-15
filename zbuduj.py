@@ -35,6 +35,11 @@ SZABLON = czytaj(os.path.join(ZRODLA, 'szablon', 'strona.html'))
 NAGLOWEK = czytaj(os.path.join(ZRODLA, 'szablon', 'naglowek.html'))
 ROK = str(datetime.date.today().year)
 
+import hashlib
+def wersja(rel):
+    p = os.path.join(WYJSCIE, rel)
+    return hashlib.md5(open(p, 'rb').read()).hexdigest()[:8] if os.path.exists(p) else '1'
+
 def wczytaj_strone(p):
     t = czytaj(p)
     m = re.match(r'\s*<!--strona\s*(\{.*?\})\s*-->\s*', t, re.S)
@@ -160,7 +165,7 @@ def main():
             skrypty = ''.join(re.findall(r'<script\b.*?</script>', tresc, flags=re.S | re.I))
             tresc_bez = re.sub(r'<script\b.*?</script>', '', tresc, flags=re.S | re.I)
             for s in dane.get('skrypty', []):
-                skrypty += f'\n<script src="{root}{s}"></script>'
+                skrypty += f'\n<script src="{root}{s}?v={wersja(s)}"></script>'
             head = '\n'.join(h.replace('{{ROOT}}', root) for h in dane.get('head', []))
             if uklad == 'glowna':
                 naglowek = ''
@@ -179,6 +184,8 @@ def main():
                 .replace('{{TYTUL_PELNY}}', html.escape(tytul_pelny))
                 .replace('{{OPIS}}', html.escape(dane.get('opis') or f'{tytul} — archiwum rodzinne Klanu Ładomirskich i Kraińskich.'))
                 .replace('{{ROK}}', ROK)
+                .replace('assets/css/styl.css"', 'assets/css/styl.css?v=' + wersja('assets/css/styl.css') + '"')
+                .replace('assets/js/strona.js"', 'assets/js/strona.js?v=' + wersja('assets/js/strona.js') + '"')
                 .replace('{{SKRYPTY}}', skrypty)
                 .replace('{{ROOT}}', root)
                 .replace('{{TRESC}}', tresc_bez)

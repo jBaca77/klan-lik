@@ -314,6 +314,33 @@ svg.dk-lin path{fill:none;stroke-width:1.6;stroke-opacity:.7}
 .dk-karta a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gold-light);cursor:pointer}
 .dk-stopka{max-width:900px;margin:18px auto 40px;padding:0 16px;text-align:center;font-size:14px;color:var(--sepia)}
 .dk-pasek{max-width:1240px}
+
+/* tło wykresu w odcieniu strony, karty osób białe — wyraźny kontrast */
+.dk-ramka{background-color:#efe7d9;background-image:radial-gradient(rgba(155,125,74,.16) 1px,transparent 1px);background-size:22px 22px;border:1px solid var(--sepia-pale);box-shadow:inset 0 2px 10px rgba(30,26,20,.04)}
+.dk-pok{background:var(--green-dark);border-bottom:0}
+.dk-pok span{color:var(--gold-light)}
+.dk-os{background:#fff;border:1px solid rgba(155,125,74,.18);box-shadow:0 2px 6px rgba(30,26,20,.06),0 8px 20px rgba(30,26,20,.05)}
+.dk-os:hover{border-color:var(--gold-light);box-shadow:0 10px 26px rgba(30,26,20,.14)}
+.dk-lin path{stroke-opacity:.75;stroke-width:1.8;transition:stroke-opacity .3s,stroke-width .3s}
+/* zaznaczona osoba i jej linia */
+.dk-ramka.dk-zazn .dk-os{opacity:.5;transition:opacity .3s}
+.dk-ramka.dk-zazn .dk-os.dk-hl,.dk-ramka.dk-zazn .dk-os.dk-przodek{opacity:1}
+.dk-ramka.dk-zazn .dk-lin path{stroke-opacity:.22}
+.dk-ramka.dk-zazn .dk-lin path.dk-sc{stroke:var(--gold)!important;stroke-opacity:1;stroke-width:3.5}
+.dk-os.dk-przodek{background:#fbf3df;border:2px solid var(--gold-light)}
+.dk-os.dk-hl{background:#fff8e6;border:2px solid var(--gold);box-shadow:0 0 0 6px rgba(200,169,110,.35),0 14px 30px rgba(30,26,20,.18)}
+/* pasek „Jesteś tu” */
+.dk-sciezka{flex-basis:100%;display:flex;align-items:center;gap:6px;overflow-x:auto;padding:8px 4px 2px;border-top:1px solid var(--sepia-pale);scrollbar-width:thin}
+.dk-sciezka[hidden]{display:none}
+.dk-sc-tyt{flex:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);margin-right:4px}
+.dk-sc-os{flex:none;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--sepia-pale);background:#fff;cursor:pointer;font:inherit;font-size:13px;white-space:nowrap}
+.dk-sc-os .dk-kr{margin:0;width:8px;height:8px;flex-basis:8px}
+.dk-sc-os:hover{border-color:var(--gold-light)}
+.dk-sc-ja{background:var(--gold-light);border-color:var(--gold-light);font-weight:600}
+.dk-sc-strz{flex:none;color:var(--gold)}
+.dk-sc-x{flex:none;margin-left:auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--sepia-pale);background:#fff;cursor:pointer;font-size:18px;line-height:1;color:var(--sepia)}
+.dk-pasek:has(.dk-sciezka:not([hidden])){border-radius:28px}
+@media(max-width:700px){.dk-karta{max-height:44vh;left:8px;right:8px;bottom:8px;width:auto}}
 .dk-ramka{margin-left:16px;margin-right:16px}
 @media(max-width:700px){.dk-ramka{margin-left:8px;margin-right:8px}}
 
