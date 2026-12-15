@@ -1,0 +1,12905 @@
+{
+"tytul": "Zestawienie XV pokoleń z Krainki Kraińskich h. Jelita",
+"wstep": [
+"Zestawienie XV pokoleń z Krainki Kraińskich h. Jelita z wyszczególnieniem wszystkich potomków po mieczu i kądzieli Antoniego i Pekli z Łazowskich Kraińskich z Hermanowic.",
+"W roku 1950 z okazji dwusetnej rocznicy zawarcia Ich związku małżeńskiego opracował praprawnuk Antoni Kraiński.",
+"",
+"Wedle ustnych tradycji przekazywanych domu tego sukcesorom, kolebką rodu z Krajna i Krainki Kraińskich h. Jelita była ziemia Sieradzka.",
+"W niej to urodził się i żył sławny z bitwy pod Płowcami w 1331 r. pierwszy historyczny Jelitczyk Florian Szary (o którym pisze Bartosz Paprocki w „Herbach Rycerstwa Polskiego” wydanych w 1584 r. przy klejnocie Koźlarogi).",
+"Trzej z wnuków Floriana walecznie stawali w 1410 r. w grunwaldzkiej potrzebie. Jeden z nich w dziale rodzinnym z ojcowskiego mienia dostał łany krajne (leżące na kraju włości), stąd pisał się z Krajna, potem z Krainki i tak też powstało później nazwisko Kraiński.",
+"W 1454 wymienia Piotra z Krajna Maciej z Miechowa w „Regestrum Miraculorum”.",
+"Za Króla Olbrachta żyjący współcześnie Kraiński (ojciec kilku córek i syna) wyrusza w 1494 r. wraz z szesnastoletnim jedynakiem na wyprawę bukowińską, w czasie której ginie.",
+"Syn jego po kilkuletniej niewoli wołoskiej wraca do kraju w pierwszych latach XVI w. Wycieńczonego niewolą, podróżą i chorobą przygarniają Hermanowscy w Hermanowicach koło Przemyśla i przywracają go do zdrowia. Stąd młody Kraiński udaje się w Sieradzkie na swą ojcowiznę, ale bez dokumentów rodzinnych, które przechowywane ówczesnym zwyczajem za cholewą zaginęły wraz ze śmiercią ojca. Majątek ojcowski zostaje podzielony między zamężne siostry. Nie mogąc udowodnić swoich praw do majątku, powraca na ziemię ruską i tam osiada. Na okazywaniu rycerstwa w Sądowej Wiszni legitymują Kraińskiego współtowarzysze wyprawy bukowińskiej i niewoli wołoskiej.",
+"Od XVI w. zaczyna się historia rodu Kraińskich poparta dokumentami. Najdawniejszy dokument to wzmianka o Kraińskich w dziale między Hermanowskimi a Gatoszami w 1560 r.",
+"Następny to legitymacja szlachectwa Wojciecha Kraińskiego i czterech jego braci w grodzie przemyskim dn. 6 VIII 1609 r. Lib. 133 pag. 1350, według której:"
+],
+"galezie": {
+"p": {
+"nazwa": "Przodkowie (od XV w.)",
+"kolor": "#c9a227",
+"od": [
+1
+]
+},
+"i": {
+"nazwa": "Ignacy — Leszczowate",
+"kolor": "#c8684f",
+"od": [
+27
+]
+},
+"k": {
+"nazwa": "Kajetan — Kotowa Wola",
+"kolor": "#c98a9a",
+"od": [
+28
+]
+},
+"m": {
+"nazwa": "Mateusz — Hermanowice",
+"kolor": "#2f7d4a",
+"od": [
+29
+]
+},
+"a": {
+"nazwa": "Antonina Załęska",
+"kolor": "#5f9a3a",
+"od": [
+30
+]
+},
+"g": {
+"nazwa": "Agnieszka Załęska",
+"kolor": "#8fa53a",
+"od": [
+31
+]
+},
+"o": {
+"nazwa": "Pozostałe gałęzie",
+"kolor": "#8a7a66",
+"od": [
+23,
+32,
+33,
+21,
+19,
+20,
+17,
+12,
+13,
+15,
+16,
+9,
+10,
+3,
+4,
+6,
+7
+]
+}
+},
+"osoby": [
+{
+"id": 1,
+"rodzic": -1,
+"pok": 0,
+"imie": "Jan Kraiński",
+"opis": [
+{
+"t": "ur. około 1478 r."
+}
+],
+"malz": {
+"imie": "ż. Bańkowska",
+"opis": []
+}
+},
+{
+"id": 2,
+"rodzic": 1,
+"pok": 1,
+"imie": "Andrzej Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Młodkowska",
+"opis": []
+}
+},
+{
+"id": 3,
+"rodzic": 2,
+"pok": 2,
+"imie": "Jakób Kraiński",
+"opis": []
+},
+{
+"id": 4,
+"rodzic": 2,
+"pok": 2,
+"imie": "Wawrzyniec Kraiński",
+"opis": []
+},
+{
+"id": 5,
+"rodzic": 2,
+"pok": 2,
+"imie": "Krzysztof Kraiński",
+"opis": [
+{
+"t": "ur. 1556"
+},
+{
+"t": "zm. 1618"
+},
+{
+"t": "w Łaszczowie i Hermanowicach"
+},
+{
+"t": "superintendent i kaznodzieja ariański w Opolu i Lublinie"
+},
+{
+"t": "autor wielu dzieł po polsku tłoczonych po części we własnej drukarni w Łaszczowie"
+}
+],
+"malz": {
+"imie": "ż. Anna Bieganska",
+"opis": []
+}
+},
+{
+"id": 6,
+"rodzic": 2,
+"pok": 2,
+"imie": "Błażej Kraiński",
+"opis": []
+},
+{
+"id": 7,
+"rodzic": 2,
+"pok": 2,
+"imie": "Wojciech Kraiński",
+"opis": []
+},
+{
+"id": 8,
+"rodzic": 5,
+"pok": 3,
+"imie": "Samuel Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Anna Żurowska",
+"opis": []
+}
+},
+{
+"id": 9,
+"rodzic": 5,
+"pok": 3,
+"imie": "Jan Kraiński",
+"opis": []
+},
+{
+"id": 10,
+"rodzic": 5,
+"pok": 3,
+"imie": "Zofia Kraińska",
+"opis": []
+},
+{
+"id": 11,
+"rodzic": 8,
+"pok": 4,
+"imie": "Stanisław-Samuel Kraiński",
+"opis": [
+{
+"t": "wojski płocki, administrator starostw na przemyskiego 1661"
+},
+{
+"t": "Lib. 122 pag. 1277"
+},
+{
+"t": "A.G. Przem. 1645 t. 99 p. 21"
+},
+{
+"t": "w Hermanowicach"
+}
+],
+"malz": {
+"imie": "ż. Konstancja Żeromska",
+"opis": []
+}
+},
+{
+"id": 12,
+"rodzic": 11,
+"pok": 5,
+"imie": "Jakub Kraiński",
+"opis": [
+{
+"t": "zmarł w 1686 r."
+}
+]
+},
+{
+"id": 13,
+"rodzic": 11,
+"pok": 5,
+"imie": "Aleksander Kraiński",
+"opis": []
+},
+{
+"id": 14,
+"rodzic": 11,
+"pok": 5,
+"imie": "Krzysztof Kraiński",
+"opis": [
+{
+"t": "pisarz ziemski i łowczy sieradzki w Hermanowicach"
+},
+{
+"t": "powrócił do katolicyzmu"
+}
+],
+"malz": {
+"imie": "ż. Katarzyna Gumowska",
+"opis": []
+}
+},
+{
+"id": 15,
+"rodzic": 11,
+"pok": 5,
+"imie": "Marcin Kraiński",
+"opis": []
+},
+{
+"id": 16,
+"rodzic": 11,
+"pok": 5,
+"imie": "Wojciech Kraiński",
+"opis": [
+{
+"t": "nadania z roku 1748"
+}
+],
+"malz": {
+"imie": "1. ż. Łucja Młodecka",
+"opis": [
+{
+"t": "2. ż. Joanna Głębocka"
+}
+]
+}
+},
+{
+"id": 17,
+"rodzic": 14,
+"pok": 6,
+"imie": "Marcin-Bonifacy Kraiński",
+"opis": [
+{
+"t": "nabył w 1726 Stanisławczyk, w 1727 Prisrówkę, w 1737 Leszczowate"
+},
+{
+"t": "bezdzietny, zapisał Janowi"
+}
+],
+"malz": {
+"imie": "ż. Jan. Przedwojewska",
+"opis": []
+}
+},
+{
+"id": 18,
+"rodzic": 14,
+"pok": 6,
+"imie": "Jan Kraiński",
+"opis": [
+{
+"t": "w Hermanowicach"
+}
+],
+"malz": {
+"imie": "ż. Helena Dzwonowska z Rudenki i Steffkowej",
+"opis": []
+}
+},
+{
+"id": 19,
+"rodzic": 14,
+"pok": 6,
+"imie": "Józef Kraiński",
+"opis": [
+{
+"t": "w Nalle i Modzelowszczyźnie"
+},
+{
+"t": "chorąży znaku pancernego"
+}
+]
+},
+{
+"id": 20,
+"rodzic": 16,
+"pok": 6,
+"imie": "Michał Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Gawlikowska w Cyllowie",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 21,
+"rodzic": 18,
+"pok": 7,
+"imie": "Marcin Kraiński Kraiński",
+"opis": [
+{
+"t": "karmelita bosy"
+}
+]
+},
+{
+"id": 22,
+"rodzic": 18,
+"pok": 7,
+"imie": "Antoni Kraiński",
+"opis": [
+{
+"t": "stolnik i miecznik przemyski"
+},
+{
+"t": "ur. 13.VI.1722"
+},
+{
+"t": "zm. 1765"
+},
+{
+"t": "ślub 8.VI.1750"
+}
+],
+"malz": {
+"imie": "ż. Tekla Łazowska † 1796 w Hermanowicach",
+"opis": []
+}
+},
+{
+"id": 23,
+"rodzic": 18,
+"pok": 7,
+"imie": "Teresa Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. Józef (Jakub) Otocki w Słubnie",
+"opis": []
+}
+},
+{
+"id": 24,
+"rodzic": 23,
+"pok": 8,
+"imie": "Antoni Otocki Otocki",
+"opis": []
+},
+{
+"id": 25,
+"rodzic": 23,
+"pok": 8,
+"imie": "Dionizy Otocki Otocki",
+"opis": []
+},
+{
+"id": 26,
+"rodzic": 23,
+"pok": 8,
+"imie": "Agnieszka Otocka",
+"opis": [],
+"malz": {
+"imie": "m. Janowski",
+"opis": []
+}
+},
+{
+"id": 27,
+"rodzic": 22,
+"pok": 8,
+"imie": "Ignacy Kraiński",
+"opis": [
+{
+"t": "w Leszczowatem"
+}
+],
+"malz": {
+"imie": "ż. Anna Załęska",
+"opis": []
+}
+},
+{
+"id": 28,
+"rodzic": 22,
+"pok": 8,
+"imie": "Kajetan Kraiński",
+"opis": [
+{
+"t": "w Kotowej Woli"
+}
+],
+"malz": {
+"imie": "ż. Felicja Słotnicka",
+"opis": []
+}
+},
+{
+"id": 29,
+"rodzic": 22,
+"pok": 8,
+"imie": "Mateusz Kraiński",
+"opis": [
+{
+"t": "w Hermanowicach"
+}
+],
+"malz": {
+"imie": "ż. Teresa Wisłocka",
+"opis": []
+}
+},
+{
+"id": 30,
+"rodzic": 22,
+"pok": 8,
+"imie": "Antonina Kraińska",
+"opis": [
+{
+"t": "w Olszanicy"
+}
+],
+"malz": {
+"imie": "m. Mich. Załęski",
+"opis": []
+}
+},
+{
+"id": 31,
+"rodzic": 22,
+"pok": 8,
+"imie": "Agnieszka Kraińska",
+"opis": [
+{
+"t": "w Serednicy"
+}
+],
+"malz": {
+"imie": "m. Józef Załęski",
+"opis": []
+}
+},
+{
+"id": 32,
+"rodzic": 22,
+"pok": 8,
+"imie": "Klara Kraińska",
+"opis": [],
+"malz": {
+"imie": "1. m. Właszowski",
+"opis": [
+{
+"t": "2. m. Kędzierski"
+}
+]
+}
+},
+{
+"id": 33,
+"rodzic": 22,
+"pok": 8,
+"imie": "Helena Kraińska",
+"opis": [
+{
+"t": "zakonnica"
+}
+]
+},
+{
+"id": 34,
+"rodzic": 27,
+"pok": 9,
+"imie": "Roman Kraiński",
+"opis": [
+{
+"t": "w Leszczowatem"
+}
+],
+"malz": {
+"imie": "1. ż. J. Augustynowicz",
+"opis": [
+{
+"t": "2. ż. F. Starzeńska"
+}
+]
+}
+},
+{
+"id": 35,
+"rodzic": 27,
+"pok": 9,
+"imie": "Michał Kraiński",
+"opis": [
+{
+"t": "w Królestwie"
+}
+]
+},
+{
+"id": 36,
+"rodzic": 34,
+"pok": 10,
+"imie": "Edmund Kraiński",
+"opis": [
+{
+"t": "w Leszczowatem"
+},
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "ż. Katarzyna Różnicka",
+"opis": []
+}
+},
+{
+"id": 37,
+"rodzic": 34,
+"pok": 10,
+"imie": "Lucjan Kraiński",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+],
+"malz": {
+"imie": "ż. Olimpia Dwernicka",
+"opis": []
+}
+},
+{
+"id": 38,
+"rodzic": 36,
+"pok": 11,
+"imie": "Dr Wincenty Kraiński",
+"opis": [
+{
+"t": "w Parespie"
+}
+],
+"malz": {
+"imie": "ż. Helena Szumlańska",
+"opis": []
+}
+},
+{
+"id": 39,
+"rodzic": 36,
+"pok": 11,
+"imie": "Baltazara Kraińska",
+"opis": [
+{
+"t": "w Jaworniku Ruskim"
+}
+],
+"malz": {
+"imie": "m. Józef Jaruzelski",
+"opis": []
+}
+},
+{
+"id": 40,
+"rodzic": 36,
+"pok": 11,
+"imie": "Helena Kraińska",
+"opis": [
+{
+"t": "w Babicach sanoczanach"
+}
+],
+"malz": {
+"imie": "m. tenże Józef Jaruzelski",
+"opis": []
+}
+},
+{
+"id": 41,
+"rodzic": 38,
+"pok": 12,
+"imie": "Roman Kraiński",
+"opis": [
+{
+"t": "w Zabawie"
+}
+],
+"malz": {
+"imie": "ż. Janina Romanowska",
+"opis": []
+}
+},
+{
+"id": 42,
+"rodzic": 38,
+"pok": 12,
+"imie": "Edmund Kraiński",
+"opis": [
+{
+"t": "w Parespie"
+}
+],
+"malz": {
+"imie": "ż. Maria Budzyńska",
+"opis": []
+}
+},
+{
+"id": 43,
+"rodzic": 38,
+"pok": 12,
+"imie": "Maria Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. Eust. Horoch",
+"opis": []
+}
+},
+{
+"id": 44,
+"rodzic": 38,
+"pok": 12,
+"imie": "Emilia Kraińska",
+"opis": [
+{
+"t": "w Wolicy"
+}
+],
+"malz": {
+"imie": "m. inż. Marian Kuczyński",
+"opis": []
+}
+},
+{
+"id": 45,
+"rodzic": 38,
+"pok": 12,
+"imie": "Karolina Kraińska",
+"opis": [
+{
+"t": "w Leszczkowie"
+}
+],
+"malz": {
+"imie": "m. Roman Żurowski † 1943",
+"opis": []
+}
+},
+{
+"id": 46,
+"rodzic": 41,
+"pok": 13,
+"imie": "Roman Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Zofia Ułaczyńska",
+"opis": []
+}
+},
+{
+"id": 47,
+"rodzic": 41,
+"pok": 13,
+"imie": "Maria Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. Dr Wł. Fołtynowicz",
+"opis": []
+}
+},
+{
+"id": 48,
+"rodzic": 41,
+"pok": 13,
+"imie": "Włodzimierz Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Jadw. Tańkówna",
+"opis": []
+}
+},
+{
+"id": 49,
+"rodzic": 41,
+"pok": 13,
+"imie": "Adam Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Jadw. Brzeska",
+"opis": []
+}
+},
+{
+"id": 50,
+"rodzic": 46,
+"pok": 14,
+"imie": "Katarzyna Kraińska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 51,
+"rodzic": 46,
+"pok": 14,
+"imie": "Barbara Kraińska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 52,
+"rodzic": 46,
+"pok": 14,
+"imie": "Roman Kraiński",
+"opis": [],
+"dop": 1
+},
+{
+"id": 53,
+"rodzic": 48,
+"pok": 14,
+"imie": "Marek Kraiński",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 54,
+"rodzic": 48,
+"pok": 14,
+"imie": "Jacek Kraiński",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 55,
+"rodzic": 48,
+"pok": 14,
+"imie": "Maria Kraińska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 56,
+"rodzic": 48,
+"pok": 14,
+"imie": "Andrzej Kraiński",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 57,
+"rodzic": 42,
+"pok": 13,
+"imie": "Jerzy Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. …",
+"opis": []
+}
+},
+{
+"id": 58,
+"rodzic": 42,
+"pok": 13,
+"imie": "Leszek Kraiński",
+"opis": [
+{
+"t": "zm. 1942"
+}
+]
+},
+{
+"id": 59,
+"rodzic": 42,
+"pok": 13,
+"imie": "Stanisław Kraiński",
+"opis": []
+},
+{
+"id": 60,
+"rodzic": 44,
+"pok": 13,
+"imie": "Helena Kuczyńska",
+"opis": [],
+"malz": {
+"imie": "m. L. Biliński",
+"opis": []
+}
+},
+{
+"id": 61,
+"rodzic": 44,
+"pok": 13,
+"imie": "Jan Kuczyński",
+"opis": [],
+"malz": {
+"imie": "ż. Lippman",
+"opis": []
+}
+},
+{
+"id": 62,
+"rodzic": 44,
+"pok": 13,
+"imie": "Maria Kuczyńska",
+"opis": []
+},
+{
+"id": 63,
+"rodzic": 44,
+"pok": 13,
+"imie": "Andr. Kuczyński",
+"opis": [],
+"malz": {
+"imie": "ż. Englertówna",
+"opis": []
+}
+},
+{
+"id": 64,
+"rodzic": 44,
+"pok": 13,
+"imie": "Katarzyna Kuczyńska",
+"opis": []
+},
+{
+"id": 65,
+"rodzic": 44,
+"pok": 13,
+"imie": "Zofia Kuczyńska",
+"opis": []
+},
+{
+"id": 66,
+"rodzic": 61,
+"pok": 14,
+"imie": "Marian Kuczyński",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 67,
+"rodzic": 61,
+"pok": 14,
+"imie": "Andrzej Kuczyński",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 68,
+"rodzic": 61,
+"pok": 14,
+"imie": "Barbara Kuczyńska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 69,
+"rodzic": 63,
+"pok": 14,
+"imie": "Emilia Kuczyńska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 70,
+"rodzic": 63,
+"pok": 14,
+"imie": "Jan Kuczyński",
+"opis": [],
+"dop": 1
+},
+{
+"id": 71,
+"rodzic": 63,
+"pok": 14,
+"imie": "Jolanta Kuczyńska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 72,
+"rodzic": 63,
+"pok": 14,
+"imie": "Tadeusz Kuczyński",
+"opis": [],
+"dop": 1
+},
+{
+"id": 73,
+"rodzic": 63,
+"pok": 14,
+"imie": "Urszula Kuczyńska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 74,
+"rodzic": 39,
+"pok": 12,
+"imie": "Józef Jaruzelski",
+"opis": [],
+"malz": {
+"imie": "ż. Iza Krzyształowicz",
+"opis": []
+}
+},
+{
+"id": 75,
+"rodzic": 39,
+"pok": 12,
+"imie": "Maria Jaruzelska",
+"opis": [],
+"malz": {
+"imie": "1. m. C. Czajkowski",
+"opis": [
+{
+"t": "2. m. H. Abrahamowicz"
+}
+]
+}
+},
+{
+"id": 76,
+"rodzic": 74,
+"pok": 13,
+"imie": "Zbigniew Jaruzelski",
+"opis": [],
+"malz": {
+"imie": "ż. Koniecka",
+"opis": []
+}
+},
+{
+"id": 77,
+"rodzic": 74,
+"pok": 13,
+"imie": "Jadwiga Jaruzelska",
+"opis": [],
+"malz": {
+"imie": "m. Bogusław Horodyński",
+"opis": []
+}
+},
+{
+"id": 78,
+"rodzic": 74,
+"pok": 13,
+"imie": "Ewa Jaruzelska",
+"opis": [],
+"malz": {
+"imie": "m. Cybulski",
+"opis": []
+}
+},
+{
+"id": 79,
+"rodzic": 74,
+"pok": 13,
+"imie": "Maria Jaruzelska",
+"opis": [],
+"malz": {
+"imie": "m. Passakas",
+"opis": []
+}
+},
+{
+"id": 80,
+"rodzic": 74,
+"pok": 13,
+"imie": "Marcin Jaruzelski",
+"opis": []
+},
+{
+"id": 81,
+"rodzic": 74,
+"pok": 13,
+"imie": "Teresa Jaruzelska",
+"opis": []
+},
+{
+"id": 82,
+"rodzic": 76,
+"pok": 14,
+"imie": "Andrzej Jaruzelski",
+"opis": [],
+"dop": 1
+},
+{
+"id": 83,
+"rodzic": 76,
+"pok": 14,
+"imie": "Wojciech Jaruzelski",
+"opis": [],
+"dop": 1
+},
+{
+"id": 84,
+"rodzic": 77,
+"pok": 14,
+"imie": "Bogusław Horodyński",
+"opis": [],
+"dop": 1
+},
+{
+"id": 85,
+"rodzic": 77,
+"pok": 14,
+"imie": "Teresa Horodyńska",
+"opis": [],
+"malz": {
+"imie": "m. Roztworowski",
+"opis": []
+},
+"dop": 1
+},
+{
+"id": 86,
+"rodzic": 77,
+"pok": 14,
+"imie": "Zbigniew Horodyński",
+"opis": [],
+"dop": 1
+},
+{
+"id": 87,
+"rodzic": 78,
+"pok": 14,
+"imie": "Antoni Cybulski",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 88,
+"rodzic": 78,
+"pok": 14,
+"imie": "Jerzy Cybulski",
+"opis": [],
+"malz": {
+"imie": "ż. Wołoszczak",
+"opis": []
+},
+"n": 1,
+"dop": 1
+},
+{
+"id": 89,
+"rodzic": 85,
+"pok": 15,
+"imie": "Bogusław Roztworowski",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 90,
+"rodzic": 85,
+"pok": 15,
+"imie": "Barbara Roztworowska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 91,
+"rodzic": 88,
+"pok": 15,
+"imie": "Andrzej",
+"opis": [],
+"dop": 1
+},
+{
+"id": 92,
+"rodzic": 88,
+"pok": 15,
+"imie": "Teresa",
+"opis": [],
+"dop": 1
+},
+{
+"id": 93,
+"rodzic": 40,
+"pok": 12,
+"imie": "Ksawery Jaruzelski",
+"opis": [
+{
+"t": "w Kaczanówce"
+}
+],
+"malz": {
+"imie": "ż. Janina Świdrygiełło",
+"opis": []
+}
+},
+{
+"id": 94,
+"rodzic": 40,
+"pok": 12,
+"imie": "Janina Jaruzelska",
+"opis": [],
+"malz": {
+"imie": "m. Dominik Rzeszotarski",
+"opis": []
+}
+},
+{
+"id": 95,
+"rodzic": 93,
+"pok": 13,
+"imie": "Antoni Jaruzelski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Hoeber",
+"opis": []
+}
+},
+{
+"id": 96,
+"rodzic": 93,
+"pok": 13,
+"imie": "Katarzyna Jaruzelska",
+"opis": [],
+"malz": {
+"imie": "m. Stanisław Skwarczyński",
+"opis": []
+}
+},
+{
+"id": 97,
+"rodzic": 93,
+"pok": 13,
+"imie": "Anna Jaruzelska",
+"opis": [],
+"malz": {
+"imie": "m. Stanisław Suchodolski",
+"opis": []
+}
+},
+{
+"id": 98,
+"rodzic": 96,
+"pok": 14,
+"imie": "Janina Skwarczyńska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 99,
+"rodzic": 97,
+"pok": 14,
+"imie": "Wojciech Suchodolski",
+"opis": [],
+"dop": 1
+},
+{
+"id": 100,
+"rodzic": 97,
+"pok": 14,
+"imie": "Katarzyna Suchodolska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 101,
+"rodzic": 97,
+"pok": 14,
+"imie": "Marek Suchodolski",
+"opis": [],
+"dop": 1
+},
+{
+"id": 102,
+"rodzic": 94,
+"pok": 13,
+"imie": "Andrzej Rzeszotarski",
+"opis": []
+},
+{
+"id": 103,
+"rodzic": 94,
+"pok": 13,
+"imie": "Feliks Rzeszotarski",
+"opis": []
+},
+{
+"id": 104,
+"rodzic": 27,
+"pok": 9,
+"imie": "Ewa Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. Wrzeszcz",
+"opis": []
+}
+},
+{
+"id": 105,
+"rodzic": 27,
+"pok": 9,
+"imie": "Julia Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. Antoni Mroczkowski",
+"opis": []
+}
+},
+{
+"id": 106,
+"rodzic": 35,
+"pok": 10,
+"imie": "Antoni Kraiński",
+"opis": []
+},
+{
+"id": 107,
+"rodzic": 35,
+"pok": 10,
+"imie": "Wojciech Kraiński",
+"opis": []
+},
+{
+"id": 108,
+"rodzic": 35,
+"pok": 10,
+"imie": "Marceli Kraiński",
+"opis": []
+},
+{
+"id": 109,
+"rodzic": 104,
+"pok": 10,
+"imie": "Marcela Wrzeszcz",
+"opis": [],
+"malz": {
+"imie": "m. Ostryński",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 110,
+"rodzic": 105,
+"pok": 10,
+"imie": "Miecz. Mroczkowski",
+"opis": [
+{
+"t": "zm. 1863"
+}
+]
+},
+{
+"id": 111,
+"rodzic": 105,
+"pok": 10,
+"imie": "Ksawera Mroczkowska",
+"opis": [],
+"malz": {
+"imie": "m. Leopold Bystrzanowski",
+"opis": []
+}
+},
+{
+"id": 112,
+"rodzic": 105,
+"pok": 10,
+"imie": "Karolina Mroczkowska",
+"opis": [],
+"malz": {
+"imie": "1. m. Radziejewski",
+"opis": [
+{
+"t": "2. m. Gumowski"
+}
+]
+}
+},
+{
+"id": 113,
+"rodzic": 105,
+"pok": 10,
+"imie": "Konstancja Mroczkowska",
+"opis": []
+},
+{
+"id": 114,
+"rodzic": 105,
+"pok": 10,
+"imie": "Walentyna Mroczkowska",
+"opis": []
+},
+{
+"id": 115,
+"rodzic": 105,
+"pok": 10,
+"imie": "Henryka Mroczkowska",
+"opis": [],
+"malz": {
+"imie": "m. Gumowski",
+"opis": []
+}
+},
+{
+"id": 116,
+"rodzic": 105,
+"pok": 10,
+"imie": "Honorata Mroczkowska",
+"opis": [],
+"malz": {
+"imie": "1. m. Drohojowski",
+"opis": [
+{
+"t": "2. m. Odrzywolski"
+}
+]
+}
+},
+{
+"id": 117,
+"rodzic": 37,
+"pok": 11,
+"imie": "Julia Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. M. Dobrzyński",
+"opis": []
+}
+},
+{
+"id": 118,
+"rodzic": 37,
+"pok": 11,
+"imie": "Wład. Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Turzim",
+"opis": []
+}
+},
+{
+"id": 119,
+"rodzic": 117,
+"pok": 12,
+"imie": "Olimpia Dobrzyńska",
+"opis": [],
+"malz": {
+"imie": "m. W. Struszkiewicz",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 120,
+"rodzic": 119,
+"pok": 13,
+"imie": "Karol Struszkiewicz",
+"opis": []
+},
+{
+"id": 121,
+"rodzic": 111,
+"pok": 11,
+"imie": "Izabella Bystrzanowska",
+"opis": [],
+"malz": {
+"imie": "m. Zygmunt Odrzywolski",
+"opis": []
+}
+},
+{
+"id": 122,
+"rodzic": 111,
+"pok": 11,
+"imie": "Julia Bystrzanowska",
+"opis": []
+},
+{
+"id": 123,
+"rodzic": 111,
+"pok": 11,
+"imie": "Wanda Bystrzanowska",
+"opis": [],
+"malz": {
+"imie": "m. Justyn Dziubiński",
+"opis": []
+}
+},
+{
+"id": 124,
+"rodzic": 121,
+"pok": 12,
+"imie": "Jan Odrzywolski",
+"opis": []
+},
+{
+"id": 125,
+"rodzic": 121,
+"pok": 12,
+"imie": "Stefan Odrzywolski",
+"opis": []
+},
+{
+"id": 126,
+"rodzic": 121,
+"pok": 12,
+"imie": "Izabella Odrzywolska",
+"opis": [],
+"malz": {
+"imie": "m. J. Sigmunt",
+"opis": []
+}
+},
+{
+"id": 127,
+"rodzic": 124,
+"pok": 13,
+"imie": "Dr Zygm. Odrzywolski",
+"opis": []
+},
+{
+"id": 128,
+"rodzic": 124,
+"pok": 13,
+"imie": "Dr Witold Odrzywolski",
+"opis": []
+},
+{
+"id": 129,
+"rodzic": 125,
+"pok": 13,
+"imie": "Zdzisław Odrzywolski",
+"opis": []
+},
+{
+"id": 130,
+"rodzic": 126,
+"pok": 13,
+"imie": "Marian Sigmunt",
+"opis": [],
+"malz": {
+"imie": "ż. Maria Nowaczyńska",
+"opis": []
+}
+},
+{
+"id": 131,
+"rodzic": 129,
+"pok": 14,
+"imie": "Marek Odrzywolski",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 132,
+"rodzic": 129,
+"pok": 14,
+"imie": "Marta Odrzywolska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 133,
+"rodzic": 130,
+"pok": 14,
+"imie": "Ewa Sigmunt",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 134,
+"rodzic": 130,
+"pok": 14,
+"imie": "Marek Sigmunt",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 135,
+"rodzic": 123,
+"pok": 12,
+"imie": "Maria Dziubińska",
+"opis": []
+},
+{
+"id": 136,
+"rodzic": 123,
+"pok": 12,
+"imie": "Janina Dziubińska",
+"opis": [],
+"malz": {
+"imie": "m. Stan. Suchodolski",
+"opis": []
+}
+},
+{
+"id": 137,
+"rodzic": 123,
+"pok": 12,
+"imie": "Stan. Dziubiński",
+"opis": []
+},
+{
+"id": 138,
+"rodzic": 123,
+"pok": 12,
+"imie": "Antoni Dziubiński",
+"opis": [],
+"malz": {
+"imie": "ż. Maria Wolska",
+"opis": []
+}
+},
+{
+"id": 139,
+"rodzic": 123,
+"pok": 12,
+"imie": "Jadwiga Dziubińska",
+"opis": []
+},
+{
+"id": 140,
+"rodzic": 123,
+"pok": 12,
+"imie": "Miecz. Dziubiński",
+"opis": [],
+"malz": {
+"imie": "ż. H. Tymińska",
+"opis": []
+}
+},
+{
+"id": 141,
+"rodzic": 123,
+"pok": 12,
+"imie": "Zbigniew Dziubiński",
+"opis": []
+},
+{
+"id": 142,
+"rodzic": 123,
+"pok": 12,
+"imie": "Władysław Dziubiński",
+"opis": [],
+"malz": {
+"imie": "ż. Klementyna Dworska",
+"opis": []
+}
+},
+{
+"id": 143,
+"rodzic": 136,
+"pok": 13,
+"imie": "Feliks Suchodolski",
+"opis": [],
+"malz": {
+"imie": "ż. D. Markiewiczówna",
+"opis": []
+}
+},
+{
+"id": 144,
+"rodzic": 136,
+"pok": 13,
+"imie": "Piotr Suchodolski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Jurzyna",
+"opis": []
+}
+},
+{
+"id": 145,
+"rodzic": 136,
+"pok": 13,
+"imie": "Stan. Suchodolski",
+"opis": [],
+"malz": {
+"imie": "ż. Anna Jaruzelska (zob. wyżej: Anna m. Stanisław Suchodolski)",
+"opis": []
+}
+},
+{
+"id": 146,
+"rodzic": 136,
+"pok": 13,
+"imie": "Tadeusz Suchodolski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Bogusz",
+"opis": []
+}
+},
+{
+"id": 147,
+"rodzic": 144,
+"pok": 14,
+"imie": "Elżbieta Suchodolska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 148,
+"rodzic": 138,
+"pok": 13,
+"imie": "Justyn Dziubiński",
+"opis": []
+},
+{
+"id": 149,
+"rodzic": 138,
+"pok": 13,
+"imie": "Maria Dziubińska",
+"opis": [],
+"malz": {
+"imie": "m. Tad. Gutt",
+"opis": []
+}
+},
+{
+"id": 150,
+"rodzic": 138,
+"pok": 13,
+"imie": "Marian Dziubiński",
+"opis": []
+},
+{
+"id": 151,
+"rodzic": 138,
+"pok": 13,
+"imie": "Stan. Dziubiński",
+"opis": [],
+"malz": {
+"imie": "ż. Aniela",
+"opis": []
+}
+},
+{
+"id": 152,
+"rodzic": 138,
+"pok": 13,
+"imie": "Adam Dziubiński",
+"opis": []
+},
+{
+"id": 153,
+"rodzic": 138,
+"pok": 13,
+"imie": "Tad. Dziubiński",
+"opis": []
+},
+{
+"id": 154,
+"rodzic": 138,
+"pok": 13,
+"imie": "Wanda Dziubińska",
+"opis": [],
+"malz": {
+"imie": "m. A. Wachułka",
+"opis": []
+}
+},
+{
+"id": 155,
+"rodzic": 148,
+"pok": 14,
+"imie": "Stefania Dziubińska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 156,
+"rodzic": 148,
+"pok": 14,
+"imie": "Mieczysław Dziubiński",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 157,
+"rodzic": 154,
+"pok": 14,
+"imie": "Bogusław Wachułka",
+"opis": [],
+"dop": 1
+},
+{
+"id": 158,
+"rodzic": 154,
+"pok": 14,
+"imie": "Tadeusz Wachułka",
+"opis": [],
+"dop": 1
+},
+{
+"id": 159,
+"rodzic": 142,
+"pok": 13,
+"imie": "Jadwiga Dziubińska",
+"opis": []
+},
+{
+"id": 160,
+"rodzic": 142,
+"pok": 13,
+"imie": "Zbigniew Dziubiński",
+"opis": []
+},
+{
+"id": 161,
+"rodzic": 115,
+"pok": 11,
+"imie": "Maria Gumowska",
+"opis": [],
+"malz": {
+"imie": "m. C. Sobieszczański",
+"opis": []
+}
+},
+{
+"id": 162,
+"rodzic": 115,
+"pok": 11,
+"imie": "Aniela Gumowska",
+"opis": [],
+"malz": {
+"imie": "m. Jan Załęski",
+"opis": []
+}
+},
+{
+"id": 163,
+"rodzic": 161,
+"pok": 12,
+"imie": "Felicja Sobieszczańska",
+"opis": [],
+"malz": {
+"imie": "m. H. Brzezowski",
+"opis": []
+}
+},
+{
+"id": 164,
+"rodzic": 163,
+"pok": 13,
+"imie": "Ewa Brzezowska",
+"opis": []
+},
+{
+"id": 165,
+"rodzic": 163,
+"pok": 13,
+"imie": "Rita Brzezowska",
+"opis": []
+},
+{
+"id": 166,
+"rodzic": 116,
+"pok": 11,
+"imie": "Stan. Drohojowski",
+"opis": [],
+"malz": {
+"imie": "ż. Kelerman",
+"opis": []
+}
+},
+{
+"id": 167,
+"rodzic": 116,
+"pok": 11,
+"imie": "Zygm. Drohojowski",
+"opis": [],
+"malz": {
+"imie": "ż. Jadw. Załęska",
+"opis": []
+}
+},
+{
+"id": 168,
+"rodzic": 116,
+"pok": 11,
+"imie": "Róża Drohojowska",
+"opis": [],
+"malz": {
+"imie": "m. Pilich",
+"opis": []
+}
+},
+{
+"id": 169,
+"rodzic": 167,
+"pok": 12,
+"imie": "Krystyna Drohojowska",
+"opis": []
+},
+{
+"id": 170,
+"rodzic": 28,
+"pok": 9,
+"imie": "Salomea Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. Sylwester Olszewski",
+"opis": []
+}
+},
+{
+"id": 171,
+"rodzic": 28,
+"pok": 9,
+"imie": "Antonina Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. Ignacy Potocki",
+"opis": []
+}
+},
+{
+"id": 172,
+"rodzic": 170,
+"pok": 10,
+"imie": "Jan Olszewski",
+"opis": []
+},
+{
+"id": 173,
+"rodzic": 170,
+"pok": 10,
+"imie": "Leon Olszewski",
+"opis": []
+},
+{
+"id": 174,
+"rodzic": 170,
+"pok": 10,
+"imie": "Ludwika Olszewska",
+"opis": [
+{
+"t": "w Kotowej Woli"
+},
+{
+"t": "ślub 14.XI.1835 w Hermanowicach"
+}
+],
+"malz": {
+"imie": "m. Manswet Skrochowski",
+"opis": []
+}
+},
+{
+"id": 175,
+"rodzic": 170,
+"pok": 10,
+"imie": "Albert Olszewski",
+"opis": []
+},
+{
+"id": 176,
+"rodzic": 174,
+"pok": 11,
+"imie": "Feliks Skrochowski",
+"opis": [
+{
+"t": "ur. 1841"
+},
+{
+"t": "zm. 1920"
+},
+{
+"t": "w Ropie"
+}
+],
+"malz": {
+"imie": "ż. Julia Fedorowicz",
+"opis": []
+}
+},
+{
+"id": 177,
+"rodzic": 174,
+"pok": 11,
+"imie": "Ks. Eust. Skrochowski",
+"opis": []
+},
+{
+"id": 178,
+"rodzic": 174,
+"pok": 11,
+"imie": "Ignacy Skrochowski",
+"opis": [],
+"malz": {
+"imie": "ż. Celina Fedorowicz",
+"opis": []
+}
+},
+{
+"id": 179,
+"rodzic": 174,
+"pok": 11,
+"imie": "Izydora Skrochowska",
+"opis": [],
+"malz": {
+"imie": "m. Michał Fedorowicz",
+"opis": []
+}
+},
+{
+"id": 180,
+"rodzic": 176,
+"pok": 12,
+"imie": "Stanisław Skrochowski",
+"opis": []
+},
+{
+"id": 181,
+"rodzic": 176,
+"pok": 12,
+"imie": "Jan Skrochowski",
+"opis": []
+},
+{
+"id": 182,
+"rodzic": 176,
+"pok": 12,
+"imie": "Tadeusz Skrochowski",
+"opis": []
+},
+{
+"id": 183,
+"rodzic": 176,
+"pok": 12,
+"imie": "Kazimierz Skrochowski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Lubieńska",
+"opis": []
+}
+},
+{
+"id": 184,
+"rodzic": 176,
+"pok": 12,
+"imie": "Maria Skrochowska",
+"opis": []
+},
+{
+"id": 185,
+"rodzic": 176,
+"pok": 12,
+"imie": "Róża Skrochowska",
+"opis": []
+},
+{
+"id": 186,
+"rodzic": 176,
+"pok": 12,
+"imie": "Celina Skrochowska",
+"opis": [],
+"malz": {
+"imie": "m. Marynowski",
+"opis": []
+}
+},
+{
+"id": 187,
+"rodzic": 176,
+"pok": 12,
+"imie": "Feliks Skrochowski",
+"opis": []
+},
+{
+"id": 188,
+"rodzic": 176,
+"pok": 12,
+"imie": "Julia Skrochowska",
+"opis": [],
+"malz": {
+"imie": "m. Wł. Rylski",
+"opis": []
+}
+},
+{
+"id": 189,
+"rodzic": 183,
+"pok": 13,
+"imie": "Kazimierz Skrochowski",
+"opis": []
+},
+{
+"id": 190,
+"rodzic": 183,
+"pok": 13,
+"imie": "Maria Skrochowska",
+"opis": []
+},
+{
+"id": 191,
+"rodzic": 183,
+"pok": 13,
+"imie": "Stanisława Skrochowska",
+"opis": []
+},
+{
+"id": 192,
+"rodzic": 183,
+"pok": 13,
+"imie": "Jan Skrochowski",
+"opis": [
+{
+"t": "zm."
+}
+]
+},
+{
+"id": 193,
+"rodzic": 183,
+"pok": 13,
+"imie": "Róża Skrochowska",
+"opis": [],
+"malz": {
+"imie": "m. Z. Getrich",
+"opis": []
+}
+},
+{
+"id": 194,
+"rodzic": 183,
+"pok": 13,
+"imie": "Franc. Skrochowski",
+"opis": [
+{
+"t": "zm."
+}
+]
+},
+{
+"id": 195,
+"rodzic": 183,
+"pok": 13,
+"imie": "Feliks Skrochowski",
+"opis": []
+},
+{
+"id": 196,
+"rodzic": 183,
+"pok": 13,
+"imie": "Celina Skrochowska",
+"opis": [],
+"malz": {
+"imie": "m. J. Meres",
+"opis": []
+}
+},
+{
+"id": 197,
+"rodzic": 193,
+"pok": 14,
+"imie": "Maria Getrich",
+"opis": []
+},
+{
+"id": 198,
+"rodzic": 193,
+"pok": 14,
+"imie": "Jan Getrich",
+"opis": []
+},
+{
+"id": 199,
+"rodzic": 196,
+"pok": 14,
+"imie": "Jerzy Meres",
+"opis": []
+},
+{
+"id": 200,
+"rodzic": 196,
+"pok": 14,
+"imie": "Elżbieta Meres",
+"opis": []
+},
+{
+"id": 201,
+"rodzic": 178,
+"pok": 12,
+"imie": "Józef Skrochowski",
+"opis": []
+},
+{
+"id": 202,
+"rodzic": 178,
+"pok": 12,
+"imie": "Maria Skrochowska",
+"opis": []
+},
+{
+"id": 203,
+"rodzic": 178,
+"pok": 12,
+"imie": "Zofia Skrochowska",
+"opis": [],
+"malz": {
+"imie": "m. M. Broszko",
+"opis": []
+}
+},
+{
+"id": 204,
+"rodzic": 178,
+"pok": 12,
+"imie": "Ludwika Skrochowska",
+"opis": [],
+"malz": {
+"imie": "m. K. Stauer",
+"opis": []
+}
+},
+{
+"id": 205,
+"rodzic": 179,
+"pok": 12,
+"imie": "Julia Fedorowicz",
+"opis": [],
+"malz": {
+"imie": "m. T. Malczewski",
+"opis": []
+}
+},
+{
+"id": 206,
+"rodzic": 179,
+"pok": 12,
+"imie": "Irena Fedorowicz",
+"opis": [],
+"malz": {
+"imie": "m. M. Sroczyński",
+"opis": []
+}
+},
+{
+"id": 207,
+"rodzic": 179,
+"pok": 12,
+"imie": "Stan. Fedorowicz",
+"opis": []
+},
+{
+"id": 208,
+"rodzic": 179,
+"pok": 12,
+"imie": "Jan Fedorowicz",
+"opis": []
+},
+{
+"id": 209,
+"rodzic": 205,
+"pok": 13,
+"imie": "Zofia Malczewska",
+"opis": []
+},
+{
+"id": 210,
+"rodzic": 206,
+"pok": 13,
+"imie": "Roman Sroczyński",
+"opis": []
+},
+{
+"id": 211,
+"rodzic": 206,
+"pok": 13,
+"imie": "Anna Sroczyńska",
+"opis": [],
+"malz": {
+"imie": "m. Daszewski",
+"opis": []
+}
+},
+{
+"id": 212,
+"rodzic": 206,
+"pok": 13,
+"imie": "Krystyna Sroczyńska",
+"opis": []
+},
+{
+"id": 213,
+"rodzic": 208,
+"pok": 13,
+"imie": "Igor Fedorowicz",
+"opis": [],
+"n": 1
+},
+{
+"id": 214,
+"rodzic": 29,
+"pok": 9,
+"imie": "Władysław Kraiński",
+"opis": [
+{
+"t": "ur. 1797"
+},
+{
+"t": "zm. 27.XII.1840"
+}
+],
+"malz": {
+"imie": "ż. Aniela Wiktor ur. 1816 † 1877",
+"opis": []
+}
+},
+{
+"id": 215,
+"rodzic": 29,
+"pok": 9,
+"imie": "Eugeniusz Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Aniela Wiktor",
+"opis": []
+}
+},
+{
+"id": 216,
+"rodzic": 29,
+"pok": 9,
+"imie": "Maurycy Kraiński",
+"opis": [
+{
+"t": "ur. 1804"
+},
+{
+"t": "zm. 6.I.1885 w Wyszatycach"
+},
+{
+"t": "oficer Legii Nadwiślańskiej w roku 1831"
+},
+{
+"t": "długoletni poseł Sejmów Krajowych i Rady Państwa"
+},
+{
+"t": "wiceprezes Wydziału Krajowego we Lwowie"
+},
+{
+"t": "współzałożyciel Gal. Tow. Kredytowego Ziemskiego i Tow. Gospodarskiego"
+},
+{
+"t": "czynnie działał przy zniesieniu stosunku poddańczego w Galicji"
+},
+{
+"t": "w związku z tym zbierał i opracowywał kompletne materiały historyczne tego zagadnienia (przechowywane w Ossolineum), których „Regestry” w opracowaniu Dr. Stefana Inglota wydała Polska Akademia Umiejętności w roku 1948"
+},
+{
+"t": "piszą o nim: Ludwik Dębicki w „Portretach i sylwetkach” (1907), Bronisław Łoziński „Szkice z historii Galicji w XIX w.”"
+}
+]
+},
+{
+"id": 217,
+"rodzic": 29,
+"pok": 9,
+"imie": "Eufemia Kraińska",
+"opis": [
+{
+"t": "w Mysłatycach"
+},
+{
+"t": "ślub 1817"
+}
+],
+"malz": {
+"imie": "m. Marcin Smarzewski",
+"opis": []
+}
+},
+{
+"id": 218,
+"rodzic": 216,
+"pok": 10,
+"imie": "Władysław Kraiński",
+"opis": [
+{
+"t": "ur. 15.VIII.1841"
+},
+{
+"t": "zm. 2.XII.1926"
+},
+{
+"t": "ślub 26.VII.1873"
+},
+{
+"t": "w Wyszatycach i Lwowie"
+},
+{
+"t": "prezes G.T.K.Z."
+}
+],
+"malz": {
+"imie": "ż. Maria Trzecieska ur. 28.X.1853 † 4.XI.1932",
+"opis": []
+}
+},
+{
+"id": 219,
+"rodzic": 218,
+"pok": 11,
+"imie": "Antoni Kraiński",
+"opis": [
+{
+"t": "ur. 22.VIII.1883"
+},
+{
+"t": "ślub 24.VIII.1914 w Niegowici"
+}
+],
+"malz": {
+"imie": "ż. Zofia Włodek ur. 28.X.1890 w Jabłonce",
+"opis": []
+}
+},
+{
+"id": 220,
+"rodzic": 218,
+"pok": 11,
+"imie": "Karolina Kraińska",
+"opis": [
+{
+"t": "ur. 1884"
+},
+{
+"t": "zm. 1924"
+}
+],
+"malz": {
+"imie": "m. Jan Rakowski",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 221,
+"rodzic": 218,
+"pok": 11,
+"imie": "Anna Kraińska",
+"opis": [
+{
+"t": "ur. 1875 w Markowcach"
+},
+{
+"t": "ślub 21.XI.1895 w Dydni"
+}
+],
+"malz": {
+"imie": "m. Zdzisław Ładomirski ur. 1864 † 25.XI.1950",
+"opis": []
+}
+},
+{
+"id": 222,
+"rodzic": 218,
+"pok": 11,
+"imie": "Jadwiga Kraińska",
+"opis": [
+{
+"t": "Maria Aniela, niepokalanka"
+}
+]
+},
+{
+"id": 223,
+"rodzic": 218,
+"pok": 11,
+"imie": "Zofia Kraińska",
+"opis": [
+{
+"t": "ur. 1886 w Miejscu Piastowym"
+},
+{
+"t": "w Kamionkach"
+},
+{
+"t": "ślub 14.VII.1902 w Wyszatycach"
+}
+],
+"malz": {
+"imie": "m. Aleks. Fedorowicz † 27.I.1951",
+"opis": []
+}
+},
+{
+"id": 224,
+"rodzic": 218,
+"pok": 11,
+"imie": "Aniela Kraińska",
+"opis": [
+{
+"t": "zm. 1918"
+}
+]
+},
+{
+"id": 225,
+"rodzic": 218,
+"pok": 11,
+"imie": "Teresa Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. Marian-Ludwik Wiszniewski †",
+"opis": []
+}
+},
+{
+"id": 226,
+"rodzic": 218,
+"pok": 11,
+"imie": "Stanisław Kraiński",
+"opis": [
+{
+"t": "zm. 1897"
+}
+]
+},
+{
+"id": 227,
+"rodzic": 219,
+"pok": 12,
+"imie": "inż. Maria Kraińska",
+"opis": []
+},
+{
+"id": 228,
+"rodzic": 219,
+"pok": 12,
+"imie": "mgr Albina Kraińska",
+"opis": []
+},
+{
+"id": 229,
+"rodzic": 219,
+"pok": 12,
+"imie": "inż. Stan. Kraiński",
+"opis": [],
+"malz": {
+"imie": "ż. Zofia Tworzydlanka",
+"opis": []
+}
+},
+{
+"id": 230,
+"rodzic": 219,
+"pok": 12,
+"imie": "Antoni Kraiński",
+"opis": []
+},
+{
+"id": 231,
+"rodzic": 219,
+"pok": 12,
+"imie": "Karolina Kraińska",
+"opis": [],
+"malz": {
+"imie": "m. mgr Wojciech Janiszewski",
+"opis": []
+}
+},
+{
+"id": 232,
+"rodzic": 219,
+"pok": 12,
+"imie": "Jan Kraiński",
+"opis": []
+},
+{
+"id": 233,
+"rodzic": 229,
+"pok": 13,
+"imie": "Elżbieta Kraińska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 234,
+"rodzic": 229,
+"pok": 13,
+"imie": "Teresa Kraińska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 235,
+"rodzic": 229,
+"pok": 13,
+"imie": "Maria Kraińska",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 236,
+"rodzic": 231,
+"pok": 13,
+"imie": "Jolanta Janiszewska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 237,
+"rodzic": 231,
+"pok": 13,
+"imie": "Anna Janiszewska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 238,
+"rodzic": 221,
+"pok": 12,
+"imie": "Władysław Ładomirski",
+"opis": [
+{
+"t": "ur. 19.II.1898"
+}
+],
+"malz": {
+"imie": "ż. W. Nagórzańska",
+"opis": []
+}
+},
+{
+"id": 239,
+"rodzic": 221,
+"pok": 12,
+"imie": "Maria XI",
+"opis": [
+{
+"t": "Anna, niepokalanka"
+}
+]
+},
+{
+"id": 240,
+"rodzic": 221,
+"pok": 12,
+"imie": "Jadwiga XI",
+"opis": [],
+"malz": {
+"imie": "m. inż. Tadeusz Teleżyński",
+"opis": []
+}
+},
+{
+"id": 241,
+"rodzic": 221,
+"pok": 12,
+"imie": "Zofia XI",
+"opis": [],
+"malz": {
+"imie": "m. Eust. Tyszkiewicz",
+"opis": []
+}
+},
+{
+"id": 242,
+"rodzic": 221,
+"pok": 12,
+"imie": "Stanisława XI",
+"opis": [],
+"malz": {
+"imie": "m. Aleks. Kozłowski",
+"opis": []
+}
+},
+{
+"id": 243,
+"rodzic": 221,
+"pok": 12,
+"imie": "Konstancja XI",
+"opis": []
+},
+{
+"id": 244,
+"rodzic": 221,
+"pok": 12,
+"imie": "inż. Józef Ładomirski",
+"opis": [
+{
+"t": "zm. 1939"
+}
+],
+"malz": {
+"imie": "ż. inż. Anna Trompczyńska",
+"opis": []
+}
+},
+{
+"id": 245,
+"rodzic": 221,
+"pok": 12,
+"imie": "Zdzisław Ładomirski",
+"opis": [],
+"malz": {
+"imie": "ż. Majory Artz",
+"opis": []
+}
+},
+{
+"id": 246,
+"rodzic": 221,
+"pok": 12,
+"imie": "Andrzej Ładomirski",
+"opis": [],
+"malz": {
+"imie": "1. ż. Jurczyńska",
+"opis": [
+{
+"t": "2. ż. Danuta Urbanowska"
+}
+]
+}
+},
+{
+"id": 247,
+"rodzic": 221,
+"pok": 12,
+"imie": "Anna XI",
+"opis": []
+},
+{
+"id": 248,
+"rodzic": 221,
+"pok": 12,
+"imie": "Antoni Ładomirski",
+"opis": [],
+"malz": {
+"imie": "ż. inż. Jadw. Komarnicka",
+"opis": []
+}
+},
+{
+"id": 249,
+"rodzic": 238,
+"pok": 13,
+"imie": "Stanisław Ładomirski",
+"opis": [
+{
+"t": "zm."
+}
+]
+},
+{
+"id": 250,
+"rodzic": 238,
+"pok": 13,
+"imie": "Zofia Ładomirska",
+"opis": []
+},
+{
+"id": 251,
+"rodzic": 238,
+"pok": 13,
+"imie": "Krystyna Ładomirska",
+"opis": []
+},
+{
+"id": 252,
+"rodzic": 238,
+"pok": 13,
+"imie": "Maria Helena Ładomirska",
+"opis": []
+},
+{
+"id": 253,
+"rodzic": 238,
+"pok": 13,
+"imie": "Andrzej Ładomirski",
+"opis": []
+},
+{
+"id": 254,
+"rodzic": 240,
+"pok": 13,
+"imie": "Jadwiga Teleżyńska",
+"opis": [
+{
+"t": "zm."
+}
+]
+},
+{
+"id": 255,
+"rodzic": 240,
+"pok": 13,
+"imie": "Teresa Teleżyńska",
+"opis": []
+},
+{
+"id": 256,
+"rodzic": 241,
+"pok": 13,
+"imie": "Tadeusz Tyszkiewicz",
+"opis": []
+},
+{
+"id": 257,
+"rodzic": 244,
+"pok": 13,
+"imie": "Tomasz Ładomirski",
+"opis": []
+},
+{
+"id": 258,
+"rodzic": 244,
+"pok": 13,
+"imie": "Marta Ładomirska",
+"opis": []
+},
+{
+"id": 259,
+"rodzic": 245,
+"pok": 13,
+"imie": "Elżbieta Ładomirska",
+"opis": []
+},
+{
+"id": 260,
+"rodzic": 245,
+"pok": 13,
+"imie": "Jolanta Ładomirska",
+"opis": []
+},
+{
+"id": 261,
+"rodzic": 246,
+"pok": 13,
+"imie": "Jerzy Ładomirski",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+]
+},
+{
+"id": 262,
+"rodzic": 246,
+"pok": 13,
+"imie": "Iwona Ładomirska",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+]
+},
+{
+"id": 263,
+"rodzic": 246,
+"pok": 13,
+"imie": "Krzysztof Ładomirski",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+]
+},
+{
+"id": 264,
+"rodzic": 248,
+"pok": 13,
+"imie": "Jacek Ładomirski",
+"opis": []
+},
+{
+"id": 265,
+"rodzic": 248,
+"pok": 13,
+"imie": "Piotr Ładomirski",
+"opis": []
+},
+{
+"id": 266,
+"rodzic": 248,
+"pok": 13,
+"imie": "Leszek Ładomirski",
+"opis": []
+},
+{
+"id": 267,
+"rodzic": 248,
+"pok": 13,
+"imie": "Maria Ładomirska",
+"opis": []
+},
+{
+"id": 268,
+"rodzic": 223,
+"pok": 12,
+"imie": "inż. Jerzy Fedorowicz",
+"opis": [
+{
+"t": "zm. 1939"
+},
+{
+"t": "w Olkni"
+}
+],
+"malz": {
+"imie": "ż. Maria Kosielska",
+"opis": []
+}
+},
+{
+"id": 269,
+"rodzic": 223,
+"pok": 12,
+"imie": "inż. Andrzej Fedorowicz",
+"opis": [
+{
+"t": "zm. 1942"
+}
+]
+},
+{
+"id": 270,
+"rodzic": 223,
+"pok": 12,
+"imie": "ks. Tadeusz Fedorowicz",
+"opis": []
+},
+{
+"id": 271,
+"rodzic": 223,
+"pok": 12,
+"imie": "Olga Fedorowicz",
+"opis": [
+{
+"t": "franciszkanka"
+}
+]
+},
+{
+"id": 272,
+"rodzic": 223,
+"pok": 12,
+"imie": "Jan Fedorowicz",
+"opis": [],
+"malz": {
+"imie": "ż. … Cieńska",
+"opis": []
+}
+},
+{
+"id": 273,
+"rodzic": 223,
+"pok": 12,
+"imie": "Maria Fedorowicz",
+"opis": [],
+"malz": {
+"imie": "m. Karol Meissner",
+"opis": []
+}
+},
+{
+"id": 274,
+"rodzic": 223,
+"pok": 12,
+"imie": "ks. Aleks. Fedorowicz",
+"opis": []
+},
+{
+"id": 275,
+"rodzic": 223,
+"pok": 12,
+"imie": "Aniela Fedorowicz",
+"opis": [],
+"malz": {
+"imie": "m. Tomasz Bartmański",
+"opis": []
+}
+},
+{
+"id": 276,
+"rodzic": 268,
+"pok": 13,
+"imie": "Anna Fedorowicz",
+"opis": []
+},
+{
+"id": 277,
+"rodzic": 268,
+"pok": 13,
+"imie": "Andrzej Fedorowicz",
+"opis": []
+},
+{
+"id": 278,
+"rodzic": 273,
+"pok": 13,
+"imie": "Jan Meissner",
+"opis": []
+},
+{
+"id": 279,
+"rodzic": 273,
+"pok": 13,
+"imie": "Jerzy Meissner",
+"opis": []
+},
+{
+"id": 280,
+"rodzic": 275,
+"pok": 13,
+"imie": "Marek Bartmański",
+"opis": []
+},
+{
+"id": 281,
+"rodzic": 275,
+"pok": 13,
+"imie": "Rafał Bartmański",
+"opis": []
+},
+{
+"id": 282,
+"rodzic": 225,
+"pok": 12,
+"imie": "Jan Wiszniewski",
+"opis": [],
+"malz": {
+"imie": "ż. Wanda Romaszkan",
+"opis": []
+}
+},
+{
+"id": 283,
+"rodzic": 225,
+"pok": 12,
+"imie": "Teresa Wiszniewska",
+"opis": [],
+"malz": {
+"imie": "m. Jerzy Wąsowski † 1944",
+"opis": []
+}
+},
+{
+"id": 284,
+"rodzic": 225,
+"pok": 12,
+"imie": "Anna Wiszniewska",
+"opis": []
+},
+{
+"id": 285,
+"rodzic": 225,
+"pok": 12,
+"imie": "Krystyna Wiszniewska",
+"opis": []
+},
+{
+"id": 286,
+"rodzic": 225,
+"pok": 12,
+"imie": "Andrzej Wiszniewski",
+"opis": []
+},
+{
+"id": 287,
+"rodzic": 225,
+"pok": 12,
+"imie": "Dr Stan. Wiszniewski",
+"opis": [],
+"malz": {
+"imie": "ż. Dr Zofia Zastawska",
+"opis": []
+}
+},
+{
+"id": 288,
+"rodzic": 225,
+"pok": 12,
+"imie": "inż. Tad. Wiszniewski",
+"opis": []
+},
+{
+"id": 289,
+"rodzic": 282,
+"pok": 13,
+"imie": "Tomasz Wiszniewski",
+"opis": []
+},
+{
+"id": 290,
+"rodzic": 283,
+"pok": 13,
+"imie": "Maciej Wąsowski",
+"opis": []
+},
+{
+"id": 291,
+"rodzic": 283,
+"pok": 13,
+"imie": "Teresa Wąsowska",
+"opis": []
+},
+{
+"id": 292,
+"rodzic": 287,
+"pok": 13,
+"imie": "Maria Wiszniewska",
+"opis": []
+},
+{
+"id": 293,
+"rodzic": 287,
+"pok": 13,
+"imie": "Anna Wiszniewska",
+"opis": []
+},
+{
+"id": 294,
+"rodzic": 287,
+"pok": 13,
+"imie": "Jan Wiszniewski",
+"opis": []
+},
+{
+"id": 295,
+"rodzic": 217,
+"pok": 10,
+"imie": "Seweryn Smarzewski",
+"opis": [],
+"malz": {
+"imie": "ż. Józefa Drzewiecka",
+"opis": []
+}
+},
+{
+"id": 296,
+"rodzic": 295,
+"pok": 11,
+"imie": "Tadeusz Smarzewski",
+"opis": []
+},
+{
+"id": 297,
+"rodzic": 295,
+"pok": 11,
+"imie": "Aniela Smarzewska",
+"opis": [],
+"malz": {
+"imie": "m. Tad. Szawłowski",
+"opis": []
+}
+},
+{
+"id": 298,
+"rodzic": 295,
+"pok": 11,
+"imie": "Zofia Smarzewska",
+"opis": []
+},
+{
+"id": 299,
+"rodzic": 295,
+"pok": 11,
+"imie": "Maria Smarzewska",
+"opis": []
+},
+{
+"id": 300,
+"rodzic": 297,
+"pok": 12,
+"imie": "Jan Szawłowski",
+"opis": [],
+"malz": {
+"imie": "ż. Kalenbach",
+"opis": []
+}
+},
+{
+"id": 301,
+"rodzic": 297,
+"pok": 12,
+"imie": "Maria Szawłowska",
+"opis": []
+},
+{
+"id": 302,
+"rodzic": 297,
+"pok": 12,
+"imie": "Wanda Szawłowska",
+"opis": [
+{
+"t": "benedyktynka"
+}
+]
+},
+{
+"id": 303,
+"rodzic": 297,
+"pok": 12,
+"imie": "Teresa Szawłowska",
+"opis": []
+},
+{
+"id": 304,
+"rodzic": 300,
+"pok": 13,
+"imie": "Jan Szawłowski",
+"opis": []
+},
+{
+"id": 305,
+"rodzic": 300,
+"pok": 13,
+"imie": "Maria Szawłowska",
+"opis": []
+},
+{
+"id": 306,
+"rodzic": 378,
+"pok": 11,
+"imie": "Tadeusz Konopka",
+"opis": [
+{
+"t": "ur. 25.IX.1844"
+},
+{
+"t": "zm. 13.II.1903"
+},
+{
+"t": "w Tomaszowicach"
+}
+],
+"malz": {
+"imie": "ż. Jadw. Skórzewska",
+"opis": []
+}
+},
+{
+"id": 307,
+"rodzic": 378,
+"pok": 11,
+"imie": "Maria Konopka",
+"opis": [
+{
+"t": "ur. 14.VI.1848"
+},
+{
+"t": "zm. 1.II.1903"
+},
+{
+"t": "ślub 2.IX.1874"
+},
+{
+"t": "w Prądniku Czerw. i Kurdwanowie"
+}
+],
+"malz": {
+"imie": "m. Wład. Massalski",
+"opis": []
+}
+},
+{
+"id": 308,
+"rodzic": 378,
+"pok": 11,
+"imie": "Adam Konopka",
+"opis": [
+{
+"t": "ur. 12.III.1851"
+},
+{
+"t": "w Modlnicy"
+}
+],
+"malz": {
+"imie": "ż. Kazimiera Kamieńska",
+"opis": []
+}
+},
+{
+"id": 309,
+"rodzic": 378,
+"pok": 11,
+"imie": "Romualda Konopka",
+"opis": [],
+"malz": {
+"imie": "1. m. St. Grzybowski ślub 6.II.1891",
+"opis": [
+{
+"t": "2. m. Adam Lewartowski"
+}
+]
+}
+},
+{
+"id": 310,
+"rodzic": 378,
+"pok": 11,
+"imie": "Józefa Konopka",
+"opis": [
+{
+"t": "ur. 4.I.1857"
+},
+{
+"t": "zm. 13.X.1930"
+},
+{
+"t": "ślub 30.VI.1883"
+}
+],
+"malz": {
+"imie": "m. Kazimierz Orzegalski",
+"opis": []
+}
+},
+{
+"id": 311,
+"rodzic": 306,
+"pok": 12,
+"imie": "Józef Konopka",
+"opis": [],
+"malz": {
+"imie": "1. ż. Maria Goszyńska",
+"opis": [
+{
+"t": "2. ż. Helena Malinowska"
+}
+]
+}
+},
+{
+"id": 312,
+"rodzic": 306,
+"pok": 12,
+"imie": "Roman Konopka",
+"opis": []
+},
+{
+"id": 313,
+"rodzic": 306,
+"pok": 12,
+"imie": "Hipolit Konopka",
+"opis": []
+},
+{
+"id": 314,
+"rodzic": 306,
+"pok": 12,
+"imie": "Antoni Konopka",
+"opis": []
+},
+{
+"id": 315,
+"rodzic": 306,
+"pok": 12,
+"imie": "Maria Konopka",
+"opis": [],
+"malz": {
+"imie": "m. A. Gaszyński",
+"opis": []
+}
+},
+{
+"id": 316,
+"rodzic": 306,
+"pok": 12,
+"imie": "Joanna Konopka",
+"opis": []
+},
+{
+"id": 317,
+"rodzic": 311,
+"pok": 13,
+"imie": "Anna Konopka",
+"opis": [],
+"malz": {
+"imie": "m. J. Unrug",
+"opis": []
+}
+},
+{
+"id": 318,
+"rodzic": 317,
+"pok": 14,
+"imie": "Aleksandra Unrug",
+"opis": []
+},
+{
+"id": 319,
+"rodzic": 317,
+"pok": 14,
+"imie": "Małgorzata Unrug",
+"opis": []
+},
+{
+"id": 320,
+"rodzic": 307,
+"pok": 12,
+"imie": "Tadeusz Massalski",
+"opis": [],
+"malz": {
+"imie": "ż. F. Moraczewska",
+"opis": []
+}
+},
+{
+"id": 321,
+"rodzic": 307,
+"pok": 12,
+"imie": "Stef. Massalski",
+"opis": [],
+"malz": {
+"imie": "ż. F. Łazarska",
+"opis": []
+}
+},
+{
+"id": 322,
+"rodzic": 307,
+"pok": 12,
+"imie": "Maria Massalska",
+"opis": []
+},
+{
+"id": 323,
+"rodzic": 320,
+"pok": 13,
+"imie": "Antoni Massalski",
+"opis": []
+},
+{
+"id": 324,
+"rodzic": 320,
+"pok": 13,
+"imie": "Bogdan Massalski",
+"opis": [],
+"malz": {
+"imie": "ż. Brzezińska",
+"opis": []
+}
+},
+{
+"id": 325,
+"rodzic": 321,
+"pok": 13,
+"imie": "Jerzy Massalski",
+"opis": []
+},
+{
+"id": 326,
+"rodzic": 321,
+"pok": 13,
+"imie": "Iza Massalska",
+"opis": [],
+"malz": {
+"imie": "m. W. Grzybowski",
+"opis": []
+}
+},
+{
+"id": 327,
+"rodzic": 308,
+"pok": 12,
+"imie": "Adam Konopka",
+"opis": [
+{
+"t": "ur. 1876"
+},
+{
+"t": "zm. 1931"
+},
+{
+"t": "w Modlnicy"
+}
+],
+"malz": {
+"imie": "ż. Malwina Czermińska",
+"opis": []
+}
+},
+{
+"id": 328,
+"rodzic": 308,
+"pok": 12,
+"imie": "Róża Konopka",
+"opis": []
+},
+{
+"id": 329,
+"rodzic": 308,
+"pok": 12,
+"imie": "Jadwiga Konopka",
+"opis": []
+},
+{
+"id": 330,
+"rodzic": 308,
+"pok": 12,
+"imie": "Zygmunt Konopka",
+"opis": [
+{
+"t": "ur. 1885"
+},
+{
+"t": "zm. 1925"
+},
+{
+"t": "ślub 1916"
+},
+{
+"t": "w Opatkowicach"
+}
+],
+"malz": {
+"imie": "ż. Paulina Gostkowska",
+"opis": []
+}
+},
+{
+"id": 331,
+"rodzic": 308,
+"pok": 12,
+"imie": "Maria Konopka",
+"opis": [
+{
+"t": "ślub 28.VIII.1906"
+}
+],
+"malz": {
+"imie": "m. Feliks Drużbacki",
+"opis": []
+}
+},
+{
+"id": 332,
+"rodzic": 327,
+"pok": 13,
+"imie": "Adam Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. Gordziałkowska",
+"opis": []
+}
+},
+{
+"id": 333,
+"rodzic": 327,
+"pok": 13,
+"imie": "Maria Konopka",
+"opis": [],
+"malz": {
+"imie": "m. K. Bisping",
+"opis": []
+}
+},
+{
+"id": 334,
+"rodzic": 327,
+"pok": 13,
+"imie": "Stan. Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. J. Łabęcka",
+"opis": []
+}
+},
+{
+"id": 335,
+"rodzic": 327,
+"pok": 13,
+"imie": "Wojciech Konopka",
+"opis": []
+},
+{
+"id": 336,
+"rodzic": 327,
+"pok": 13,
+"imie": "Mikołaj Konopka",
+"opis": [],
+"malz": {
+"imie": "1. ż. K. Łoś",
+"opis": [
+{
+"t": "2. ż. A. Kozubowska"
+}
+]
+}
+},
+{
+"id": 337,
+"rodzic": 327,
+"pok": 13,
+"imie": "Jan Konopka",
+"opis": []
+},
+{
+"id": 338,
+"rodzic": 327,
+"pok": 13,
+"imie": "Anna Konopka",
+"opis": []
+},
+{
+"id": 339,
+"rodzic": 327,
+"pok": 13,
+"imie": "Jadwiga Konopka",
+"opis": [],
+"malz": {
+"imie": "m. A. Borowski",
+"opis": []
+}
+},
+{
+"id": 340,
+"rodzic": 327,
+"pok": 13,
+"imie": "Piotr Konopka",
+"opis": [
+{
+"t": "zm. 1944"
+}
+]
+},
+{
+"id": 341,
+"rodzic": 327,
+"pok": 13,
+"imie": "Katarzyna Konopka",
+"opis": [],
+"malz": {
+"imie": "m. A. Różański",
+"opis": []
+}
+},
+{
+"id": 342,
+"rodzic": 332,
+"pok": 14,
+"imie": "Ewelina Konopka",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 343,
+"rodzic": 332,
+"pok": 14,
+"imie": "Jolanta Konopka",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 344,
+"rodzic": 334,
+"pok": 14,
+"imie": "Barbara Konopka",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 345,
+"rodzic": 334,
+"pok": 14,
+"imie": "Małgorzata Konopka",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 346,
+"rodzic": 336,
+"pok": 14,
+"imie": "Dominik Konopka",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"dop": 1
+},
+{
+"id": 347,
+"rodzic": 336,
+"pok": 14,
+"imie": "Piotr Konopka",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+],
+"dop": 1
+},
+{
+"id": 348,
+"rodzic": 339,
+"pok": 14,
+"imie": "Ewa Borowska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 349,
+"rodzic": 339,
+"pok": 14,
+"imie": "Maria Borowska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 350,
+"rodzic": 341,
+"pok": 14,
+"imie": "Michał Różański",
+"opis": [],
+"dop": 1
+},
+{
+"id": 351,
+"rodzic": 341,
+"pok": 14,
+"imie": "Marta Różańska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 352,
+"rodzic": 330,
+"pok": 13,
+"imie": "Ludwik Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. E. Heinrich",
+"opis": []
+}
+},
+{
+"id": 353,
+"rodzic": 330,
+"pok": 13,
+"imie": "Kazimiera Konopka",
+"opis": []
+},
+{
+"id": 354,
+"rodzic": 330,
+"pok": 13,
+"imie": "Antonina Konopka",
+"opis": [],
+"malz": {
+"imie": "m. St. Szarski",
+"opis": []
+}
+},
+{
+"id": 355,
+"rodzic": 330,
+"pok": 13,
+"imie": "Maria Konopka",
+"opis": []
+},
+{
+"id": 356,
+"rodzic": 330,
+"pok": 13,
+"imie": "Teresa Konopka",
+"opis": []
+},
+{
+"id": 357,
+"rodzic": 354,
+"pok": 14,
+"imie": "Stanisław Szarski",
+"opis": [],
+"dop": 1
+},
+{
+"id": 358,
+"rodzic": 331,
+"pok": 13,
+"imie": "Józef Drużbacki",
+"opis": []
+},
+{
+"id": 359,
+"rodzic": 331,
+"pok": 13,
+"imie": "Maria Drużbacka",
+"opis": [],
+"malz": {
+"imie": "m. K. Obmiński",
+"opis": []
+}
+},
+{
+"id": 360,
+"rodzic": 331,
+"pok": 13,
+"imie": "Teresa Drużbacka",
+"opis": []
+},
+{
+"id": 361,
+"rodzic": 331,
+"pok": 13,
+"imie": "Józef Drużbacki",
+"opis": []
+},
+{
+"id": 362,
+"rodzic": 331,
+"pok": 13,
+"imie": "Ewa Drużbacka",
+"opis": [],
+"malz": {
+"imie": "m. H. Kuksz",
+"opis": []
+}
+},
+{
+"id": 363,
+"rodzic": 359,
+"pok": 14,
+"imie": "Monika Obmińska",
+"opis": [],
+"dop": 1
+},
+{
+"id": 364,
+"rodzic": 362,
+"pok": 14,
+"imie": "Anna Kuksz",
+"opis": [],
+"dop": 1
+},
+{
+"id": 365,
+"rodzic": 362,
+"pok": 14,
+"imie": "Maria Kuksz",
+"opis": [],
+"dop": 1
+},
+{
+"id": 366,
+"rodzic": 362,
+"pok": 14,
+"imie": "Barbara Kuksz",
+"opis": [],
+"dop": 1
+},
+{
+"id": 367,
+"rodzic": 309,
+"pok": 12,
+"imie": "Jerzy Lewartowski",
+"opis": [],
+"malz": {
+"imie": "ż. L. Weil",
+"opis": []
+}
+},
+{
+"id": 368,
+"rodzic": 309,
+"pok": 12,
+"imie": "Janina II",
+"opis": []
+},
+{
+"id": 369,
+"rodzic": 309,
+"pok": 12,
+"imie": "Józef Lewartowski",
+"opis": [],
+"malz": {
+"imie": "ż. A. Dębowska",
+"opis": []
+}
+},
+{
+"id": 370,
+"rodzic": 310,
+"pok": 12,
+"imie": "Jan Orzegalski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Zielonacka",
+"opis": []
+}
+},
+{
+"id": 371,
+"rodzic": 310,
+"pok": 12,
+"imie": "Maria Orzegalska",
+"opis": [],
+"malz": {
+"imie": "m. C. Zieliński",
+"opis": []
+}
+},
+{
+"id": 372,
+"rodzic": 371,
+"pok": 13,
+"imie": "Kazimierz Zieliński",
+"opis": []
+},
+{
+"id": 373,
+"rodzic": 371,
+"pok": 13,
+"imie": "Irena Zielińska",
+"opis": [],
+"malz": {
+"imie": "m. E. Jankowiak",
+"opis": []
+}
+},
+{
+"id": 374,
+"rodzic": 371,
+"pok": 13,
+"imie": "Barbara Zielińska",
+"opis": []
+},
+{
+"id": 375,
+"rodzic": 371,
+"pok": 13,
+"imie": "Danuta Zielińska",
+"opis": []
+},
+{
+"id": 376,
+"rodzic": 373,
+"pok": 14,
+"imie": "Bożena Jankowiak",
+"opis": [],
+"dop": 1
+},
+{
+"id": 377,
+"rodzic": 29,
+"pok": 9,
+"imie": "Zofia Kraińska",
+"opis": [
+{
+"t": "ur. 1.V.1799"
+},
+{
+"t": "zm. 31.III.1857"
+},
+{
+"t": "ślub 25.XI.1823"
+}
+],
+"malz": {
+"imie": "m. Stan. Konopka",
+"opis": []
+}
+},
+{
+"id": 378,
+"rodzic": 377,
+"pok": 10,
+"imie": "Stefania Konopka",
+"opis": [
+{
+"t": "ur. 3.VIII.1826"
+},
+{
+"t": "zm. 8.VII.1907"
+},
+{
+"t": "w Mogilanach"
+}
+],
+"malz": {
+"imie": "m. Józef Konopka",
+"opis": []
+}
+},
+{
+"id": 379,
+"rodzic": 377,
+"pok": 10,
+"imie": "Władysław Konopka",
+"opis": []
+},
+{
+"id": 380,
+"rodzic": 377,
+"pok": 10,
+"imie": "Julia Konopka",
+"opis": [
+{
+"t": "1850"
+},
+{
+"t": "patrz przy Załęskich"
+}
+],
+"malz": {
+"imie": "m. Gabriel Załęski",
+"opis": []
+}
+},
+{
+"id": 381,
+"rodzic": 377,
+"pok": 10,
+"imie": "Amalia Konopka",
+"opis": [
+{
+"t": "ur. 1832"
+},
+{
+"t": "zm. 1913"
+},
+{
+"t": "w Zadwórzu"
+},
+{
+"t": "ślub 1855"
+}
+],
+"malz": {
+"imie": "m. Hipolit Bochdan",
+"opis": []
+}
+},
+{
+"id": 382,
+"rodzic": 29,
+"pok": 9,
+"imie": "Gabriela Kraińska",
+"opis": [
+{
+"t": "patrz przy Załęskich"
+}
+],
+"malz": {
+"imie": "m. Feliks Załęski",
+"opis": []
+}
+},
+{
+"id": 383,
+"rodzic": 29,
+"pok": 9,
+"imie": "Justyna Kraińska",
+"opis": [
+{
+"t": "w Rozpuciu i Sielcu"
+}
+],
+"malz": {
+"imie": "m. Ignacy Humnicki",
+"opis": []
+}
+},
+{
+"id": 384,
+"rodzic": 29,
+"pok": 9,
+"imie": "Róża Kraińska",
+"opis": [
+{
+"t": "w Malawie"
+}
+],
+"malz": {
+"imie": "m. Anastazy Kozłowski",
+"opis": []
+}
+},
+{
+"id": 385,
+"rodzic": 29,
+"pok": 9,
+"imie": "Aniela Kraińska",
+"opis": [
+{
+"t": "w Jabłonce"
+}
+],
+"malz": {
+"imie": "m. Antoni Jaruntowski",
+"opis": []
+}
+},
+{
+"id": 386,
+"rodzic": 29,
+"pok": 9,
+"imie": "Karolina Kraińska",
+"opis": [
+{
+"t": "w Twierdzy, potem w Hermanowicach"
+}
+],
+"malz": {
+"imie": "m. Jan Jaruntowski",
+"opis": []
+}
+},
+{
+"id": 387,
+"rodzic": 378,
+"pok": 11,
+"imie": "Teresa Konopka",
+"opis": [
+{
+"t": "ur. 1858"
+},
+{
+"t": "ślub 24.X.1885"
+},
+{
+"t": "patrz przy Żurowskich"
+}
+],
+"malz": {
+"imie": "m. Stanisław Żurowski",
+"opis": []
+}
+},
+{
+"id": 388,
+"rodzic": 378,
+"pok": 11,
+"imie": "Stefan Konopka",
+"opis": [
+{
+"t": "ur. 1861"
+},
+{
+"t": "w Głogoczowie"
+}
+],
+"malz": {
+"imie": "ż. Maria Finkówna",
+"opis": []
+}
+},
+{
+"id": 389,
+"rodzic": 388,
+"pok": 12,
+"imie": "Julian Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. Zofia Skarbek-Borowska",
+"opis": []
+}
+},
+{
+"id": 390,
+"rodzic": 388,
+"pok": 12,
+"imie": "Ryszard Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. Róża Strzyżowska",
+"opis": []
+}
+},
+{
+"id": 391,
+"rodzic": 388,
+"pok": 12,
+"imie": "Stefania Konopka",
+"opis": [],
+"malz": {
+"imie": "m. St. Załęski",
+"opis": []
+}
+},
+{
+"id": 392,
+"rodzic": 388,
+"pok": 12,
+"imie": "Marian Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. Br. Turgot",
+"opis": []
+}
+},
+{
+"id": 393,
+"rodzic": 388,
+"pok": 12,
+"imie": "Stan. Konopka",
+"opis": [
+{
+"t": "w Głogoczowie"
+}
+],
+"malz": {
+"imie": "ż. Anna Skibniewska",
+"opis": []
+}
+},
+{
+"id": 394,
+"rodzic": 388,
+"pok": 12,
+"imie": "Zbigniew Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. Zofia Bielecka",
+"opis": []
+}
+},
+{
+"id": 395,
+"rodzic": 388,
+"pok": 12,
+"imie": "Jacek Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. T. Wasiutyńska",
+"opis": []
+}
+},
+{
+"id": 396,
+"rodzic": 388,
+"pok": 12,
+"imie": "Hieronim Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. A. Nikorowicz",
+"opis": []
+}
+},
+{
+"id": 397,
+"rodzic": 389,
+"pok": 13,
+"imie": "Krzysztof Konopka",
+"opis": []
+},
+{
+"id": 398,
+"rodzic": 389,
+"pok": 13,
+"imie": "Teresa Konopka",
+"opis": []
+},
+{
+"id": 399,
+"rodzic": 389,
+"pok": 13,
+"imie": "Elżbieta Konopka",
+"opis": []
+},
+{
+"id": 400,
+"rodzic": 389,
+"pok": 13,
+"imie": "Zygmunt Konopka",
+"opis": []
+},
+{
+"id": 401,
+"rodzic": 389,
+"pok": 13,
+"imie": "Michał Konopka",
+"opis": []
+},
+{
+"id": 402,
+"rodzic": 390,
+"pok": 13,
+"imie": "Marek Konopka",
+"opis": []
+},
+{
+"id": 403,
+"rodzic": 390,
+"pok": 13,
+"imie": "Maria Konopka",
+"opis": [],
+"malz": {
+"imie": "m. Andr. Potocki",
+"opis": []
+}
+},
+{
+"id": 404,
+"rodzic": 390,
+"pok": 13,
+"imie": "Andrzej Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. M. Romiszewska",
+"opis": []
+}
+},
+{
+"id": 405,
+"rodzic": 390,
+"pok": 13,
+"imie": "Paweł Konopka",
+"opis": [
+{
+"t": "patrz przy Załęskich"
+}
+]
+},
+{
+"id": 406,
+"rodzic": 403,
+"pok": 14,
+"imie": "Maria Potocka",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 407,
+"rodzic": 404,
+"pok": 14,
+"imie": "Marta Konopka",
+"opis": [],
+"n": 1,
+"dop": 1
+},
+{
+"id": 408,
+"rodzic": 392,
+"pok": 13,
+"imie": "Leszek Konopka",
+"opis": []
+},
+{
+"id": 409,
+"rodzic": 392,
+"pok": 13,
+"imie": "Danuta Konopka",
+"opis": []
+},
+{
+"id": 410,
+"rodzic": 392,
+"pok": 13,
+"imie": "Tadeusz Konopka",
+"opis": []
+},
+{
+"id": 411,
+"rodzic": 393,
+"pok": 13,
+"imie": "Włodzimierz Konopka",
+"opis": []
+},
+{
+"id": 412,
+"rodzic": 393,
+"pok": 13,
+"imie": "Stefan Konopka",
+"opis": []
+},
+{
+"id": 413,
+"rodzic": 393,
+"pok": 13,
+"imie": "Gabriela Konopka",
+"opis": []
+},
+{
+"id": 414,
+"rodzic": 393,
+"pok": 13,
+"imie": "Barbara Konopka",
+"opis": []
+},
+{
+"id": 415,
+"rodzic": 394,
+"pok": 13,
+"imie": "Maciej Konopka",
+"opis": []
+},
+{
+"id": 416,
+"rodzic": 394,
+"pok": 13,
+"imie": "Wojciech Konopka",
+"opis": []
+},
+{
+"id": 417,
+"rodzic": 395,
+"pok": 13,
+"imie": "Tomasz Konopka",
+"opis": []
+},
+{
+"id": 418,
+"rodzic": 396,
+"pok": 13,
+"imie": "Antoni Konopka",
+"opis": []
+},
+{
+"id": 419,
+"rodzic": 378,
+"pok": 11,
+"imie": "(imię nieczytelne) Konopka",
+"opis": [
+{
+"t": "ślub 16.II.1895"
+}
+],
+"malz": {
+"imie": "m. Aleksander Paszkiewicz",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 420,
+"rodzic": 419,
+"pok": 12,
+"imie": "Antonina Paszkiewicz",
+"opis": [],
+"malz": {
+"imie": "m. H. Somkowicz",
+"opis": []
+}
+},
+{
+"id": 421,
+"rodzic": 419,
+"pok": 12,
+"imie": "Helena Paszkiewicz",
+"opis": [],
+"malz": {
+"imie": "m. M. Łubiński",
+"opis": []
+}
+},
+{
+"id": 422,
+"rodzic": 420,
+"pok": 13,
+"imie": "Aleksander Somkowicz",
+"opis": [],
+"malz": {
+"imie": "ż. W. Aksentowicz",
+"opis": []
+}
+},
+{
+"id": 423,
+"rodzic": 420,
+"pok": 13,
+"imie": "Tadeusz Somkowicz",
+"opis": [],
+"malz": {
+"imie": "ż. J. Świdrygiełło",
+"opis": []
+}
+},
+{
+"id": 424,
+"rodzic": 422,
+"pok": 14,
+"imie": "Piotr Somkowicz",
+"opis": []
+},
+{
+"id": 425,
+"rodzic": 421,
+"pok": 13,
+"imie": "Maria Łubińska",
+"opis": [],
+"malz": {
+"imie": "m. Dąbrowski",
+"opis": []
+}
+},
+{
+"id": 426,
+"rodzic": 421,
+"pok": 13,
+"imie": "Krzysztof Łubiński",
+"opis": []
+},
+{
+"id": 427,
+"rodzic": 421,
+"pok": 13,
+"imie": "Stefania Łubińska",
+"opis": [],
+"malz": {
+"imie": "m. K. Czecz",
+"opis": []
+}
+},
+{
+"id": 428,
+"rodzic": 421,
+"pok": 13,
+"imie": "Erazm Łubiński",
+"opis": []
+},
+{
+"id": 429,
+"rodzic": 421,
+"pok": 13,
+"imie": "Aleksandra Łubińska",
+"opis": [],
+"malz": {
+"imie": "1. m. Hoszard",
+"opis": [
+{
+"t": "2. m. Nagórski"
+}
+]
+}
+},
+{
+"id": 430,
+"rodzic": 429,
+"pok": 14,
+"imie": "Jerzy Hoszard",
+"opis": []
+},
+{
+"id": 431,
+"rodzic": 378,
+"pok": 11,
+"imie": "Seweryna Konopka",
+"opis": [
+{
+"t": "ur. 1864"
+},
+{
+"t": "ślub 19.I.1887"
+}
+],
+"malz": {
+"imie": "m. Feliks Grzybowski",
+"opis": []
+}
+},
+{
+"id": 432,
+"rodzic": 431,
+"pok": 12,
+"imie": "Klementyna Grzybowska",
+"opis": []
+},
+{
+"id": 433,
+"rodzic": 431,
+"pok": 12,
+"imie": "Wincenty Grzybowski",
+"opis": [],
+"malz": {
+"imie": "ż. Z. Szalaj",
+"opis": []
+}
+},
+{
+"id": 434,
+"rodzic": 431,
+"pok": 12,
+"imie": "Stan. Grzybowski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Zabielska",
+"opis": []
+}
+},
+{
+"id": 435,
+"rodzic": 431,
+"pok": 12,
+"imie": "Jan Grzybowski",
+"opis": []
+},
+{
+"id": 436,
+"rodzic": 431,
+"pok": 12,
+"imie": "Wojc. Grzybowski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Massalska",
+"opis": []
+}
+},
+{
+"id": 437,
+"rodzic": 431,
+"pok": 12,
+"imie": "Zofia Grzybowska",
+"opis": []
+},
+{
+"id": 438,
+"rodzic": 434,
+"pok": 13,
+"imie": "Juliusz Grzybowski",
+"opis": [
+{
+"t": "zm."
+}
+]
+},
+{
+"id": 439,
+"rodzic": 436,
+"pok": 13,
+"imie": "Krzysztof Grzybowski",
+"opis": []
+},
+{
+"id": 440,
+"rodzic": 436,
+"pok": 13,
+"imie": "Jerzy Grzybowski",
+"opis": []
+},
+{
+"id": 441,
+"rodzic": 378,
+"pok": 11,
+"imie": "Stanisław Konopka",
+"opis": [
+{
+"t": "w Mogilanach"
+}
+],
+"malz": {
+"imie": "1. ż. Jaroszyńska",
+"opis": [
+{
+"t": "2. ż. Helena Czecz ślub 15.VIII.1896"
+}
+]
+}
+},
+{
+"id": 442,
+"rodzic": 441,
+"pok": 12,
+"imie": "Ignacy Konopka",
+"opis": [],
+"malz": {
+"imie": "1. ż. Wanda Wołkowicka",
+"opis": [
+{
+"t": "2. ż. Helena Wołkowicka"
+}
+]
+}
+},
+{
+"id": 443,
+"rodzic": 441,
+"pok": 12,
+"imie": "Tadeusz Konopka",
+"opis": []
+},
+{
+"id": 444,
+"rodzic": 441,
+"pok": 12,
+"imie": "Edward Konopka",
+"opis": []
+},
+{
+"id": 445,
+"rodzic": 441,
+"pok": 12,
+"imie": "Medard Konopka",
+"opis": [],
+"malz": {
+"imie": "ż. Emilia Czecz",
+"opis": []
+}
+},
+{
+"id": 446,
+"rodzic": 441,
+"pok": 12,
+"imie": "Aleksandra Konopka",
+"opis": [],
+"malz": {
+"imie": "m. J. Tyszkiewicz",
+"opis": []
+}
+},
+{
+"id": 447,
+"rodzic": 442,
+"pok": 13,
+"imie": "Krystyna Konopka",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+]
+},
+{
+"id": 448,
+"rodzic": 442,
+"pok": 13,
+"imie": "Aleks. Konopka",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+]
+},
+{
+"id": 449,
+"rodzic": 442,
+"pok": 13,
+"imie": "Hubert Konopka",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+]
+},
+{
+"id": 450,
+"rodzic": 442,
+"pok": 13,
+"imie": "Marek Konopka",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+]
+},
+{
+"id": 451,
+"rodzic": 445,
+"pok": 13,
+"imie": "Aleks. Konopka",
+"opis": []
+},
+{
+"id": 452,
+"rodzic": 446,
+"pok": 13,
+"imie": "Dymitr Tyszkiewicz",
+"opis": []
+},
+{
+"id": 453,
+"rodzic": 378,
+"pok": 11,
+"imie": "Klementyna Konopka",
+"opis": [
+{
+"t": "ślub 24.I.1888 w Krzywacce"
+}
+],
+"malz": {
+"imie": "m. Wincenty Schmidt",
+"opis": []
+}
+},
+{
+"id": 454,
+"rodzic": 453,
+"pok": 12,
+"imie": "Dr Stef. Schmidt",
+"opis": [],
+"malz": {
+"imie": "ż. M. Batsz-Antoniewicz",
+"opis": []
+}
+},
+{
+"id": 455,
+"rodzic": 453,
+"pok": 12,
+"imie": "Anna Schmidt",
+"opis": [],
+"malz": {
+"imie": "m. J. Rudzki",
+"opis": []
+}
+},
+{
+"id": 456,
+"rodzic": 453,
+"pok": 12,
+"imie": "Ewa Schmidt",
+"opis": []
+},
+{
+"id": 457,
+"rodzic": 453,
+"pok": 12,
+"imie": "Stanisław Schmidt",
+"opis": [],
+"malz": {
+"imie": "ż. H. Zakrzewska",
+"opis": []
+}
+},
+{
+"id": 458,
+"rodzic": 453,
+"pok": 12,
+"imie": "Henryk Schmidt",
+"opis": []
+},
+{
+"id": 459,
+"rodzic": 453,
+"pok": 12,
+"imie": "Franciszek Schmidt",
+"opis": [],
+"malz": {
+"imie": "ż. St. Znamierowska",
+"opis": []
+}
+},
+{
+"id": 460,
+"rodzic": 455,
+"pok": 13,
+"imie": "Anna Rudzka",
+"opis": []
+},
+{
+"id": 461,
+"rodzic": 455,
+"pok": 13,
+"imie": "Krystyna Rudzka",
+"opis": []
+},
+{
+"id": 462,
+"rodzic": 455,
+"pok": 13,
+"imie": "Jerzy Rudzki",
+"opis": []
+},
+{
+"id": 463,
+"rodzic": 457,
+"pok": 13,
+"imie": "Bolesław Schmidt",
+"opis": [],
+"malz": {
+"imie": "ż. Lehr",
+"opis": []
+}
+},
+{
+"id": 464,
+"rodzic": 457,
+"pok": 13,
+"imie": "Teresa Schmidt",
+"opis": []
+},
+{
+"id": 465,
+"rodzic": 457,
+"pok": 13,
+"imie": "Barbara Schmidt",
+"opis": []
+},
+{
+"id": 466,
+"rodzic": 463,
+"pok": 14,
+"imie": "Andrzej Schmidt",
+"opis": []
+},
+{
+"id": 467,
+"rodzic": 459,
+"pok": 13,
+"imie": "Wincenty Schmidt",
+"opis": []
+},
+{
+"id": 468,
+"rodzic": 459,
+"pok": 13,
+"imie": "Krzysztof Schmidt",
+"opis": []
+},
+{
+"id": 469,
+"rodzic": 459,
+"pok": 13,
+"imie": "Jan Schmidt",
+"opis": []
+},
+{
+"id": 470,
+"rodzic": 381,
+"pok": 11,
+"imie": "Aleksandra Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. A. Parczewski",
+"opis": []
+}
+},
+{
+"id": 471,
+"rodzic": 470,
+"pok": 12,
+"imie": "Regina Parczewska",
+"opis": [],
+"malz": {
+"imie": "m. … Sędzimir",
+"opis": []
+}
+},
+{
+"id": 472,
+"rodzic": 471,
+"pok": 13,
+"imie": "Antonina Sędzimir",
+"opis": [],
+"malz": {
+"imie": "m. J. Ossoliński",
+"opis": []
+}
+},
+{
+"id": 473,
+"rodzic": 381,
+"pok": 11,
+"imie": "Helena Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. Józef-Kalasanty Geringer",
+"opis": []
+}
+},
+{
+"id": 474,
+"rodzic": 473,
+"pok": 12,
+"imie": "Maria Geringer",
+"opis": [],
+"malz": {
+"imie": "m. St. Brykczyński",
+"opis": []
+}
+},
+{
+"id": 475,
+"rodzic": 473,
+"pok": 12,
+"imie": "Józef-Kalasanty Geringer",
+"opis": [],
+"malz": {
+"imie": "ż. J. Kolbuszowska",
+"opis": []
+}
+},
+{
+"id": 476,
+"rodzic": 474,
+"pok": 13,
+"imie": "Maria Brykczyńska",
+"opis": [],
+"malz": {
+"imie": "m. Tarnowski",
+"opis": []
+}
+},
+{
+"id": 477,
+"rodzic": 474,
+"pok": 13,
+"imie": "Stanisław Brykczyński",
+"opis": []
+},
+{
+"id": 478,
+"rodzic": 474,
+"pok": 13,
+"imie": "Tadeusz Brykczyński",
+"opis": []
+},
+{
+"id": 479,
+"rodzic": 475,
+"pok": 13,
+"imie": "Józef Geringer",
+"opis": []
+},
+{
+"id": 480,
+"rodzic": 475,
+"pok": 13,
+"imie": "Maria Geringer",
+"opis": []
+},
+{
+"id": 481,
+"rodzic": 381,
+"pok": 11,
+"imie": "Maria Bochdan",
+"opis": [
+{
+"t": "w Strenibabach"
+}
+],
+"malz": {
+"imie": "m. Kazim. Obertyński",
+"opis": []
+}
+},
+{
+"id": 482,
+"rodzic": 481,
+"pok": 12,
+"imie": "Józef Obertyński",
+"opis": [],
+"malz": {
+"imie": "ż. Beata Wolska",
+"opis": []
+}
+},
+{
+"id": 483,
+"rodzic": 481,
+"pok": 12,
+"imie": "Tekla Obertyńska",
+"opis": [],
+"malz": {
+"imie": "m. Adam Bogusz",
+"opis": []
+}
+},
+{
+"id": 484,
+"rodzic": 481,
+"pok": 12,
+"imie": "Stefania Obertyńska",
+"opis": [],
+"malz": {
+"imie": "m. Dr Supiński",
+"opis": []
+}
+},
+{
+"id": 485,
+"rodzic": 481,
+"pok": 12,
+"imie": "Ewa Obertyńska",
+"opis": [],
+"malz": {
+"imie": "m. W. Smorczewski",
+"opis": []
+}
+},
+{
+"id": 486,
+"rodzic": 483,
+"pok": 13,
+"imie": "Maria Bogusz",
+"opis": [],
+"malz": {
+"imie": "m. Garniewicz",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 487,
+"rodzic": 485,
+"pok": 13,
+"imie": "Rafał Smorczewski",
+"opis": []
+},
+{
+"id": 488,
+"rodzic": 485,
+"pok": 13,
+"imie": "Marek Smorczewski",
+"opis": []
+},
+{
+"id": 489,
+"rodzic": 381,
+"pok": 11,
+"imie": "Emilia Bochdan",
+"opis": [
+{
+"t": "w Sidorowie"
+}
+],
+"malz": {
+"imie": "m. Kornel Pavgert",
+"opis": []
+}
+},
+{
+"id": 490,
+"rodzic": 489,
+"pok": 12,
+"imie": "Amelia Pavgert",
+"opis": [
+{
+"t": "w Zaborzu"
+}
+],
+"malz": {
+"imie": "m. Zygm. Łaczyński",
+"opis": []
+}
+},
+{
+"id": 491,
+"rodzic": 489,
+"pok": 12,
+"imie": "Maria Pavgert",
+"opis": [],
+"malz": {
+"imie": "m. J. Bobrzyński",
+"opis": []
+}
+},
+{
+"id": 492,
+"rodzic": 489,
+"pok": 12,
+"imie": "Józef-Kalasanty Pavgert",
+"opis": [
+{
+"t": "w Sidorowie"
+}
+],
+"malz": {
+"imie": "ż. Józefa Trzecieska",
+"opis": []
+}
+},
+{
+"id": 493,
+"rodzic": 490,
+"pok": 13,
+"imie": "Dr Teresa Łaczyńska",
+"opis": [],
+"malz": {
+"imie": "m. Hulewicz",
+"opis": []
+}
+},
+{
+"id": 494,
+"rodzic": 490,
+"pok": 13,
+"imie": "Jadwiga Łaczyńska",
+"opis": []
+},
+{
+"id": 495,
+"rodzic": 490,
+"pok": 13,
+"imie": "Maria Łaczyńska",
+"opis": [],
+"malz": {
+"imie": "m. B. Łaczyński",
+"opis": []
+}
+},
+{
+"id": 496,
+"rodzic": 495,
+"pok": 14,
+"imie": "Jan Łaczyński",
+"opis": []
+},
+{
+"id": 497,
+"rodzic": 491,
+"pok": 13,
+"imie": "Michał Bobrzyński",
+"opis": [
+{
+"t": "zm. 1945"
+}
+]
+},
+{
+"id": 498,
+"rodzic": 491,
+"pok": 13,
+"imie": "Aleks. Bobrzyński",
+"opis": [],
+"malz": {
+"imie": "ż. E. Nowakowska",
+"opis": []
+}
+},
+{
+"id": 499,
+"rodzic": 498,
+"pok": 14,
+"imie": "Michał Bobrzyński",
+"opis": []
+},
+{
+"id": 500,
+"rodzic": 498,
+"pok": 14,
+"imie": "Celina Bobrzyńska",
+"opis": []
+},
+{
+"id": 501,
+"rodzic": 492,
+"pok": 13,
+"imie": "ks. Adam Pavgert T.J.",
+"opis": []
+},
+{
+"id": 502,
+"rodzic": 492,
+"pok": 13,
+"imie": "Małgorzata Pavgert",
+"opis": [],
+"malz": {
+"imie": "m. K. Baraniecki",
+"opis": []
+}
+},
+{
+"id": 503,
+"rodzic": 492,
+"pok": 13,
+"imie": "Teresa Pavgert",
+"opis": [],
+"malz": {
+"imie": "m. W. Gołąb",
+"opis": []
+}
+},
+{
+"id": 504,
+"rodzic": 492,
+"pok": 13,
+"imie": "Zofia Pavgert",
+"opis": []
+},
+{
+"id": 505,
+"rodzic": 502,
+"pok": 14,
+"imie": "Maria Baraniecka",
+"opis": []
+},
+{
+"id": 506,
+"rodzic": 502,
+"pok": 14,
+"imie": "Marek Baraniecki",
+"opis": []
+},
+{
+"id": 507,
+"rodzic": 502,
+"pok": 14,
+"imie": "Marcin Baraniecki",
+"opis": []
+},
+{
+"id": 508,
+"rodzic": 503,
+"pok": 14,
+"imie": "Stan. Gołąb",
+"opis": []
+},
+{
+"id": 509,
+"rodzic": 381,
+"pok": 11,
+"imie": "Zofia Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. Zygmunt Piotrowski",
+"opis": []
+}
+},
+{
+"id": 510,
+"rodzic": 381,
+"pok": 11,
+"imie": "Wiktoria Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. Adam Olszewski",
+"opis": []
+}
+},
+{
+"id": 511,
+"rodzic": 381,
+"pok": 11,
+"imie": "Stefania Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. St. Ujejski",
+"opis": []
+}
+},
+{
+"id": 512,
+"rodzic": 381,
+"pok": 11,
+"imie": "Tadeusz Bochdan",
+"opis": [
+{
+"t": "w Zadwórzu"
+}
+],
+"malz": {
+"imie": "ż. Anna Kozłobrodzka",
+"opis": []
+}
+},
+{
+"id": 513,
+"rodzic": 509,
+"pok": 12,
+"imie": "Tadeusz Piotrowski",
+"opis": [],
+"malz": {
+"imie": "ż. Ostrowska",
+"opis": []
+}
+},
+{
+"id": 514,
+"rodzic": 509,
+"pok": 12,
+"imie": "Aniela Piotrowska",
+"opis": []
+},
+{
+"id": 515,
+"rodzic": 509,
+"pok": 12,
+"imie": "Zygmunt Piotrowski",
+"opis": [],
+"malz": {
+"imie": "ż. Weichert",
+"opis": []
+}
+},
+{
+"id": 516,
+"rodzic": 513,
+"pok": 13,
+"imie": "Zygmunt Piotrowski",
+"opis": []
+},
+{
+"id": 517,
+"rodzic": 513,
+"pok": 13,
+"imie": "Maria-Aniela Piotrowska",
+"opis": []
+},
+{
+"id": 518,
+"rodzic": 515,
+"pok": 13,
+"imie": "Henryk Piotrowski",
+"opis": []
+},
+{
+"id": 519,
+"rodzic": 510,
+"pok": 12,
+"imie": "Jadwiga Olszewska",
+"opis": []
+},
+{
+"id": 520,
+"rodzic": 510,
+"pok": 12,
+"imie": "Zofia Olszewska",
+"opis": [
+{
+"t": "niepokalanka"
+}
+]
+},
+{
+"id": 521,
+"rodzic": 510,
+"pok": 12,
+"imie": "Jan Olszewski",
+"opis": [],
+"malz": {
+"imie": "ż. St. Kaliniewska",
+"opis": []
+}
+},
+{
+"id": 522,
+"rodzic": 521,
+"pok": 13,
+"imie": "Janina Olszewska",
+"opis": []
+},
+{
+"id": 523,
+"rodzic": 511,
+"pok": 12,
+"imie": "Helena Ujejska",
+"opis": [],
+"malz": {
+"imie": "1. m. L. Kulikowski",
+"opis": [
+{
+"t": "2. m. Dewechy"
+}
+]
+}
+},
+{
+"id": 524,
+"rodzic": 511,
+"pok": 12,
+"imie": "Maria Ujejska",
+"opis": [],
+"malz": {
+"imie": "1. m. Wania",
+"opis": [
+{
+"t": "2. m. Dębski"
+}
+]
+}
+},
+{
+"id": 525,
+"rodzic": 511,
+"pok": 12,
+"imie": "Krystyna Ujejska",
+"opis": []
+},
+{
+"id": 526,
+"rodzic": 511,
+"pok": 12,
+"imie": "Stefan Ujejski",
+"opis": []
+},
+{
+"id": 527,
+"rodzic": 511,
+"pok": 12,
+"imie": "Anna Ujejska",
+"opis": [],
+"malz": {
+"imie": "m. Myczkowski",
+"opis": []
+}
+},
+{
+"id": 528,
+"rodzic": 523,
+"pok": 13,
+"imie": "Janina Kulikowska",
+"opis": []
+},
+{
+"id": 529,
+"rodzic": 524,
+"pok": 13,
+"imie": "Andrzej Wania",
+"opis": []
+},
+{
+"id": 530,
+"rodzic": 527,
+"pok": 13,
+"imie": "Maria Myczkowska",
+"opis": [],
+"malz": {
+"imie": "m. Czerwiński",
+"opis": []
+}
+},
+{
+"id": 531,
+"rodzic": 512,
+"pok": 12,
+"imie": "Anna Bochdan",
+"opis": [
+{
+"t": "zm. 1919"
+}
+]
+},
+{
+"id": 532,
+"rodzic": 512,
+"pok": 12,
+"imie": "Maria Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. Nidenthal",
+"opis": []
+}
+},
+{
+"id": 533,
+"rodzic": 512,
+"pok": 12,
+"imie": "Ewa Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. Reopel",
+"opis": []
+}
+},
+{
+"id": 534,
+"rodzic": 512,
+"pok": 12,
+"imie": "Jadwiga Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. Treter",
+"opis": []
+}
+},
+{
+"id": 535,
+"rodzic": 512,
+"pok": 12,
+"imie": "Celina Bochdan",
+"opis": [],
+"malz": {
+"imie": "m. St. Bogdanowicz",
+"opis": []
+}
+},
+{
+"id": 536,
+"rodzic": 512,
+"pok": 12,
+"imie": "Józef Bochdan",
+"opis": [],
+"malz": {
+"imie": "ż. O. Jełowicka",
+"opis": []
+}
+},
+{
+"id": 537,
+"rodzic": 512,
+"pok": 12,
+"imie": "Stan. Bochdan",
+"opis": []
+},
+{
+"id": 538,
+"rodzic": 533,
+"pok": 13,
+"imie": "Karol Reopel",
+"opis": []
+},
+{
+"id": 539,
+"rodzic": 536,
+"pok": 13,
+"imie": "Marek Bochdan",
+"opis": []
+},
+{
+"id": 540,
+"rodzic": 383,
+"pok": 10,
+"imie": "Adolf Humnicki",
+"opis": []
+},
+{
+"id": 541,
+"rodzic": 383,
+"pok": 10,
+"imie": "Wład. Humnicki",
+"opis": []
+},
+{
+"id": 542,
+"rodzic": 384,
+"pok": 10,
+"imie": "Bronisława Kozłowska",
+"opis": [
+{
+"t": "w Dolinianach"
+}
+],
+"malz": {
+"imie": "m. Doliniański",
+"opis": []
+}
+},
+{
+"id": 543,
+"rodzic": 384,
+"pok": 10,
+"imie": "Zygmunt Kozłowski",
+"opis": [],
+"malz": {
+"imie": "ż. Starzeńska",
+"opis": []
+}
+},
+{
+"id": 544,
+"rodzic": 543,
+"pok": 11,
+"imie": "Dr Włodz. Kozłowski",
+"opis": [
+{
+"t": "w Zabłociu"
+}
+],
+"n": 1
+},
+{
+"id": 545,
+"rodzic": 385,
+"pok": 10,
+"imie": "Marcelina Jaruntowska",
+"opis": [
+{
+"t": "w Jurowcach"
+}
+],
+"malz": {
+"imie": "m. Zenon Słonecki",
+"opis": []
+}
+},
+{
+"id": 546,
+"rodzic": 386,
+"pok": 10,
+"imie": "Jan Jaruntowski",
+"opis": [
+{
+"t": "z Leali"
+},
+{
+"t": "w Twierdzy"
+}
+]
+},
+{
+"id": 547,
+"rodzic": 545,
+"pok": 11,
+"imie": "Duklan Słonecki",
+"opis": [
+{
+"t": "w Jurkowicach"
+}
+],
+"malz": {
+"imie": "ż. Garapich",
+"opis": []
+}
+},
+{
+"id": 548,
+"rodzic": 545,
+"pok": 11,
+"imie": "Zofia Słonecka",
+"opis": []
+},
+{
+"id": 549,
+"rodzic": 545,
+"pok": 11,
+"imie": "Anna Słonecka",
+"opis": [
+{
+"t": "w Grodkowicach"
+}
+],
+"malz": {
+"imie": "m. Wład. Zeleński",
+"opis": []
+}
+},
+{
+"id": 550,
+"rodzic": 547,
+"pok": 12,
+"imie": "Stan. Słonecki",
+"opis": [
+{
+"t": "ur. 1890"
+}
+],
+"malz": {
+"imie": "ż. Elżb. Buszewska",
+"opis": []
+}
+},
+{
+"id": 551,
+"rodzic": 547,
+"pok": 12,
+"imie": "Seweryna Słonecka",
+"opis": [],
+"malz": {
+"imie": "m. Henryk Żeleński",
+"opis": []
+}
+},
+{
+"id": 552,
+"rodzic": 550,
+"pok": 13,
+"imie": "Jerzy Słonecki",
+"opis": []
+},
+{
+"id": 553,
+"rodzic": 549,
+"pok": 12,
+"imie": "Jan Zeleński",
+"opis": [],
+"malz": {
+"imie": "ż. K. Zeilech",
+"opis": []
+}
+},
+{
+"id": 554,
+"rodzic": 549,
+"pok": 12,
+"imie": "Karol Zeleński",
+"opis": [],
+"malz": {
+"imie": "ż. Edwatch",
+"opis": []
+}
+},
+{
+"id": 555,
+"rodzic": 553,
+"pok": 13,
+"imie": "Kazimierz Zeleński",
+"opis": []
+},
+{
+"id": 556,
+"rodzic": 553,
+"pok": 13,
+"imie": "Robert Zeleński",
+"opis": []
+},
+{
+"id": 557,
+"rodzic": 553,
+"pok": 13,
+"imie": "Władysław Zeleński",
+"opis": []
+},
+{
+"id": 558,
+"rodzic": 554,
+"pok": 13,
+"imie": "Paweł Zeleński",
+"opis": [],
+"malz": {
+"imie": "ż. Kosińska",
+"opis": []
+}
+},
+{
+"id": 559,
+"rodzic": 554,
+"pok": 13,
+"imie": "Maria Zeleńska",
+"opis": []
+},
+{
+"id": 560,
+"rodzic": 546,
+"pok": 11,
+"imie": "Franc. Jaruntowski",
+"opis": []
+},
+{
+"id": 561,
+"rodzic": 546,
+"pok": 11,
+"imie": "Maria Jaruntowska",
+"opis": [
+{
+"t": "w Martynowie"
+}
+],
+"malz": {
+"imie": "m. Klem. Dzieduszycki",
+"opis": []
+}
+},
+{
+"id": 562,
+"rodzic": 546,
+"pok": 11,
+"imie": "Władyst. Jaruntowski",
+"opis": []
+},
+{
+"id": 563,
+"rodzic": 561,
+"pok": 12,
+"imie": "Jerzy Dzieduszycki",
+"opis": [],
+"malz": {
+"imie": "ż. L. Serwatowska",
+"opis": []
+}
+},
+{
+"id": 564,
+"rodzic": 561,
+"pok": 12,
+"imie": "Anna Dzieduszycka",
+"opis": [],
+"malz": {
+"imie": "m. Wł. Skibniewski",
+"opis": []
+}
+},
+{
+"id": 565,
+"rodzic": 561,
+"pok": 12,
+"imie": "Eustachy Dzieduszycki",
+"opis": [],
+"malz": {
+"imie": "ż. Nowacka",
+"opis": []
+}
+},
+{
+"id": 566,
+"rodzic": 563,
+"pok": 13,
+"imie": "Franciszek Dzieduszycki",
+"opis": [
+{
+"t": "zm."
+}
+]
+},
+{
+"id": 567,
+"rodzic": 563,
+"pok": 13,
+"imie": "Magdalena Dzieduszycka",
+"opis": [],
+"malz": {
+"imie": "m. Serwatowski",
+"opis": []
+}
+},
+{
+"id": 568,
+"rodzic": 563,
+"pok": 13,
+"imie": "Urszula Dzieduszycka",
+"opis": []
+},
+{
+"id": 569,
+"rodzic": 567,
+"pok": 14,
+"imie": "Wład. Serwatowski",
+"opis": []
+},
+{
+"id": 570,
+"rodzic": 564,
+"pok": 13,
+"imie": "Maria Skibniewska",
+"opis": [],
+"malz": {
+"imie": "m. Tymowski",
+"opis": []
+}
+},
+{
+"id": 571,
+"rodzic": 564,
+"pok": 13,
+"imie": "Elżbieta Skibniewska",
+"opis": []
+},
+{
+"id": 572,
+"rodzic": 564,
+"pok": 13,
+"imie": "Teresa Skibniewska",
+"opis": []
+},
+{
+"id": 573,
+"rodzic": 386,
+"pok": 10,
+"imie": "Aleksandra Jaruntowska",
+"opis": [],
+"malz": {
+"imie": "m. Ujejski",
+"opis": []
+}
+},
+{
+"id": 574,
+"rodzic": 386,
+"pok": 10,
+"imie": "Kamilla Jaruntowska",
+"opis": [
+{
+"t": "w Starynzi"
+}
+],
+"malz": {
+"imie": "m. Adolf Rakowski",
+"opis": []
+}
+},
+{
+"id": 575,
+"rodzic": 573,
+"pok": 11,
+"imie": "Tomasz Ujejski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Teleżyńska",
+"opis": []
+}
+},
+{
+"id": 576,
+"rodzic": 573,
+"pok": 11,
+"imie": "Aleksandra Ujejska",
+"opis": [],
+"malz": {
+"imie": "m. Horodyski",
+"opis": []
+}
+},
+{
+"id": 577,
+"rodzic": 576,
+"pok": 12,
+"imie": "Wiktor Horodyski",
+"opis": [],
+"malz": {
+"imie": "ż. K. Ciświcka",
+"opis": []
+}
+},
+{
+"id": 578,
+"rodzic": 576,
+"pok": 12,
+"imie": "Roman Horodyski",
+"opis": []
+},
+{
+"id": 579,
+"rodzic": 576,
+"pok": 12,
+"imie": "Eustachy Horodyski",
+"opis": [],
+"malz": {
+"imie": "ż. Krzywobłocka",
+"opis": []
+}
+},
+{
+"id": 580,
+"rodzic": 577,
+"pok": 13,
+"imie": "Krystyna Horodyska",
+"opis": []
+},
+{
+"id": 581,
+"rodzic": 577,
+"pok": 13,
+"imie": "Beata Horodyska",
+"opis": []
+},
+{
+"id": 582,
+"rodzic": 574,
+"pok": 11,
+"imie": "Karolina Rakowska",
+"opis": [
+{
+"t": "w Starynzi"
+}
+],
+"malz": {
+"imie": "m. Tadeusz Kiciński",
+"opis": []
+}
+},
+{
+"id": 583,
+"rodzic": 574,
+"pok": 11,
+"imie": "Zofia Rakowska",
+"opis": [
+{
+"t": "w Łyłoszynie, Rokietnicy i Ostrowie"
+}
+],
+"malz": {
+"imie": "m. Czesław Świeżawski",
+"opis": []
+}
+},
+{
+"id": 584,
+"rodzic": 574,
+"pok": 11,
+"imie": "Dorota (Lila) Rakowska",
+"opis": [
+{
+"t": "w Kozicach"
+}
+],
+"malz": {
+"imie": "m. Włodzimierz Kisielnicki",
+"opis": []
+}
+},
+{
+"id": 585,
+"rodzic": 582,
+"pok": 12,
+"imie": "Maria Kicińska",
+"opis": [
+{
+"t": "w Krasnobrodzie"
+}
+],
+"malz": {
+"imie": "m. Kazim. Fudakowski",
+"opis": []
+}
+},
+{
+"id": 586,
+"rodzic": 582,
+"pok": 12,
+"imie": "Bogdan Kiciński",
+"opis": [],
+"malz": {
+"imie": "1. ż. Tuszewska",
+"opis": [
+{
+"t": "2. ż. E. Wiśniewska"
+}
+]
+}
+},
+{
+"id": 587,
+"rodzic": 585,
+"pok": 13,
+"imie": "Jerzy Fudakowski",
+"opis": [],
+"malz": {
+"imie": "ż. Lipska",
+"opis": []
+}
+},
+{
+"id": 588,
+"rodzic": 585,
+"pok": 13,
+"imie": "Róża Fudakowska",
+"opis": [],
+"malz": {
+"imie": "m. Żółtowski",
+"opis": []
+}
+},
+{
+"id": 589,
+"rodzic": 585,
+"pok": 13,
+"imie": "Krystyna Fudakowska",
+"opis": [],
+"malz": {
+"imie": "m. Sokolnicki",
+"opis": []
+}
+},
+{
+"id": 590,
+"rodzic": 587,
+"pok": 14,
+"imie": "Ignacy Fudakowski",
+"opis": []
+},
+{
+"id": 591,
+"rodzic": 587,
+"pok": 14,
+"imie": "Stanisław Fudakowski",
+"opis": []
+},
+{
+"id": 592,
+"rodzic": 588,
+"pok": 14,
+"imie": "Izabella Żółtowska",
+"opis": []
+},
+{
+"id": 593,
+"rodzic": 588,
+"pok": 14,
+"imie": "Dorota Żółtowska",
+"opis": []
+},
+{
+"id": 594,
+"rodzic": 588,
+"pok": 14,
+"imie": "Barbara Żółtowska",
+"opis": []
+},
+{
+"id": 595,
+"rodzic": 588,
+"pok": 14,
+"imie": "Jolanta Żółtowska",
+"opis": []
+},
+{
+"id": 596,
+"rodzic": 588,
+"pok": 14,
+"imie": "Marek Żółtowski",
+"opis": []
+},
+{
+"id": 597,
+"rodzic": 589,
+"pok": 14,
+"imie": "Beata Sokolnicka",
+"opis": []
+},
+{
+"id": 598,
+"rodzic": 586,
+"pok": 13,
+"imie": "Maria Kicińska",
+"opis": []
+},
+{
+"id": 599,
+"rodzic": 583,
+"pok": 12,
+"imie": "Dr St. Świeżawski",
+"opis": []
+},
+{
+"id": 600,
+"rodzic": 583,
+"pok": 12,
+"imie": "Tomasz Świeżawski",
+"opis": [],
+"malz": {
+"imie": "ż. Kościelecka",
+"opis": []
+}
+},
+{
+"id": 601,
+"rodzic": 583,
+"pok": 12,
+"imie": "Zofia Świeżawska",
+"opis": [
+{
+"t": "karmelitanka"
+}
+]
+},
+{
+"id": 602,
+"rodzic": 583,
+"pok": 12,
+"imie": "Anna Świeżawska",
+"opis": []
+},
+{
+"id": 603,
+"rodzic": 583,
+"pok": 12,
+"imie": "Kamilla Świeżawska",
+"opis": []
+},
+{
+"id": 604,
+"rodzic": 599,
+"pok": 13,
+"imie": "Aleks. Świeżawski",
+"opis": []
+},
+{
+"id": 605,
+"rodzic": 584,
+"pok": 12,
+"imie": "Zdzisław Kisielnicki",
+"opis": [
+{
+"t": "w Kozicach"
+}
+],
+"malz": {
+"imie": "ż. Fijałkowska",
+"opis": []
+}
+},
+{
+"id": 606,
+"rodzic": 584,
+"pok": 12,
+"imie": "Janina Kisielnicka",
+"opis": [
+{
+"t": "w Woli Piaseckiej"
+}
+],
+"malz": {
+"imie": "m. Feliks Ramułt",
+"opis": []
+}
+},
+{
+"id": 607,
+"rodzic": 605,
+"pok": 13,
+"imie": "Janusz Kisielnicki",
+"opis": [
+{
+"t": "zm."
+}
+]
+},
+{
+"id": 608,
+"rodzic": 606,
+"pok": 13,
+"imie": "Magdalena Ramułt",
+"opis": [],
+"malz": {
+"imie": "m. Szubartowski",
+"opis": []
+}
+},
+{
+"id": 609,
+"rodzic": 606,
+"pok": 13,
+"imie": "Teresa Ramułt",
+"opis": [],
+"malz": {
+"imie": "m. Karwowski",
+"opis": []
+}
+},
+{
+"id": 610,
+"rodzic": 606,
+"pok": 13,
+"imie": "Jan Ramułt",
+"opis": []
+},
+{
+"id": 611,
+"rodzic": 608,
+"pok": 14,
+"imie": "Longin Szubartowski",
+"opis": []
+},
+{
+"id": 612,
+"rodzic": 608,
+"pok": 14,
+"imie": "Anna Szubartowska",
+"opis": []
+},
+{
+"id": 613,
+"rodzic": 30,
+"pok": 9,
+"imie": "ks. Ignacy Załęski",
+"opis": []
+},
+{
+"id": 614,
+"rodzic": 30,
+"pok": 9,
+"imie": "Feliks Załęski",
+"opis": [
+{
+"t": "ślub 17.I.1830"
+}
+],
+"malz": {
+"imie": "ż. Gabriela Kraińska (zob. Gabriela, córka Mateusza)",
+"opis": []
+}
+},
+{
+"id": 615,
+"rodzic": 30,
+"pok": 9,
+"imie": "Leon Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. Aniela Bukowska",
+"opis": []
+}
+},
+{
+"id": 616,
+"rodzic": 30,
+"pok": 9,
+"imie": "Kazimierz Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. T. Boznańska",
+"opis": []
+}
+},
+{
+"id": 617,
+"rodzic": 614,
+"pok": 10,
+"imie": "Juliusz Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. Karolina Dzieduszycka",
+"opis": []
+}
+},
+{
+"id": 618,
+"rodzic": 614,
+"pok": 10,
+"imie": "Laura Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Małachowski",
+"opis": []
+}
+},
+{
+"id": 619,
+"rodzic": 614,
+"pok": 10,
+"imie": "Eugenia Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Mrozowicki",
+"opis": []
+}
+},
+{
+"id": 620,
+"rodzic": 617,
+"pok": 11,
+"imie": "Edmund Załęski",
+"opis": [],
+"malz": {
+"imie": "1. ż. M. Haligórska",
+"opis": [
+{
+"t": "2. ż. J. Batsz-Antoniewicz"
+}
+]
+}
+},
+{
+"id": 621,
+"rodzic": 617,
+"pok": 11,
+"imie": "Feliks Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. Lorentowicz",
+"opis": []
+}
+},
+{
+"id": 622,
+"rodzic": 617,
+"pok": 11,
+"imie": "Kazimierz Załęski",
+"opis": [],
+"malz": {
+"imie": "1. ż. Teresa Karska",
+"opis": [
+{
+"t": "2. ż. Róża Załęska"
+}
+]
+}
+},
+{
+"id": 623,
+"rodzic": 617,
+"pok": 11,
+"imie": "Anna Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Wacław Skibniewski",
+"opis": []
+}
+},
+{
+"id": 624,
+"rodzic": 617,
+"pok": 11,
+"imie": "Gabriela Załęska",
+"opis": [],
+"malz": {
+"imie": "1. m. Jasiński",
+"opis": [
+{
+"t": "2. m. Zalewski"
+}
+]
+}
+},
+{
+"id": 625,
+"rodzic": 617,
+"pok": 11,
+"imie": "Stanisław Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. St. Konopczanka",
+"opis": []
+}
+},
+{
+"id": 626,
+"rodzic": 620,
+"pok": 12,
+"imie": "Maria Załęska",
+"opis": [],
+"malz": {
+"imie": "m. St. Kalkstein-Stoliński",
+"opis": []
+}
+},
+{
+"id": 627,
+"rodzic": 620,
+"pok": 12,
+"imie": "Juliusz Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Biankowska",
+"opis": []
+}
+},
+{
+"id": 628,
+"rodzic": 620,
+"pok": 12,
+"imie": "Jan Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Kozicka",
+"opis": []
+}
+},
+{
+"id": 629,
+"rodzic": 626,
+"pok": 13,
+"imie": "Maria Kalkstein-Stolińska",
+"opis": []
+},
+{
+"id": 630,
+"rodzic": 626,
+"pok": 13,
+"imie": "Julia Kalkstein-Stolińska",
+"opis": []
+},
+{
+"id": 631,
+"rodzic": 627,
+"pok": 13,
+"imie": "Maria Załęska",
+"opis": []
+},
+{
+"id": 632,
+"rodzic": 621,
+"pok": 12,
+"imie": "Tadeusz Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. Potępska",
+"opis": []
+}
+},
+{
+"id": 633,
+"rodzic": 621,
+"pok": 12,
+"imie": "Jan Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. A. Putiatycka",
+"opis": []
+}
+},
+{
+"id": 634,
+"rodzic": 621,
+"pok": 12,
+"imie": "Maria Załęska",
+"opis": [],
+"malz": {
+"imie": "m. A. Roman",
+"opis": []
+}
+},
+{
+"id": 635,
+"rodzic": 622,
+"pok": 12,
+"imie": "Karol Załęski",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "ż. K. Dunin",
+"opis": []
+}
+},
+{
+"id": 636,
+"rodzic": 622,
+"pok": 12,
+"imie": "Zofia Załęska",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "m. T. Lehr-Spławiński",
+"opis": []
+}
+},
+{
+"id": 637,
+"rodzic": 622,
+"pok": 12,
+"imie": "Anna Załęska",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "m. St. Dunin-Wąsowicz",
+"opis": []
+}
+},
+{
+"id": 638,
+"rodzic": 622,
+"pok": 12,
+"imie": "Maciej Załęski",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "ż. J. Dauksz",
+"opis": []
+}
+},
+{
+"id": 639,
+"rodzic": 638,
+"pok": 13,
+"imie": "Teresa Załęska",
+"opis": [],
+"n": 1
+},
+{
+"id": 640,
+"rodzic": 638,
+"pok": 13,
+"imie": "Aleksandra Załęska",
+"opis": [],
+"n": 1
+},
+{
+"id": 641,
+"rodzic": 638,
+"pok": 13,
+"imie": "Anna Załęska",
+"opis": [],
+"n": 1
+},
+{
+"id": 642,
+"rodzic": 638,
+"pok": 13,
+"imie": "Małgorzata Załęska",
+"opis": [],
+"n": 1
+},
+{
+"id": 643,
+"rodzic": 622,
+"pok": 12,
+"imie": "Andrzej Załęski",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+],
+"malz": {
+"imie": "ż. Schuermans",
+"opis": []
+}
+},
+{
+"id": 644,
+"rodzic": 622,
+"pok": 12,
+"imie": "Aniela Załęska",
+"opis": [
+{
+"t": "zm."
+},
+{
+"t": "(z 2. małżeństwa)"
+}
+]
+},
+{
+"id": 645,
+"rodzic": 622,
+"pok": 12,
+"imie": "Jan Załęski",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+]
+},
+{
+"id": 646,
+"rodzic": 622,
+"pok": 12,
+"imie": "Wojciech Załęski",
+"opis": [
+{
+"t": "zm."
+},
+{
+"t": "(z 2. małżeństwa)"
+}
+]
+},
+{
+"id": 647,
+"rodzic": 643,
+"pok": 13,
+"imie": "Marek Załęski",
+"opis": []
+},
+{
+"id": 648,
+"rodzic": 643,
+"pok": 13,
+"imie": "Łukasz Załęski",
+"opis": []
+},
+{
+"id": 649,
+"rodzic": 623,
+"pok": 12,
+"imie": "Włodzimierz Skibniewski",
+"opis": []
+},
+{
+"id": 650,
+"rodzic": 623,
+"pok": 12,
+"imie": "Anna Skibniewska",
+"opis": [],
+"malz": {
+"imie": "m. St. Konopka",
+"opis": []
+}
+},
+{
+"id": 651,
+"rodzic": 623,
+"pok": 12,
+"imie": "Stan. Skibniewski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Skibińska",
+"opis": []
+}
+},
+{
+"id": 652,
+"rodzic": 625,
+"pok": 12,
+"imie": "Maria Załęska",
+"opis": []
+},
+{
+"id": 653,
+"rodzic": 625,
+"pok": 12,
+"imie": "Karolina Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Edw. Grabowski",
+"opis": []
+}
+},
+{
+"id": 654,
+"rodzic": 625,
+"pok": 12,
+"imie": "Anna Załęska",
+"opis": [],
+"malz": {
+"imie": "m. J. Pieniążek",
+"opis": []
+}
+},
+{
+"id": 655,
+"rodzic": 625,
+"pok": 12,
+"imie": "Stanisław Załęski",
+"opis": []
+},
+{
+"id": 656,
+"rodzic": 653,
+"pok": 13,
+"imie": "Andrzej Grabowski",
+"opis": []
+},
+{
+"id": 657,
+"rodzic": 654,
+"pok": 13,
+"imie": "Piotr Pieniążek",
+"opis": []
+},
+{
+"id": 658,
+"rodzic": 619,
+"pok": 11,
+"imie": "Stanisław Mrozowicki",
+"opis": []
+},
+{
+"id": 659,
+"rodzic": 619,
+"pok": 11,
+"imie": "Gabriela Mrozowicka",
+"opis": [],
+"malz": {
+"imie": "m. Małachowski",
+"opis": []
+}
+},
+{
+"id": 660,
+"rodzic": 619,
+"pok": 11,
+"imie": "Zofia Mrozowicka",
+"opis": []
+},
+{
+"id": 661,
+"rodzic": 619,
+"pok": 11,
+"imie": "Irena Mrozowicka",
+"opis": []
+},
+{
+"id": 662,
+"rodzic": 659,
+"pok": 12,
+"imie": "Wacław Małachowski",
+"opis": [],
+"malz": {
+"imie": "ż. O. Kańska",
+"opis": []
+}
+},
+{
+"id": 663,
+"rodzic": 659,
+"pok": 12,
+"imie": "Czesław Małachowski",
+"opis": []
+},
+{
+"id": 664,
+"rodzic": 662,
+"pok": 13,
+"imie": "Andrzej Małachowski",
+"opis": []
+},
+{
+"id": 665,
+"rodzic": 662,
+"pok": 13,
+"imie": "Aleksander Małachowski",
+"opis": []
+},
+{
+"id": 666,
+"rodzic": 662,
+"pok": 13,
+"imie": "Krzysztof Małachowski",
+"opis": []
+},
+{
+"id": 667,
+"rodzic": 615,
+"pok": 10,
+"imie": "Jan Załęski",
+"opis": [],
+"malz": {
+"imie": "1. ż. Aniela Gumowska",
+"opis": [
+{
+"t": "2. ż. Staf. Mysłowska"
+}
+]
+}
+},
+{
+"id": 668,
+"rodzic": 667,
+"pok": 11,
+"imie": "Stanisław Załęski",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "ż. Kalenbach",
+"opis": []
+}
+},
+{
+"id": 669,
+"rodzic": 667,
+"pok": 11,
+"imie": "Jadwiga Załęska",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "1. m. Jasiński",
+"opis": [
+{
+"t": "2. m. Zygm. Drohojowski (zob. wyżej)"
+}
+]
+}
+},
+{
+"id": 670,
+"rodzic": 668,
+"pok": 12,
+"imie": "Jerzy Załęski",
+"opis": []
+},
+{
+"id": 671,
+"rodzic": 668,
+"pok": 12,
+"imie": "Helena Załęska",
+"opis": []
+},
+{
+"id": 672,
+"rodzic": 668,
+"pok": 12,
+"imie": "Aniela Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Bogusławski",
+"opis": []
+}
+},
+{
+"id": 673,
+"rodzic": 668,
+"pok": 12,
+"imie": "Janina Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Niewiarowski",
+"opis": []
+}
+},
+{
+"id": 674,
+"rodzic": 672,
+"pok": 13,
+"imie": "Piotr Bogusławski",
+"opis": []
+},
+{
+"id": 675,
+"rodzic": 669,
+"pok": 12,
+"imie": "Krystyna Jasińska",
+"opis": []
+},
+{
+"id": 676,
+"rodzic": 667,
+"pok": 11,
+"imie": "Stefan Załęski",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+],
+"malz": {
+"imie": "ż. Detlof",
+"opis": []
+}
+},
+{
+"id": 677,
+"rodzic": 667,
+"pok": 11,
+"imie": "Jerzy Załęski",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+]
+},
+{
+"id": 678,
+"rodzic": 667,
+"pok": 11,
+"imie": "Maria Załęska",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+],
+"malz": {
+"imie": "m. Ochocki",
+"opis": []
+}
+},
+{
+"id": 679,
+"rodzic": 667,
+"pok": 11,
+"imie": "Róża Załęska",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+],
+"malz": {
+"imie": "m. K. Załęski (zob. Kazimierz, syn Juliusza)",
+"opis": []
+}
+},
+{
+"id": 680,
+"rodzic": 667,
+"pok": 11,
+"imie": "Jan Załęski",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+],
+"malz": {
+"imie": "ż. A. Puzynianka",
+"opis": []
+}
+},
+{
+"id": 681,
+"rodzic": 676,
+"pok": 12,
+"imie": "Barbara Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Cz. Kisieleński",
+"opis": []
+}
+},
+{
+"id": 682,
+"rodzic": 676,
+"pok": 12,
+"imie": "Janusz Załęski",
+"opis": []
+},
+{
+"id": 683,
+"rodzic": 681,
+"pok": 13,
+"imie": "Ewa Kisieleńska",
+"opis": []
+},
+{
+"id": 684,
+"rodzic": 681,
+"pok": 13,
+"imie": "Maria Kisieleńska",
+"opis": []
+},
+{
+"id": 685,
+"rodzic": 681,
+"pok": 13,
+"imie": "Teresa Kisieleńska",
+"opis": []
+},
+{
+"id": 686,
+"rodzic": 678,
+"pok": 12,
+"imie": "Maria Ochocka",
+"opis": [],
+"malz": {
+"imie": "m. Pietruski",
+"opis": []
+}
+},
+{
+"id": 687,
+"rodzic": 678,
+"pok": 12,
+"imie": "Antoni Ochocki",
+"opis": [],
+"malz": {
+"imie": "ż. Miesowicz",
+"opis": []
+}
+},
+{
+"id": 688,
+"rodzic": 678,
+"pok": 12,
+"imie": "Jan Ochocki",
+"opis": []
+},
+{
+"id": 689,
+"rodzic": 678,
+"pok": 12,
+"imie": "Jadwiga Ochocka",
+"opis": [],
+"malz": {
+"imie": "m. Konieczko",
+"opis": []
+}
+},
+{
+"id": 690,
+"rodzic": 678,
+"pok": 12,
+"imie": "Kazimierz Ochocki",
+"opis": []
+},
+{
+"id": 691,
+"rodzic": 686,
+"pok": 13,
+"imie": "Elżbieta Pietruska",
+"opis": []
+},
+{
+"id": 692,
+"rodzic": 687,
+"pok": 13,
+"imie": "Agnieszka Ochocka",
+"opis": []
+},
+{
+"id": 693,
+"rodzic": 689,
+"pok": 13,
+"imie": "Edward Konieczko",
+"opis": []
+},
+{
+"id": 694,
+"rodzic": 689,
+"pok": 13,
+"imie": "Maria Konieczko",
+"opis": []
+},
+{
+"id": 695,
+"rodzic": 689,
+"pok": 13,
+"imie": "Jerzy Konieczko",
+"opis": []
+},
+{
+"id": 696,
+"rodzic": 616,
+"pok": 10,
+"imie": "Henryk Załęski",
+"opis": []
+},
+{
+"id": 697,
+"rodzic": 616,
+"pok": 10,
+"imie": "Krystyna Załęska",
+"opis": []
+},
+{
+"id": 698,
+"rodzic": 680,
+"pok": 12,
+"imie": "Maciej Załęski",
+"opis": []
+},
+{
+"id": 699,
+"rodzic": 680,
+"pok": 12,
+"imie": "Aniela Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Sthal",
+"opis": []
+}
+},
+{
+"id": 700,
+"rodzic": 680,
+"pok": 12,
+"imie": "Katarzyna Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Dr Stojałowski",
+"opis": []
+}
+},
+{
+"id": 701,
+"rodzic": 30,
+"pok": 9,
+"imie": "Felicja Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Józef Niesiołowski",
+"opis": []
+}
+},
+{
+"id": 702,
+"rodzic": 30,
+"pok": 9,
+"imie": "Jacenty Załęski",
+"opis": []
+},
+{
+"id": 703,
+"rodzic": 30,
+"pok": 9,
+"imie": "Mateusz Załęski",
+"opis": []
+},
+{
+"id": 704,
+"rodzic": 701,
+"pok": 10,
+"imie": "Józef Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Felicja Limanowska",
+"opis": []
+}
+},
+{
+"id": 705,
+"rodzic": 701,
+"pok": 10,
+"imie": "Michalina Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Chłędowski",
+"opis": []
+}
+},
+{
+"id": 706,
+"rodzic": 701,
+"pok": 10,
+"imie": "Emma Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Nidecki",
+"opis": []
+}
+},
+{
+"id": 707,
+"rodzic": 701,
+"pok": 10,
+"imie": "Aleksandra Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. A. Rogoyski",
+"opis": []
+}
+},
+{
+"id": 708,
+"rodzic": 704,
+"pok": 11,
+"imie": "Bronisław Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. E. Springer",
+"opis": []
+}
+},
+{
+"id": 709,
+"rodzic": 704,
+"pok": 11,
+"imie": "Rajmund Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Wł. Pantowska",
+"opis": []
+}
+},
+{
+"id": 710,
+"rodzic": 704,
+"pok": 11,
+"imie": "Zygmunt Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. H. Roland",
+"opis": []
+}
+},
+{
+"id": 711,
+"rodzic": 708,
+"pok": 12,
+"imie": "Róża Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "1. m. Gołębiowski",
+"opis": [
+{
+"t": "2. m. Żurkowski"
+}
+]
+}
+},
+{
+"id": 712,
+"rodzic": 708,
+"pok": 12,
+"imie": "Stan. Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Podlaska",
+"opis": []
+}
+},
+{
+"id": 713,
+"rodzic": 708,
+"pok": 12,
+"imie": "Maria Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. T. Herr",
+"opis": []
+}
+},
+{
+"id": 714,
+"rodzic": 708,
+"pok": 12,
+"imie": "Cezary Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Skrzeszewska",
+"opis": []
+}
+},
+{
+"id": 715,
+"rodzic": 708,
+"pok": 12,
+"imie": "Wanda Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. K. Janczewski",
+"opis": []
+}
+},
+{
+"id": 716,
+"rodzic": 708,
+"pok": 12,
+"imie": "Jan Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. E. Kuska",
+"opis": []
+}
+},
+{
+"id": 717,
+"rodzic": 708,
+"pok": 12,
+"imie": "Zofia Niesiołowska",
+"opis": []
+},
+{
+"id": 718,
+"rodzic": 709,
+"pok": 12,
+"imie": "Anna Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. J. Gurardi",
+"opis": []
+}
+},
+{
+"id": 719,
+"rodzic": 709,
+"pok": 12,
+"imie": "Tad. Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Krajewska",
+"opis": []
+}
+},
+{
+"id": 720,
+"rodzic": 709,
+"pok": 12,
+"imie": "Jadwiga Niesiołowska",
+"opis": []
+},
+{
+"id": 721,
+"rodzic": 709,
+"pok": 12,
+"imie": "Adam Niesiołowski",
+"opis": []
+},
+{
+"id": 722,
+"rodzic": 709,
+"pok": 12,
+"imie": "Stanisław Niesiołowski",
+"opis": []
+},
+{
+"id": 723,
+"rodzic": 710,
+"pok": 12,
+"imie": "Janusz Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. H. Krzemieńska",
+"opis": []
+}
+},
+{
+"id": 724,
+"rodzic": 710,
+"pok": 12,
+"imie": "Zbign. Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Z. Rychtowska",
+"opis": []
+}
+},
+{
+"id": 725,
+"rodzic": 705,
+"pok": 11,
+"imie": "Seweryna Chłędowska",
+"opis": [],
+"malz": {
+"imie": "m. Jabłonowski",
+"opis": []
+}
+},
+{
+"id": 726,
+"rodzic": 705,
+"pok": 11,
+"imie": "Kazim. Chłędowski",
+"opis": [
+{
+"t": "autor „Rzymu”"
+}
+],
+"malz": {
+"imie": "ż. Tabęcka",
+"opis": []
+}
+},
+{
+"id": 727,
+"rodzic": 707,
+"pok": 11,
+"imie": "Bolesława Rogoyska",
+"opis": [],
+"malz": {
+"imie": "m. J. Sulimirski",
+"opis": []
+}
+},
+{
+"id": 728,
+"rodzic": 707,
+"pok": 11,
+"imie": "Helena Rogoyska",
+"opis": [],
+"malz": {
+"imie": "1. m. Majewski",
+"opis": [
+{
+"t": "2. m. Sulimirski"
+}
+]
+}
+},
+{
+"id": 729,
+"rodzic": 707,
+"pok": 11,
+"imie": "Wanda Rogoyska",
+"opis": []
+},
+{
+"id": 730,
+"rodzic": 707,
+"pok": 11,
+"imie": "Sabina Rogoyska",
+"opis": []
+},
+{
+"id": 731,
+"rodzic": 707,
+"pok": 11,
+"imie": "Witold Rogoyski",
+"opis": [],
+"malz": {
+"imie": "1. ż. J. Rogoyska",
+"opis": [
+{
+"t": "2. ż. M. Rogoyska"
+}
+]
+}
+},
+{
+"id": 732,
+"rodzic": 707,
+"pok": 11,
+"imie": "Kazimiera Rogoyska",
+"opis": [],
+"malz": {
+"imie": "m. Goyski",
+"opis": []
+}
+},
+{
+"id": 733,
+"rodzic": 727,
+"pok": 12,
+"imie": "Maria Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. Wędrychowski",
+"opis": []
+}
+},
+{
+"id": 734,
+"rodzic": 727,
+"pok": 12,
+"imie": "Leonia Sulimirska",
+"opis": [
+{
+"t": "w Magdalence"
+}
+],
+"malz": {
+"imie": "m. Skulimowski",
+"opis": []
+}
+},
+{
+"id": 735,
+"rodzic": 727,
+"pok": 12,
+"imie": "Bolesław Sulimirski",
+"opis": [],
+"malz": {
+"imie": "1. ż. H. Mielniczek",
+"opis": [
+{
+"t": "2. ż. …"
+}
+]
+}
+},
+{
+"id": 736,
+"rodzic": 727,
+"pok": 12,
+"imie": "Tadeusz Sulimirski",
+"opis": [
+{
+"t": "generał"
+}
+],
+"malz": {
+"imie": "ż. Bog. Kaczkowska",
+"opis": []
+}
+},
+{
+"id": 737,
+"rodzic": 727,
+"pok": 12,
+"imie": "Kazimierz Sulimirski",
+"opis": []
+},
+{
+"id": 738,
+"rodzic": 727,
+"pok": 12,
+"imie": "Zygm. Sulimirski",
+"opis": [],
+"malz": {
+"imie": "ż. W. Moczarowska",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 739,
+"rodzic": 727,
+"pok": 12,
+"imie": "Wit Sulimirski",
+"opis": [],
+"malz": {
+"imie": "ż. O. Peszyńska",
+"opis": []
+}
+},
+{
+"id": 740,
+"rodzic": 733,
+"pok": 13,
+"imie": "Adam Wędrychowski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Eder",
+"opis": []
+}
+},
+{
+"id": 741,
+"rodzic": 734,
+"pok": 13,
+"imie": "Leonia Skulimowska",
+"opis": [],
+"malz": {
+"imie": "m. Kiwerski",
+"opis": []
+}
+},
+{
+"id": 742,
+"rodzic": 740,
+"pok": 14,
+"imie": "Kajetan Wędrychowski",
+"opis": []
+},
+{
+"id": 743,
+"rodzic": 740,
+"pok": 14,
+"imie": "Krzysztof Wędrychowski",
+"opis": []
+},
+{
+"id": 744,
+"rodzic": 740,
+"pok": 14,
+"imie": "Tomasz Wędrychowski",
+"opis": []
+},
+{
+"id": 745,
+"rodzic": 740,
+"pok": 14,
+"imie": "Maria Wędrychowska",
+"opis": [],
+"malz": {
+"imie": "m. Jerzy Petelenc",
+"opis": []
+}
+},
+{
+"id": 746,
+"rodzic": 745,
+"pok": 15,
+"imie": "Piotr Petelenc",
+"opis": []
+},
+{
+"id": 747,
+"rodzic": 741,
+"pok": 14,
+"imie": "Andrzej Kiwerski",
+"opis": []
+},
+{
+"id": 748,
+"rodzic": 741,
+"pok": 14,
+"imie": "Aleksander Kiwerski",
+"opis": []
+},
+{
+"id": 749,
+"rodzic": 735,
+"pok": 13,
+"imie": "Władyst. Sulimirski",
+"opis": [],
+"malz": {
+"imie": "ż. Sulimir",
+"opis": []
+}
+},
+{
+"id": 750,
+"rodzic": 735,
+"pok": 13,
+"imie": "Zofia Sulimirska",
+"opis": []
+},
+{
+"id": 751,
+"rodzic": 735,
+"pok": 13,
+"imie": "Henryka Sulimirska",
+"opis": []
+},
+{
+"id": 752,
+"rodzic": 735,
+"pok": 13,
+"imie": "Gabriel Sulimirski",
+"opis": [],
+"malz": {
+"imie": "1. ż. Krupska",
+"opis": [
+{
+"t": "2. ż. Musson"
+}
+]
+}
+},
+{
+"id": 753,
+"rodzic": 735,
+"pok": 13,
+"imie": "Maria Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. Piotrowski",
+"opis": []
+}
+},
+{
+"id": 754,
+"rodzic": 735,
+"pok": 13,
+"imie": "Teresa Sulimirska",
+"opis": []
+},
+{
+"id": 755,
+"rodzic": 749,
+"pok": 14,
+"imie": "Barbara Sulimirska",
+"opis": [],
+"n": 1
+},
+{
+"id": 756,
+"rodzic": 752,
+"pok": 14,
+"imie": "Marek Sulimirski",
+"opis": []
+},
+{
+"id": 757,
+"rodzic": 736,
+"pok": 13,
+"imie": "Felicja Sulimirska",
+"opis": [
+{
+"t": "zm. 1918"
+}
+],
+"n": 1
+},
+{
+"id": 758,
+"rodzic": 736,
+"pok": 13,
+"imie": "Bogdana Sulimirska",
+"opis": [],
+"n": 1
+},
+{
+"id": 759,
+"rodzic": 736,
+"pok": 13,
+"imie": "Irena Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. Tad. Skulimowski",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 760,
+"rodzic": 736,
+"pok": 13,
+"imie": "Wojc. Sulimirski",
+"opis": [],
+"malz": {
+"imie": "ż. K. Mołodecka",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 761,
+"rodzic": 759,
+"pok": 14,
+"imie": "Felicja Skulimowska",
+"opis": []
+},
+{
+"id": 762,
+"rodzic": 759,
+"pok": 14,
+"imie": "Aleksandra Skulimowska",
+"opis": []
+},
+{
+"id": 763,
+"rodzic": 738,
+"pok": 13,
+"imie": "Jadwiga Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. Ramułt",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 764,
+"rodzic": 738,
+"pok": 13,
+"imie": "Stefan Sulimirski",
+"opis": [],
+"malz": {
+"imie": "ż. …",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 765,
+"rodzic": 738,
+"pok": 13,
+"imie": "Wacława Sulimirska",
+"opis": [
+{
+"t": "patrz niżej"
+}
+],
+"malz": {
+"imie": "m. Zdz. Sthal",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 766,
+"rodzic": 763,
+"pok": 14,
+"imie": "Maciej Ramułt",
+"opis": []
+},
+{
+"id": 767,
+"rodzic": 764,
+"pok": 14,
+"imie": "Barbara Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. Sikorski",
+"opis": []
+}
+},
+{
+"id": 768,
+"rodzic": 764,
+"pok": 14,
+"imie": "Krystyna Sulimirska",
+"opis": []
+},
+{
+"id": 769,
+"rodzic": 767,
+"pok": 15,
+"imie": "Witold Sikorski",
+"opis": []
+},
+{
+"id": 770,
+"rodzic": 765,
+"pok": 14,
+"imie": "Anna Sthal",
+"opis": [],
+"malz": {
+"imie": "m. St. Kostka",
+"opis": []
+}
+},
+{
+"id": 771,
+"rodzic": 770,
+"pok": 15,
+"imie": "Paweł Kostka",
+"opis": []
+},
+{
+"id": 772,
+"rodzic": 731,
+"pok": 12,
+"imie": "Dr Stef. Rogoyski",
+"opis": [],
+"malz": {
+"imie": "ż. Karaś",
+"opis": []
+}
+},
+{
+"id": 773,
+"rodzic": 731,
+"pok": 12,
+"imie": "Zdzisław Rogoyski",
+"opis": []
+},
+{
+"id": 774,
+"rodzic": 731,
+"pok": 12,
+"imie": "Joanna Rogoyska",
+"opis": [],
+"malz": {
+"imie": "m. A. Komorowski",
+"opis": []
+}
+},
+{
+"id": 775,
+"rodzic": 731,
+"pok": 12,
+"imie": "Tad. Rogoyski",
+"opis": [],
+"malz": {
+"imie": "ż. Marsówna",
+"opis": []
+}
+},
+{
+"id": 776,
+"rodzic": 774,
+"pok": 13,
+"imie": "Jan Komorowski",
+"opis": [],
+"malz": {
+"imie": "ż. Zagórska",
+"opis": []
+}
+},
+{
+"id": 777,
+"rodzic": 774,
+"pok": 13,
+"imie": "Tad. Komorowski",
+"opis": [],
+"malz": {
+"imie": "ż. Marta",
+"opis": []
+}
+},
+{
+"id": 778,
+"rodzic": 774,
+"pok": 13,
+"imie": "Maria-Stella Komorowska",
+"opis": [],
+"malz": {
+"imie": "m. Żeliński",
+"opis": []
+}
+},
+{
+"id": 779,
+"rodzic": 776,
+"pok": 14,
+"imie": "Anna Komorowska",
+"opis": [],
+"malz": {
+"imie": "m. Głąbik",
+"opis": []
+}
+},
+{
+"id": 780,
+"rodzic": 777,
+"pok": 14,
+"imie": "Lila Komorowska",
+"opis": [],
+"malz": {
+"imie": "m. Dąbrowski",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 781,
+"rodzic": 777,
+"pok": 14,
+"imie": "Anna Komorowska",
+"opis": [],
+"malz": {
+"imie": "m. Nowakowski",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 782,
+"rodzic": 777,
+"pok": 14,
+"imie": "Krystyna Komorowska",
+"opis": [],
+"malz": {
+"imie": "m. Trzeciak",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 783,
+"rodzic": 777,
+"pok": 14,
+"imie": "Magdalena Komorowska",
+"opis": [],
+"n": 1
+},
+{
+"id": 784,
+"rodzic": 732,
+"pok": 12,
+"imie": "Kazim. Goyski",
+"opis": []
+},
+{
+"id": 785,
+"rodzic": 30,
+"pok": 9,
+"imie": "Justyna Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Józef-Rafał Niesiołowski",
+"opis": []
+}
+},
+{
+"id": 786,
+"rodzic": 30,
+"pok": 9,
+"imie": "Sabina Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Feliks Niesiołowski",
+"opis": []
+}
+},
+{
+"id": 787,
+"rodzic": 785,
+"pok": 10,
+"imie": "Hiacynta Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Aleks. Załęski",
+"opis": []
+}
+},
+{
+"id": 788,
+"rodzic": 785,
+"pok": 10,
+"imie": "Dominik Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Helena Ziętarska",
+"opis": []
+}
+},
+{
+"id": 789,
+"rodzic": 785,
+"pok": 10,
+"imie": "Rudolfina Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Raszowski",
+"opis": []
+}
+},
+{
+"id": 790,
+"rodzic": 787,
+"pok": 11,
+"imie": "Tad. Załęski",
+"opis": []
+},
+{
+"id": 791,
+"rodzic": 787,
+"pok": 11,
+"imie": "Stanisława Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Ł. Dambski",
+"opis": []
+}
+},
+{
+"id": 792,
+"rodzic": 787,
+"pok": 11,
+"imie": "Wincentyna Załęska",
+"opis": [],
+"malz": {
+"imie": "m. E. Ubysz",
+"opis": []
+}
+},
+{
+"id": 793,
+"rodzic": 788,
+"pok": 11,
+"imie": "Jadwiga Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Leon Olszewski",
+"opis": []
+}
+},
+{
+"id": 794,
+"rodzic": 789,
+"pok": 11,
+"imie": "Adolf Raszowski",
+"opis": [],
+"malz": {
+"imie": "ż. Nowosielska",
+"opis": []
+}
+},
+{
+"id": 795,
+"rodzic": 789,
+"pok": 11,
+"imie": "Zofia Raszowska",
+"opis": [],
+"malz": {
+"imie": "1. m. Deisenberg",
+"opis": [
+{
+"t": "2. m. Husarzewski"
+}
+]
+}
+},
+{
+"id": 796,
+"rodzic": 791,
+"pok": 12,
+"imie": "Adam Dambski",
+"opis": [],
+"malz": {
+"imie": "ż. Piwnicka",
+"opis": []
+}
+},
+{
+"id": 797,
+"rodzic": 791,
+"pok": 12,
+"imie": "Stan. Dambski",
+"opis": [],
+"malz": {
+"imie": "ż. Zbrożek",
+"opis": []
+}
+},
+{
+"id": 798,
+"rodzic": 791,
+"pok": 12,
+"imie": "Maria Dambska",
+"opis": [],
+"malz": {
+"imie": "m. E. Kalinka",
+"opis": []
+}
+},
+{
+"id": 799,
+"rodzic": 791,
+"pok": 12,
+"imie": "Felicja Dambska",
+"opis": [],
+"malz": {
+"imie": "m. A. Sulczyński",
+"opis": []
+}
+},
+{
+"id": 800,
+"rodzic": 798,
+"pok": 13,
+"imie": "Jan Kalinka",
+"opis": []
+},
+{
+"id": 801,
+"rodzic": 798,
+"pok": 13,
+"imie": "Helena Kalinka",
+"opis": [],
+"malz": {
+"imie": "m. Postawka",
+"opis": []
+}
+},
+{
+"id": 802,
+"rodzic": 798,
+"pok": 13,
+"imie": "Maria Kalinka",
+"opis": [],
+"malz": {
+"imie": "m. Małecki",
+"opis": []
+}
+},
+{
+"id": 803,
+"rodzic": 793,
+"pok": 12,
+"imie": "Janina Olszewska",
+"opis": [],
+"malz": {
+"imie": "m. Wł. Rozwadowski",
+"opis": []
+}
+},
+{
+"id": 804,
+"rodzic": 793,
+"pok": 12,
+"imie": "Stan. Olszewski",
+"opis": [],
+"malz": {
+"imie": "ż. Longchamps",
+"opis": []
+}
+},
+{
+"id": 805,
+"rodzic": 793,
+"pok": 12,
+"imie": "Maria Olszewska",
+"opis": [],
+"malz": {
+"imie": "m. Dr St. Bieńkowski",
+"opis": []
+}
+},
+{
+"id": 806,
+"rodzic": 803,
+"pok": 13,
+"imie": "Andrzej Rozwadowski",
+"opis": [
+{
+"t": "zm. 194…"
+}
+]
+},
+{
+"id": 807,
+"rodzic": 803,
+"pok": 13,
+"imie": "Jadwiga Rozwadowska",
+"opis": []
+},
+{
+"id": 808,
+"rodzic": 805,
+"pok": 13,
+"imie": "Dr Andr. Bieńkowski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Krzyżanowska",
+"opis": []
+}
+},
+{
+"id": 809,
+"rodzic": 805,
+"pok": 13,
+"imie": "Maria Bieńkowska",
+"opis": [],
+"malz": {
+"imie": "m. Łatkowski",
+"opis": []
+}
+},
+{
+"id": 810,
+"rodzic": 805,
+"pok": 13,
+"imie": "Janina Bieńkowska",
+"opis": [],
+"malz": {
+"imie": "m. inż. T. Bigda",
+"opis": []
+}
+},
+{
+"id": 811,
+"rodzic": 808,
+"pok": 14,
+"imie": "Piotr Bieńkowski",
+"opis": []
+},
+{
+"id": 812,
+"rodzic": 809,
+"pok": 14,
+"imie": "Maciej Łatkowski",
+"opis": []
+},
+{
+"id": 813,
+"rodzic": 809,
+"pok": 14,
+"imie": "Anna Łatkowska",
+"opis": []
+},
+{
+"id": 814,
+"rodzic": 809,
+"pok": 14,
+"imie": "Maria Łatkowska",
+"opis": [],
+"n": 1
+},
+{
+"id": 815,
+"rodzic": 786,
+"pok": 10,
+"imie": "Michał Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Tetmajer",
+"opis": []
+}
+},
+{
+"id": 816,
+"rodzic": 786,
+"pok": 10,
+"imie": "Leon Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Grunfeld-Gorzmanowska",
+"opis": []
+}
+},
+{
+"id": 817,
+"rodzic": 786,
+"pok": 10,
+"imie": "Emil Niesiołowski",
+"opis": []
+},
+{
+"id": 818,
+"rodzic": 816,
+"pok": 11,
+"imie": "Witold Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Stella-Sawicka",
+"opis": []
+}
+},
+{
+"id": 819,
+"rodzic": 816,
+"pok": 11,
+"imie": "Stefan Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Dębicka",
+"opis": []
+}
+},
+{
+"id": 820,
+"rodzic": 816,
+"pok": 11,
+"imie": "Adam Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. H. Komornicka",
+"opis": []
+}
+},
+{
+"id": 821,
+"rodzic": 816,
+"pok": 11,
+"imie": "Ewa Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. prof. Stanisław Komornicki",
+"opis": []
+}
+},
+{
+"id": 822,
+"rodzic": 816,
+"pok": 11,
+"imie": "Jan Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. B. Łukomowicz",
+"opis": []
+}
+},
+{
+"id": 823,
+"rodzic": 818,
+"pok": 12,
+"imie": "Zbigniew Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Osuchowska",
+"opis": []
+}
+},
+{
+"id": 824,
+"rodzic": 823,
+"pok": 13,
+"imie": "Wit. Niesiołowski",
+"opis": []
+},
+{
+"id": 825,
+"rodzic": 823,
+"pok": 13,
+"imie": "Kinga Niesiołowska",
+"opis": []
+},
+{
+"id": 826,
+"rodzic": 823,
+"pok": 13,
+"imie": "Jolanta Niesiołowska",
+"opis": []
+},
+{
+"id": 827,
+"rodzic": 823,
+"pok": 13,
+"imie": "Maciej Niesiołowski",
+"opis": []
+},
+{
+"id": 828,
+"rodzic": 819,
+"pok": 12,
+"imie": "Maria Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Suchorzewski",
+"opis": []
+}
+},
+{
+"id": 829,
+"rodzic": 819,
+"pok": 12,
+"imie": "Adam Niesiołowski",
+"opis": [],
+"malz": {
+"imie": "ż. Bilatowicz",
+"opis": []
+}
+},
+{
+"id": 830,
+"rodzic": 819,
+"pok": 12,
+"imie": "Tadea Niesiołowska",
+"opis": []
+},
+{
+"id": 831,
+"rodzic": 819,
+"pok": 12,
+"imie": "Anna Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Krzenek",
+"opis": []
+}
+},
+{
+"id": 832,
+"rodzic": 828,
+"pok": 13,
+"imie": "Wacława Suchorzewska",
+"opis": [],
+"n": 1
+},
+{
+"id": 833,
+"rodzic": 829,
+"pok": 13,
+"imie": "Ewa Niesiołowska",
+"opis": [],
+"n": 1
+},
+{
+"id": 834,
+"rodzic": 831,
+"pok": 13,
+"imie": "Janusz Krzenek",
+"opis": []
+},
+{
+"id": 835,
+"rodzic": 831,
+"pok": 13,
+"imie": "Halina Krzenek",
+"opis": []
+},
+{
+"id": 836,
+"rodzic": 820,
+"pok": 12,
+"imie": "Maria Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Słotwiński",
+"opis": []
+}
+},
+{
+"id": 837,
+"rodzic": 820,
+"pok": 12,
+"imie": "Lidia Niesiołowska",
+"opis": [],
+"malz": {
+"imie": "m. Zgórski",
+"opis": []
+}
+},
+{
+"id": 838,
+"rodzic": 836,
+"pok": 13,
+"imie": "Maciej Słotwiński",
+"opis": []
+},
+{
+"id": 839,
+"rodzic": 837,
+"pok": 13,
+"imie": "Barbara Zgórska",
+"opis": []
+},
+{
+"id": 840,
+"rodzic": 821,
+"pok": 12,
+"imie": "Stan. Komornicki",
+"opis": [],
+"malz": {
+"imie": "ż. J. Szulc",
+"opis": []
+}
+},
+{
+"id": 841,
+"rodzic": 821,
+"pok": 12,
+"imie": "Stefania Komornicka",
+"opis": []
+},
+{
+"id": 842,
+"rodzic": 821,
+"pok": 12,
+"imie": "Maria Komornicka",
+"opis": [],
+"malz": {
+"imie": "m. St. Ciechanowski",
+"opis": []
+}
+},
+{
+"id": 843,
+"rodzic": 821,
+"pok": 12,
+"imie": "prof. Komornicki",
+"opis": [],
+"malz": {
+"imie": "ż. Skawińska",
+"opis": []
+}
+},
+{
+"id": 844,
+"rodzic": 821,
+"pok": 12,
+"imie": "Andrzej Komornicki",
+"opis": []
+},
+{
+"id": 845,
+"rodzic": 840,
+"pok": 13,
+"imie": "Jacek Komornicki",
+"opis": [],
+"n": 1
+},
+{
+"id": 846,
+"rodzic": 840,
+"pok": 13,
+"imie": "Izabella Komornicka",
+"opis": [],
+"n": 1
+},
+{
+"id": 847,
+"rodzic": 840,
+"pok": 13,
+"imie": "Maria Komornicka",
+"opis": [],
+"n": 1
+},
+{
+"id": 848,
+"rodzic": 842,
+"pok": 13,
+"imie": "Jerzy Ciechanowski",
+"opis": []
+},
+{
+"id": 849,
+"rodzic": 842,
+"pok": 13,
+"imie": "Andrzej Ciechanowski",
+"opis": []
+},
+{
+"id": 850,
+"rodzic": 842,
+"pok": 13,
+"imie": "Elżbieta Ciechanowska",
+"opis": []
+},
+{
+"id": 851,
+"rodzic": 843,
+"pok": 13,
+"imie": "Krzysztof Komornicki",
+"opis": []
+},
+{
+"id": 852,
+"rodzic": 843,
+"pok": 13,
+"imie": "Teresa Komornicka",
+"opis": []
+},
+{
+"id": 853,
+"rodzic": 822,
+"pok": 12,
+"imie": "Andrzej Niesiołowski",
+"opis": []
+},
+{
+"id": 854,
+"rodzic": 31,
+"pok": 9,
+"imie": "Antoni Załęski",
+"opis": [
+{
+"t": "w Iskani"
+}
+],
+"malz": {
+"imie": "ż. Salomea Łępkowska",
+"opis": []
+}
+},
+{
+"id": 855,
+"rodzic": 854,
+"pok": 10,
+"imie": "Antoni Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. Bal",
+"opis": []
+}
+},
+{
+"id": 856,
+"rodzic": 854,
+"pok": 10,
+"imie": "Gabriel Załęski",
+"opis": [
+{
+"t": "w Iskani"
+}
+],
+"malz": {
+"imie": "ż. Julia Konopczanka",
+"opis": []
+}
+},
+{
+"id": 857,
+"rodzic": 854,
+"pok": 10,
+"imie": "Wiktoria Załęska",
+"opis": [],
+"malz": {
+"imie": "m. W. Karpiński",
+"opis": []
+}
+},
+{
+"id": 858,
+"rodzic": 855,
+"pok": 11,
+"imie": "Juliusz Załęski",
+"opis": []
+},
+{
+"id": 859,
+"rodzic": 856,
+"pok": 11,
+"imie": "Karolina Załęska",
+"opis": [],
+"malz": {
+"imie": "1. m. R. Schmidt",
+"opis": [
+{
+"t": "2. m. Podolski"
+},
+{
+"t": "3. m. Radecki"
+}
+]
+}
+},
+{
+"id": 860,
+"rodzic": 856,
+"pok": 11,
+"imie": "Jadwiga Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Miecz. Darowski",
+"opis": []
+}
+},
+{
+"id": 861,
+"rodzic": 856,
+"pok": 11,
+"imie": "Helena Załęska",
+"opis": [],
+"malz": {
+"imie": "1. m. Skarszewski",
+"opis": [
+{
+"t": "2. m. Kunicki"
+}
+]
+}
+},
+{
+"id": 862,
+"rodzic": 859,
+"pok": 12,
+"imie": "Gabriela Schmidt",
+"opis": [],
+"malz": {
+"imie": "m. Karol Łępkowski",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 863,
+"rodzic": 859,
+"pok": 12,
+"imie": "Klaudia Schmidt",
+"opis": [],
+"n": 1
+},
+{
+"id": 864,
+"rodzic": 859,
+"pok": 12,
+"imie": "Stefania Schmidt",
+"opis": [
+{
+"t": "w Białym Dworze"
+}
+],
+"malz": {
+"imie": "m. H. Czajkowski",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 865,
+"rodzic": 857,
+"pok": 11,
+"imie": "Ignacy Karpiński",
+"opis": [],
+"malz": {
+"imie": "ż. Zofia Załuska",
+"opis": []
+}
+},
+{
+"id": 866,
+"rodzic": 857,
+"pok": 11,
+"imie": "Wład. Karpiński",
+"opis": [
+{
+"t": "zm. 1863"
+}
+]
+},
+{
+"id": 867,
+"rodzic": 865,
+"pok": 12,
+"imie": "Zygmunt Karpiński",
+"opis": []
+},
+{
+"id": 868,
+"rodzic": 865,
+"pok": 12,
+"imie": "Zofia Karpińska",
+"opis": []
+},
+{
+"id": 869,
+"rodzic": 865,
+"pok": 12,
+"imie": "Marceli Karpiński",
+"opis": [],
+"malz": {
+"imie": "ż. J. Tyszka",
+"opis": []
+}
+},
+{
+"id": 870,
+"rodzic": 865,
+"pok": 12,
+"imie": "Maria Karpińska",
+"opis": [],
+"malz": {
+"imie": "m. St. Grabowicz",
+"opis": []
+}
+},
+{
+"id": 871,
+"rodzic": 869,
+"pok": 13,
+"imie": "Anna Karpińska",
+"opis": [],
+"malz": {
+"imie": "m. Alf. Grottman",
+"opis": []
+}
+},
+{
+"id": 872,
+"rodzic": 869,
+"pok": 13,
+"imie": "Maria Karpińska",
+"opis": [],
+"malz": {
+"imie": "m. St. Grabowicz",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 873,
+"rodzic": 857,
+"pok": 11,
+"imie": "Maria Karpińska",
+"opis": [],
+"malz": {
+"imie": "m. Wincenty Bielski",
+"opis": []
+}
+},
+{
+"id": 874,
+"rodzic": 854,
+"pok": 10,
+"imie": "Dominika Załęska",
+"opis": [],
+"malz": {
+"imie": "m. N. Wisłocki",
+"opis": []
+}
+},
+{
+"id": 875,
+"rodzic": 854,
+"pok": 10,
+"imie": "Magdalena Załęska",
+"opis": [],
+"malz": {
+"imie": "m. K. Schmidt",
+"opis": []
+}
+},
+{
+"id": 876,
+"rodzic": 873,
+"pok": 12,
+"imie": "Władysław Bielski",
+"opis": []
+},
+{
+"id": 877,
+"rodzic": 873,
+"pok": 12,
+"imie": "Zygm. Bielski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Żółcińska",
+"opis": []
+}
+},
+{
+"id": 878,
+"rodzic": 873,
+"pok": 12,
+"imie": "Stefania Bielska",
+"opis": []
+},
+{
+"id": 879,
+"rodzic": 873,
+"pok": 12,
+"imie": "Jan Bielski",
+"opis": [],
+"malz": {
+"imie": "ż. Eugenia Ilska",
+"opis": []
+}
+},
+{
+"id": 880,
+"rodzic": 877,
+"pok": 13,
+"imie": "Wanda Bielska",
+"opis": [],
+"malz": {
+"imie": "m. Zygm. Grocholski",
+"opis": []
+}
+},
+{
+"id": 881,
+"rodzic": 877,
+"pok": 13,
+"imie": "Tad. Bielski",
+"opis": [],
+"malz": {
+"imie": "ż. Zofia Meissner",
+"opis": []
+}
+},
+{
+"id": 882,
+"rodzic": 877,
+"pok": 13,
+"imie": "Zygm. Bielski",
+"opis": [],
+"malz": {
+"imie": "ż. Stan. Kochanowska",
+"opis": []
+}
+},
+{
+"id": 883,
+"rodzic": 880,
+"pok": 14,
+"imie": "Wojciech Grocholski",
+"opis": []
+},
+{
+"id": 884,
+"rodzic": 880,
+"pok": 14,
+"imie": "Andrzej Grocholski",
+"opis": []
+},
+{
+"id": 885,
+"rodzic": 880,
+"pok": 14,
+"imie": "Lech Grocholski",
+"opis": []
+},
+{
+"id": 886,
+"rodzic": 880,
+"pok": 14,
+"imie": "Krystyna Grocholska",
+"opis": []
+},
+{
+"id": 887,
+"rodzic": 881,
+"pok": 14,
+"imie": "Barbara Bielska",
+"opis": [],
+"malz": {
+"imie": "m. Jerzy Skoczyński",
+"opis": []
+}
+},
+{
+"id": 888,
+"rodzic": 881,
+"pok": 14,
+"imie": "Maciej Bielski",
+"opis": [],
+"malz": {
+"imie": "ż. Kat. Nowakowska",
+"opis": []
+}
+},
+{
+"id": 889,
+"rodzic": 881,
+"pok": 14,
+"imie": "Anna Bielska",
+"opis": [],
+"malz": {
+"imie": "m. Ryszard Treister",
+"opis": []
+}
+},
+{
+"id": 890,
+"rodzic": 889,
+"pok": 15,
+"imie": "Zofia Treister",
+"opis": [],
+"n": 1
+},
+{
+"id": 891,
+"rodzic": 889,
+"pok": 15,
+"imie": "Tadeusz Treister",
+"opis": [],
+"n": 1
+},
+{
+"id": 892,
+"rodzic": 882,
+"pok": 14,
+"imie": "Zygm. Bielski",
+"opis": []
+},
+{
+"id": 893,
+"rodzic": 879,
+"pok": 13,
+"imie": "Jerzy Bielski",
+"opis": []
+},
+{
+"id": 894,
+"rodzic": 879,
+"pok": 13,
+"imie": "Janina Bielska",
+"opis": []
+},
+{
+"id": 895,
+"rodzic": 879,
+"pok": 13,
+"imie": "Maria Bielska",
+"opis": [],
+"malz": {
+"imie": "m. Zygm. Kuczyński",
+"opis": []
+}
+},
+{
+"id": 896,
+"rodzic": 895,
+"pok": 14,
+"imie": "Anna Kuczyńska",
+"opis": []
+},
+{
+"id": 897,
+"rodzic": 895,
+"pok": 14,
+"imie": "Jan Kuczyński",
+"opis": []
+},
+{
+"id": 898,
+"rodzic": 874,
+"pok": 11,
+"imie": "Eugenia Wisłocka",
+"opis": [
+{
+"t": "w Zastawiu"
+},
+{
+"t": "patrz obok"
+}
+],
+"malz": {
+"imie": "m. Maks. Łępkowski",
+"opis": []
+}
+},
+{
+"id": 899,
+"rodzic": 874,
+"pok": 11,
+"imie": "Justyna Wisłocka",
+"opis": [],
+"malz": {
+"imie": "1. m. K. Wisłocki",
+"opis": [
+{
+"t": "2. m. Aug. Bielowski"
+}
+]
+}
+},
+{
+"id": 900,
+"rodzic": 899,
+"pok": 12,
+"imie": "Stan. Wisłocki",
+"opis": []
+},
+{
+"id": 901,
+"rodzic": 899,
+"pok": 12,
+"imie": "Kazim. Wisłocki",
+"opis": []
+},
+{
+"id": 902,
+"rodzic": 899,
+"pok": 12,
+"imie": "Maria Wisłocka",
+"opis": [],
+"malz": {
+"imie": "m. W. Kosieradzki",
+"opis": []
+}
+},
+{
+"id": 903,
+"rodzic": 899,
+"pok": 12,
+"imie": "Eugeniusz Wisłocki",
+"opis": []
+},
+{
+"id": 904,
+"rodzic": 899,
+"pok": 12,
+"imie": "Jadwiga Wisłocka",
+"opis": [],
+"malz": {
+"imie": "m. Mariański",
+"opis": []
+}
+},
+{
+"id": 905,
+"rodzic": 902,
+"pok": 13,
+"imie": "Stan. Kosieradzki",
+"opis": []
+},
+{
+"id": 906,
+"rodzic": 902,
+"pok": 13,
+"imie": "Jadw. Kosieradzka",
+"opis": [],
+"malz": {
+"imie": "m. W. Czajkowski",
+"opis": []
+}
+},
+{
+"id": 907,
+"rodzic": 902,
+"pok": 13,
+"imie": "Zofia Kosieradzka",
+"opis": [],
+"malz": {
+"imie": "m. K. Malczewski",
+"opis": []
+}
+},
+{
+"id": 908,
+"rodzic": 902,
+"pok": 13,
+"imie": "Klementyna Kosieradzka",
+"opis": [],
+"malz": {
+"imie": "m. G. Ziembicki",
+"opis": []
+}
+},
+{
+"id": 909,
+"rodzic": 906,
+"pok": 14,
+"imie": "Hipolit Czajkowski",
+"opis": []
+},
+{
+"id": 910,
+"rodzic": 906,
+"pok": 14,
+"imie": "Jadwiga Czajkowska",
+"opis": [],
+"malz": {
+"imie": "m. B. Agopsowicz",
+"opis": []
+}
+},
+{
+"id": 911,
+"rodzic": 910,
+"pok": 15,
+"imie": "Zofia Agopsowicz",
+"opis": []
+},
+{
+"id": 912,
+"rodzic": 910,
+"pok": 15,
+"imie": "Elżbieta Agopsowicz",
+"opis": []
+},
+{
+"id": 913,
+"rodzic": 907,
+"pok": 14,
+"imie": "Antoni Malczewski",
+"opis": []
+},
+{
+"id": 914,
+"rodzic": 908,
+"pok": 14,
+"imie": "Jerzy Ziębicki",
+"opis": [],
+"malz": {
+"imie": "ż. …",
+"opis": []
+}
+},
+{
+"id": 915,
+"rodzic": 908,
+"pok": 14,
+"imie": "Karolina Ziembicka",
+"opis": [],
+"malz": {
+"imie": "m. B. Kopczyński",
+"opis": []
+}
+},
+{
+"id": 916,
+"rodzic": 908,
+"pok": 14,
+"imie": "Gabriela Ziembicka",
+"opis": [],
+"malz": {
+"imie": "m. Z. Lenko",
+"opis": []
+}
+},
+{
+"id": 917,
+"rodzic": 904,
+"pok": 13,
+"imie": "Karol Mariański",
+"opis": []
+},
+{
+"id": 918,
+"rodzic": 875,
+"pok": 11,
+"imie": "Roman Schmidt",
+"opis": [],
+"malz": {
+"imie": "ż. K. Załęska",
+"opis": []
+}
+},
+{
+"id": 919,
+"rodzic": 875,
+"pok": 11,
+"imie": "Konstancja Schmidt",
+"opis": [],
+"malz": {
+"imie": "m. R. Łępkowski",
+"opis": []
+}
+},
+{
+"id": 920,
+"rodzic": 875,
+"pok": 11,
+"imie": "Stan. Schmidt",
+"opis": [],
+"malz": {
+"imie": "ż. Br. Rokuzowska",
+"opis": []
+}
+},
+{
+"id": 921,
+"rodzic": 920,
+"pok": 12,
+"imie": "Wanda Schmidt",
+"opis": [],
+"n": 1
+},
+{
+"id": 922,
+"rodzic": 920,
+"pok": 12,
+"imie": "Maria Schmidt",
+"opis": [
+{
+"t": "w Bochni"
+}
+],
+"n": 1
+},
+{
+"id": 923,
+"rodzic": 31,
+"pok": 9,
+"imie": "Wacław Załęski",
+"opis": [],
+"malz": {
+"imie": "ż. Hansleben",
+"opis": []
+}
+},
+{
+"id": 924,
+"rodzic": 31,
+"pok": 9,
+"imie": "Błażej Załęski",
+"opis": [],
+"malz": {
+"imie": "1. ż. Bratkowska",
+"opis": [
+{
+"t": "2. ż. …"
+}
+]
+}
+},
+{
+"id": 925,
+"rodzic": 923,
+"pok": 10,
+"imie": "Maria Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Wagner",
+"opis": []
+}
+},
+{
+"id": 926,
+"rodzic": 923,
+"pok": 10,
+"imie": "Teofila Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Niezabitowski",
+"opis": []
+}
+},
+{
+"id": 927,
+"rodzic": 925,
+"pok": 11,
+"imie": "… Wagner",
+"opis": [
+{
+"t": "porucznik dragonów"
+}
+]
+},
+{
+"id": 928,
+"rodzic": 925,
+"pok": 11,
+"imie": "Emilia Wagner",
+"opis": [],
+"malz": {
+"imie": "m. Dr Gębarzewski",
+"opis": []
+}
+},
+{
+"id": 929,
+"rodzic": 926,
+"pok": 11,
+"imie": "Maria Niezabitowska",
+"opis": [],
+"malz": {
+"imie": "m. Rodakowski",
+"opis": []
+}
+},
+{
+"id": 930,
+"rodzic": 926,
+"pok": 11,
+"imie": "Antonina Niezabitowska",
+"opis": [],
+"malz": {
+"imie": "m. Gorczyński",
+"opis": []
+}
+},
+{
+"id": 931,
+"rodzic": 929,
+"pok": 12,
+"imie": "Kazim. Rodakowski",
+"opis": []
+},
+{
+"id": 932,
+"rodzic": 929,
+"pok": 12,
+"imie": "Zofia Rodakowska",
+"opis": [],
+"malz": {
+"imie": "m. Bluthorn",
+"opis": []
+}
+},
+{
+"id": 933,
+"rodzic": 929,
+"pok": 12,
+"imie": "Olga Rodakowska",
+"opis": [],
+"malz": {
+"imie": "m. Krajewski",
+"opis": []
+}
+},
+{
+"id": 934,
+"rodzic": 930,
+"pok": 12,
+"imie": "Georg. Gorczyński",
+"opis": []
+},
+{
+"id": 935,
+"rodzic": 924,
+"pok": 10,
+"imie": "Antonina Załęska",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "m. K. Limanowski",
+"opis": []
+}
+},
+{
+"id": 936,
+"rodzic": 989,
+"pok": 10,
+"imie": "Franciszka Ostaszewska",
+"opis": [
+{
+"t": "w Błudnikach"
+}
+],
+"malz": {
+"imie": "m. Ksawery Czermiński",
+"opis": []
+}
+},
+{
+"id": 937,
+"rodzic": 936,
+"pok": 11,
+"imie": "Juliusz Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. Jędrzejowiczówna",
+"opis": []
+}
+},
+{
+"id": 938,
+"rodzic": 936,
+"pok": 11,
+"imie": "Ludwik Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. Poradowska",
+"opis": []
+}
+},
+{
+"id": 939,
+"rodzic": 937,
+"pok": 12,
+"imie": "Maria Czermińska",
+"opis": []
+},
+{
+"id": 940,
+"rodzic": 937,
+"pok": 12,
+"imie": "Jan Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. Obertyńska",
+"opis": []
+}
+},
+{
+"id": 941,
+"rodzic": 937,
+"pok": 12,
+"imie": "Dr Daniel Czermiński",
+"opis": []
+},
+{
+"id": 942,
+"rodzic": 937,
+"pok": 12,
+"imie": "Wiktoria Czermińska",
+"opis": []
+},
+{
+"id": 943,
+"rodzic": 937,
+"pok": 12,
+"imie": "ks. Marcin Czermiński T.J.",
+"opis": []
+},
+{
+"id": 944,
+"rodzic": 937,
+"pok": 12,
+"imie": "Jadwiga Czermińska",
+"opis": [],
+"malz": {
+"imie": "m. prof. Rupczyński",
+"opis": []
+}
+},
+{
+"id": 945,
+"rodzic": 937,
+"pok": 12,
+"imie": "Stan. Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. M. Paszkowska",
+"opis": []
+}
+},
+{
+"id": 946,
+"rodzic": 937,
+"pok": 12,
+"imie": "Stefan Czermiński",
+"opis": []
+},
+{
+"id": 947,
+"rodzic": 937,
+"pok": 12,
+"imie": "Bogumiła Czermińska",
+"opis": []
+},
+{
+"id": 948,
+"rodzic": 937,
+"pok": 12,
+"imie": "Helena Czermińska",
+"opis": [],
+"malz": {
+"imie": "m. Kociatkiewicz",
+"opis": []
+}
+},
+{
+"id": 949,
+"rodzic": 937,
+"pok": 12,
+"imie": "Ewa Czermińska",
+"opis": []
+},
+{
+"id": 950,
+"rodzic": 940,
+"pok": 13,
+"imie": "Adrian Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. Morsztynkiewicz",
+"opis": []
+}
+},
+{
+"id": 951,
+"rodzic": 940,
+"pok": 13,
+"imie": "Lubomir Czermiński",
+"opis": []
+},
+{
+"id": 952,
+"rodzic": 944,
+"pok": 13,
+"imie": "Stan. Rupczyński",
+"opis": []
+},
+{
+"id": 953,
+"rodzic": 944,
+"pok": 13,
+"imie": "Zofia Rupczyńska",
+"opis": [],
+"malz": {
+"imie": "m. Krzyżanowski",
+"opis": []
+}
+},
+{
+"id": 954,
+"rodzic": 944,
+"pok": 13,
+"imie": "Maria Rupczyńska",
+"opis": []
+},
+{
+"id": 955,
+"rodzic": 944,
+"pok": 13,
+"imie": "Dr Alfreda Rupczyńska",
+"opis": []
+},
+{
+"id": 956,
+"rodzic": 953,
+"pok": 14,
+"imie": "Stan. Krzyżanowski",
+"opis": []
+},
+{
+"id": 957,
+"rodzic": 953,
+"pok": 14,
+"imie": "Jolanta Krzyżanowska",
+"opis": [],
+"malz": {
+"imie": "m. Dr Andr. Bieńkowski (zob. wyżej)",
+"opis": []
+}
+},
+{
+"id": 958,
+"rodzic": 957,
+"pok": 15,
+"imie": "Piotr Bieńkowski",
+"opis": []
+},
+{
+"id": 959,
+"rodzic": 948,
+"pok": 13,
+"imie": "Aleks. Kociatkiewicz",
+"opis": [],
+"malz": {
+"imie": "ż. …",
+"opis": []
+}
+},
+{
+"id": 960,
+"rodzic": 948,
+"pok": 13,
+"imie": "Marek Kociatkiewicz",
+"opis": [],
+"malz": {
+"imie": "ż. J. Gedroyć",
+"opis": []
+}
+},
+{
+"id": 961,
+"rodzic": 948,
+"pok": 13,
+"imie": "Anna Kociatkiewicz",
+"opis": []
+},
+{
+"id": 962,
+"rodzic": 948,
+"pok": 13,
+"imie": "Piotr Kociatkiewicz",
+"opis": [],
+"malz": {
+"imie": "ż. Falkiewicz",
+"opis": []
+}
+},
+{
+"id": 963,
+"rodzic": 948,
+"pok": 13,
+"imie": "Stan. Kociatkiewicz",
+"opis": [],
+"malz": {
+"imie": "ż. Sieradzka",
+"opis": []
+}
+},
+{
+"id": 964,
+"rodzic": 959,
+"pok": 14,
+"imie": "Andrzej Kociatkiewicz",
+"opis": []
+},
+{
+"id": 965,
+"rodzic": 960,
+"pok": 14,
+"imie": "Andrzej Kociatkiewicz",
+"opis": []
+},
+{
+"id": 966,
+"rodzic": 960,
+"pok": 14,
+"imie": "Renata Kociatkiewicz",
+"opis": []
+},
+{
+"id": 967,
+"rodzic": 962,
+"pok": 14,
+"imie": "Piotr Kociatkiewicz",
+"opis": []
+},
+{
+"id": 968,
+"rodzic": 962,
+"pok": 14,
+"imie": "Paweł Kociatkiewicz",
+"opis": []
+},
+{
+"id": 969,
+"rodzic": 963,
+"pok": 14,
+"imie": "Krzysztof Kociatkiewicz",
+"opis": []
+},
+{
+"id": 970,
+"rodzic": 938,
+"pok": 12,
+"imie": "Feliks Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. Sciborowska",
+"opis": []
+}
+},
+{
+"id": 971,
+"rodzic": 938,
+"pok": 12,
+"imie": "Kazimierz Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. Malczewska",
+"opis": []
+}
+},
+{
+"id": 972,
+"rodzic": 970,
+"pok": 13,
+"imie": "Szczęsny Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. M. Milińska",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 973,
+"rodzic": 970,
+"pok": 13,
+"imie": "Julia Czermińska",
+"opis": [
+{
+"t": "urszulanka"
+}
+],
+"n": 1
+},
+{
+"id": 974,
+"rodzic": 972,
+"pok": 14,
+"imie": "Maria Czermińska",
+"opis": []
+},
+{
+"id": 975,
+"rodzic": 972,
+"pok": 14,
+"imie": "Włodzimierz Czermiński",
+"opis": []
+},
+{
+"id": 976,
+"rodzic": 938,
+"pok": 12,
+"imie": "Katarzyna Czermińska",
+"opis": [],
+"malz": {
+"imie": "m. St. Geppert",
+"opis": []
+}
+},
+{
+"id": 977,
+"rodzic": 938,
+"pok": 12,
+"imie": "Malwina Czermińska",
+"opis": [
+{
+"t": "patrz przy Konopkach"
+}
+],
+"malz": {
+"imie": "m. A. Konopka",
+"opis": []
+}
+},
+{
+"id": 978,
+"rodzic": 976,
+"pok": 13,
+"imie": "Stan. Geppert",
+"opis": [],
+"malz": {
+"imie": "ż. J. Turnau",
+"opis": []
+}
+},
+{
+"id": 979,
+"rodzic": 976,
+"pok": 13,
+"imie": "Felicja Geppert",
+"opis": []
+},
+{
+"id": 980,
+"rodzic": 976,
+"pok": 13,
+"imie": "Adela Geppert",
+"opis": [],
+"malz": {
+"imie": "m. Kaz. Sidorowicz",
+"opis": []
+}
+},
+{
+"id": 981,
+"rodzic": 976,
+"pok": 13,
+"imie": "Zofia Geppert",
+"opis": [],
+"malz": {
+"imie": "m. Michalski",
+"opis": []
+}
+},
+{
+"id": 982,
+"rodzic": 978,
+"pok": 14,
+"imie": "Krystyna Geppert",
+"opis": []
+},
+{
+"id": 983,
+"rodzic": 978,
+"pok": 14,
+"imie": "Zbigniew Geppert",
+"opis": []
+},
+{
+"id": 984,
+"rodzic": 978,
+"pok": 14,
+"imie": "Jan Geppert",
+"opis": []
+},
+{
+"id": 985,
+"rodzic": 980,
+"pok": 14,
+"imie": "Aleks. Sidorowicz",
+"opis": [],
+"malz": {
+"imie": "ż. A. Przełocka",
+"opis": []
+}
+},
+{
+"id": 986,
+"rodzic": 980,
+"pok": 14,
+"imie": "Stan. Sidorowicz",
+"opis": []
+},
+{
+"id": 987,
+"rodzic": 981,
+"pok": 14,
+"imie": "Zofia Michalska",
+"opis": []
+},
+{
+"id": 988,
+"rodzic": 981,
+"pok": 14,
+"imie": "Ewa Michalska",
+"opis": [],
+"malz": {
+"imie": "m. Turnwald",
+"opis": []
+}
+},
+{
+"id": 989,
+"rodzic": 31,
+"pok": 9,
+"imie": "Helena Załęska",
+"opis": [
+{
+"t": "w Zarszynie"
+}
+],
+"malz": {
+"imie": "m. Kazimierz Ostaszewski",
+"opis": []
+}
+},
+{
+"id": 990,
+"rodzic": 989,
+"pok": 10,
+"imie": "Ludwika Ostaszewska",
+"opis": [],
+"malz": {
+"imie": "m. Fr. Niezabitowski",
+"opis": []
+}
+},
+{
+"id": 991,
+"rodzic": 936,
+"pok": 11,
+"imie": "Stan. Czermiński",
+"opis": [],
+"malz": {
+"imie": "ż. Podleska",
+"opis": []
+}
+},
+{
+"id": 992,
+"rodzic": 936,
+"pok": 11,
+"imie": "Adela Czermińska",
+"opis": [
+{
+"t": "w Zarszynie"
+}
+],
+"malz": {
+"imie": "m. Jan Wiktor",
+"opis": []
+}
+},
+{
+"id": 993,
+"rodzic": 938,
+"pok": 12,
+"imie": "Helena Czermińska",
+"opis": [],
+"malz": {
+"imie": "m. Wład. Grodzicki",
+"opis": []
+}
+},
+{
+"id": 994,
+"rodzic": 993,
+"pok": 13,
+"imie": "Ludwik Grodzicki",
+"opis": [],
+"malz": {
+"imie": "1. ż. Wiktor",
+"opis": [
+{
+"t": "2. ż. Estreicher"
+}
+]
+}
+},
+{
+"id": 995,
+"rodzic": 993,
+"pok": 13,
+"imie": "Ambrożyna Grodzicka",
+"opis": [],
+"malz": {
+"imie": "m. A. Romanowski",
+"opis": []
+}
+},
+{
+"id": 996,
+"rodzic": 993,
+"pok": 13,
+"imie": "Feliks Grodzicki",
+"opis": [],
+"malz": {
+"imie": "ż. W. Dobek",
+"opis": []
+}
+},
+{
+"id": 997,
+"rodzic": 993,
+"pok": 13,
+"imie": "Helena Grodzicka",
+"opis": [],
+"malz": {
+"imie": "m. Wł. Nowosielski",
+"opis": []
+}
+},
+{
+"id": 998,
+"rodzic": 993,
+"pok": 13,
+"imie": "Krzysztof Grodzicki",
+"opis": [],
+"malz": {
+"imie": "ż. …",
+"opis": []
+}
+},
+{
+"id": 999,
+"rodzic": 994,
+"pok": 14,
+"imie": "Helena Grodzicka",
+"opis": []
+},
+{
+"id": 1000,
+"rodzic": 995,
+"pok": 14,
+"imie": "Jan Romanowski",
+"opis": [],
+"malz": {
+"imie": "ż. …",
+"opis": []
+}
+},
+{
+"id": 1001,
+"rodzic": 995,
+"pok": 14,
+"imie": "Anna Romanowska",
+"opis": [],
+"malz": {
+"imie": "1. m. Kiedacz",
+"opis": [
+{
+"t": "2. m. Radziszewski"
+}
+]
+}
+},
+{
+"id": 1002,
+"rodzic": 995,
+"pok": 14,
+"imie": "Aleksandra Romanowska",
+"opis": [],
+"malz": {
+"imie": "m. Dr Kochan",
+"opis": []
+}
+},
+{
+"id": 1003,
+"rodzic": 1002,
+"pok": 15,
+"imie": "Magdalena Kochan",
+"opis": []
+},
+{
+"id": 1004,
+"rodzic": 996,
+"pok": 14,
+"imie": "Zdzisław Grodzicki",
+"opis": []
+},
+{
+"id": 1005,
+"rodzic": 996,
+"pok": 14,
+"imie": "Paweł Grodzicki",
+"opis": []
+},
+{
+"id": 1006,
+"rodzic": 997,
+"pok": 14,
+"imie": "Feliks Nowosielski",
+"opis": []
+},
+{
+"id": 1007,
+"rodzic": 997,
+"pok": 14,
+"imie": "Helena Nowosielska",
+"opis": []
+},
+{
+"id": 1008,
+"rodzic": 998,
+"pok": 14,
+"imie": "Jacek Grodzicki",
+"opis": []
+},
+{
+"id": 1009,
+"rodzic": 992,
+"pok": 12,
+"imie": "Kazimierz Wiktor",
+"opis": [
+{
+"t": "w Zarszynie"
+}
+],
+"malz": {
+"imie": "ż. Łucyna Górska",
+"opis": []
+}
+},
+{
+"id": 1010,
+"rodzic": 992,
+"pok": 12,
+"imie": "Helena Wiktor",
+"opis": [],
+"malz": {
+"imie": "m. St. Fihauser",
+"opis": []
+}
+},
+{
+"id": 1011,
+"rodzic": 1009,
+"pok": 13,
+"imie": "Jan Wiktor",
+"opis": [],
+"malz": {
+"imie": "1. ż. H. Puzynianka",
+"opis": [
+{
+"t": "2. ż. Dzieduszycka"
+}
+]
+}
+},
+{
+"id": 1012,
+"rodzic": 1009,
+"pok": 13,
+"imie": "Stan. Wiktor",
+"opis": []
+},
+{
+"id": 1013,
+"rodzic": 1009,
+"pok": 13,
+"imie": "Władyst. Wiktor",
+"opis": []
+},
+{
+"id": 1014,
+"rodzic": 1011,
+"pok": 14,
+"imie": "Helena Wiktor",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "m. Głażewski",
+"opis": []
+}
+},
+{
+"id": 1015,
+"rodzic": 1011,
+"pok": 14,
+"imie": "Wanda Wiktor",
+"opis": [
+{
+"t": "(z 1. małżeństwa)"
+}
+],
+"malz": {
+"imie": "m. A. Wiktor",
+"opis": []
+}
+},
+{
+"id": 1016,
+"rodzic": 1011,
+"pok": 14,
+"imie": "Łucyna Wiktor",
+"opis": [
+{
+"t": "(z 2. małżeństwa)"
+}
+]
+},
+{
+"id": 1017,
+"rodzic": 1014,
+"pok": 15,
+"imie": "Krystyna Głażewska",
+"opis": []
+},
+{
+"id": 1018,
+"rodzic": 1014,
+"pok": 15,
+"imie": "Maria Głażewska",
+"opis": []
+},
+{
+"id": 1019,
+"rodzic": 1014,
+"pok": 15,
+"imie": "Wanda Głażewska",
+"opis": []
+},
+{
+"id": 1020,
+"rodzic": 1015,
+"pok": 15,
+"imie": "Paweł Wiktor",
+"opis": []
+},
+{
+"id": 1021,
+"rodzic": 1015,
+"pok": 15,
+"imie": "Magdalena Wiktor",
+"opis": []
+},
+{
+"id": 1022,
+"rodzic": 1010,
+"pok": 13,
+"imie": "St. Fihauser",
+"opis": [
+{
+"t": "w Bruśniku"
+}
+],
+"malz": {
+"imie": "1. ż. Truskolaska",
+"opis": [
+{
+"t": "2. ż. Z. Fihauser"
+}
+]
+}
+},
+{
+"id": 1023,
+"rodzic": 990,
+"pok": 11,
+"imie": "Włodzim. Niezabitowski",
+"opis": [],
+"malz": {
+"imie": "ż. Kazimiera Badenianka",
+"opis": []
+}
+},
+{
+"id": 1024,
+"rodzic": 1023,
+"pok": 12,
+"imie": "Stan. Niezabitowski",
+"opis": [
+{
+"t": "ostatni marszałek krajowy"
+}
+],
+"malz": {
+"imie": "ż. Kwilecka",
+"opis": []
+}
+},
+{
+"id": 1025,
+"rodzic": 1023,
+"pok": 12,
+"imie": "Helena Niezabitowska",
+"opis": [],
+"malz": {
+"imie": "m. Horodyski",
+"opis": []
+}
+},
+{
+"id": 1026,
+"rodzic": 1023,
+"pok": 12,
+"imie": "Jadwiga Niezabitowska",
+"opis": [
+{
+"t": "w Jaczni"
+}
+],
+"malz": {
+"imie": "m. Stojowski",
+"opis": []
+}
+},
+{
+"id": 1027,
+"rodzic": 1025,
+"pok": 13,
+"imie": "Maria Horodyska",
+"opis": [],
+"malz": {
+"imie": "m. A. Jordan",
+"opis": []
+}
+},
+{
+"id": 1028,
+"rodzic": 1025,
+"pok": 13,
+"imie": "Jan Horodyski",
+"opis": []
+},
+{
+"id": 1029,
+"rodzic": 1025,
+"pok": 13,
+"imie": "Stan. Horodyski",
+"opis": []
+},
+{
+"id": 1030,
+"rodzic": 1025,
+"pok": 13,
+"imie": "Anna Horodyska",
+"opis": [],
+"malz": {
+"imie": "m. St. Okęcki",
+"opis": []
+}
+},
+{
+"id": 1031,
+"rodzic": 1025,
+"pok": 13,
+"imie": "Tomasz Horodyski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Rylska",
+"opis": []
+}
+},
+{
+"id": 1032,
+"rodzic": 1027,
+"pok": 14,
+"imie": "Adam Jordan",
+"opis": [],
+"malz": {
+"imie": "ż. Mańkowska",
+"opis": []
+}
+},
+{
+"id": 1033,
+"rodzic": 1027,
+"pok": 14,
+"imie": "Maria Jordan",
+"opis": [],
+"malz": {
+"imie": "m. K. Łastowiecki",
+"opis": []
+}
+},
+{
+"id": 1034,
+"rodzic": 1033,
+"pok": 15,
+"imie": "Zofia Łastowiecka",
+"opis": []
+},
+{
+"id": 1035,
+"rodzic": 1030,
+"pok": 14,
+"imie": "Jan Okęcki",
+"opis": []
+},
+{
+"id": 1036,
+"rodzic": 1030,
+"pok": 14,
+"imie": "Kazimierz Okęcki",
+"opis": []
+},
+{
+"id": 1037,
+"rodzic": 31,
+"pok": 9,
+"imie": "Magdalena Załęska",
+"opis": [
+{
+"t": "w Bóbrce"
+}
+],
+"malz": {
+"imie": "m. Grabowski",
+"opis": []
+}
+},
+{
+"id": 1038,
+"rodzic": 1037,
+"pok": 10,
+"imie": "Seweryn Grabowski",
+"opis": []
+},
+{
+"id": 1039,
+"rodzic": 1037,
+"pok": 10,
+"imie": "Józefa Grabowska",
+"opis": [],
+"malz": {
+"imie": "m. R. Żurowski",
+"opis": []
+}
+},
+{
+"id": 1040,
+"rodzic": 1037,
+"pok": 10,
+"imie": "Józef Grabowski",
+"opis": [],
+"malz": {
+"imie": "ż. Jaszwińska",
+"opis": []
+}
+},
+{
+"id": 1041,
+"rodzic": 1037,
+"pok": 10,
+"imie": "Zofia Grabowska",
+"opis": [],
+"malz": {
+"imie": "m. Urbański",
+"opis": []
+}
+},
+{
+"id": 1042,
+"rodzic": 1039,
+"pok": 11,
+"imie": "Bolesław Żurowski",
+"opis": [],
+"malz": {
+"imie": "ż. Kozubowska",
+"opis": []
+}
+},
+{
+"id": 1043,
+"rodzic": 1039,
+"pok": 11,
+"imie": "Stan. Żurowski",
+"opis": [],
+"malz": {
+"imie": "ż. T. Konopczanka",
+"opis": []
+}
+},
+{
+"id": 1044,
+"rodzic": 1039,
+"pok": 11,
+"imie": "Bronisława Żurowska",
+"opis": []
+},
+{
+"id": 1045,
+"rodzic": 1039,
+"pok": 11,
+"imie": "Paulina Żurowska",
+"opis": [],
+"malz": {
+"imie": "m. Tad. Romanowski",
+"opis": []
+}
+},
+{
+"id": 1046,
+"rodzic": 1042,
+"pok": 12,
+"imie": "Roman Żurowski",
+"opis": [],
+"malz": {
+"imie": "ż. K. Kraińska (zob. Karolina, córka Dr. Wincentego)",
+"opis": []
+}
+},
+{
+"id": 1047,
+"rodzic": 1042,
+"pok": 12,
+"imie": "Adam Żurowski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Oszyszkiewicz",
+"opis": []
+}
+},
+{
+"id": 1048,
+"rodzic": 1042,
+"pok": 12,
+"imie": "Dr Józef Żurowski",
+"opis": []
+},
+{
+"id": 1049,
+"rodzic": 1042,
+"pok": 12,
+"imie": "Felicja Żurowska",
+"opis": []
+},
+{
+"id": 1050,
+"rodzic": 1046,
+"pok": 13,
+"imie": "Wincenty Żurowski",
+"opis": []
+},
+{
+"id": 1051,
+"rodzic": 1046,
+"pok": 13,
+"imie": "Maria Żurowska",
+"opis": [],
+"malz": {
+"imie": "m. B. Kurowski",
+"opis": []
+}
+},
+{
+"id": 1052,
+"rodzic": 1046,
+"pok": 13,
+"imie": "Stan. Żurowski",
+"opis": [],
+"malz": {
+"imie": "ż. A. Heidel",
+"opis": []
+}
+},
+{
+"id": 1053,
+"rodzic": 1046,
+"pok": 13,
+"imie": "Anna Żurowska",
+"opis": [
+{
+"t": "zm. 1943"
+}
+]
+},
+{
+"id": 1054,
+"rodzic": 1046,
+"pok": 13,
+"imie": "Klementyna Żurowska",
+"opis": []
+},
+{
+"id": 1055,
+"rodzic": 1051,
+"pok": 14,
+"imie": "Anna Kurowska",
+"opis": []
+},
+{
+"id": 1056,
+"rodzic": 1051,
+"pok": 14,
+"imie": "Roman Kurowski",
+"opis": []
+},
+{
+"id": 1057,
+"rodzic": 1045,
+"pok": 12,
+"imie": "Roman Romanowski",
+"opis": []
+},
+{
+"id": 1058,
+"rodzic": 1045,
+"pok": 12,
+"imie": "Helena Romanowska",
+"opis": [],
+"malz": {
+"imie": "m. Pape",
+"opis": []
+}
+},
+{
+"id": 1059,
+"rodzic": 1045,
+"pok": 12,
+"imie": "Aleksandra Romanowska",
+"opis": []
+},
+{
+"id": 1060,
+"rodzic": 1045,
+"pok": 12,
+"imie": "Maria Romanowska",
+"opis": [],
+"malz": {
+"imie": "m. Radzikowski",
+"opis": []
+}
+},
+{
+"id": 1061,
+"rodzic": 1060,
+"pok": 13,
+"imie": "Stan. Radzikowski",
+"opis": []
+},
+{
+"id": 1062,
+"rodzic": 31,
+"pok": 9,
+"imie": "Loreta Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Faustyn Łępkowski",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 1063,
+"rodzic": 1062,
+"pok": 10,
+"imie": "Józefa Łępkowska",
+"opis": [],
+"malz": {
+"imie": "m. J. Stobiecki",
+"opis": []
+}
+},
+{
+"id": 1064,
+"rodzic": 1062,
+"pok": 10,
+"imie": "Witalis Łępkowski",
+"opis": []
+},
+{
+"id": 1065,
+"rodzic": 1062,
+"pok": 10,
+"imie": "Zofia Łępkowska",
+"opis": [],
+"malz": {
+"imie": "m. Marynowski",
+"opis": []
+}
+},
+{
+"id": 1066,
+"rodzic": 1063,
+"pok": 11,
+"imie": "Franc. Stobiecki",
+"opis": [],
+"malz": {
+"imie": "ż. M. Weiss",
+"opis": []
+}
+},
+{
+"id": 1067,
+"rodzic": 1063,
+"pok": 11,
+"imie": "Jan Stobiecki",
+"opis": []
+},
+{
+"id": 1068,
+"rodzic": 1063,
+"pok": 11,
+"imie": "Aleks. Stobiecki",
+"opis": [],
+"malz": {
+"imie": "ż. Kremerzówna",
+"opis": []
+}
+},
+{
+"id": 1069,
+"rodzic": 1063,
+"pok": 11,
+"imie": "Michalina Stobiecka",
+"opis": []
+},
+{
+"id": 1070,
+"rodzic": 1066,
+"pok": 12,
+"imie": "Stan. Stobiecki",
+"opis": []
+},
+{
+"id": 1071,
+"rodzic": 1066,
+"pok": 12,
+"imie": "Józef Stobiecki",
+"opis": [],
+"malz": {
+"imie": "ż. Kastor",
+"opis": []
+}
+},
+{
+"id": 1072,
+"rodzic": 1066,
+"pok": 12,
+"imie": "Zofia Stobiecka",
+"opis": [],
+"malz": {
+"imie": "m. Zaręba",
+"opis": []
+}
+},
+{
+"id": 1073,
+"rodzic": 1068,
+"pok": 12,
+"imie": "Maria Stobiecka",
+"opis": [],
+"malz": {
+"imie": "m. Pawłowski",
+"opis": []
+}
+},
+{
+"id": 1074,
+"rodzic": 1068,
+"pok": 12,
+"imie": "Józef Stobiecki",
+"opis": []
+},
+{
+"id": 1075,
+"rodzic": 1068,
+"pok": 12,
+"imie": "Helena Stobiecka",
+"opis": []
+},
+{
+"id": 1076,
+"rodzic": 1068,
+"pok": 12,
+"imie": "Zdzisław Stobiecki",
+"opis": [],
+"malz": {
+"imie": "ż. Petelenc",
+"opis": []
+}
+},
+{
+"id": 1077,
+"rodzic": 1076,
+"pok": 13,
+"imie": "Karol Stobiecki",
+"opis": [],
+"malz": {
+"imie": "ż. K. Bojanowska",
+"opis": []
+}
+},
+{
+"id": 1078,
+"rodzic": 1076,
+"pok": 13,
+"imie": "Anna Stobiecka",
+"opis": [],
+"malz": {
+"imie": "m. A. Kopczyński",
+"opis": []
+}
+},
+{
+"id": 1079,
+"rodzic": 1077,
+"pok": 14,
+"imie": "Maria Stobiecka",
+"opis": []
+},
+{
+"id": 1080,
+"rodzic": 1078,
+"pok": 14,
+"imie": "Marek Kopczyński",
+"opis": []
+},
+{
+"id": 1081,
+"rodzic": 1078,
+"pok": 14,
+"imie": "Ewa Kopczyńska",
+"opis": []
+},
+{
+"id": 1082,
+"rodzic": 1064,
+"pok": 11,
+"imie": "Gabriel Łępkowski",
+"opis": []
+},
+{
+"id": 1083,
+"rodzic": 1064,
+"pok": 11,
+"imie": "Emil Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. G. Metzger",
+"opis": []
+}
+},
+{
+"id": 1084,
+"rodzic": 1083,
+"pok": 12,
+"imie": "Zdzisław Łępkowski",
+"opis": []
+},
+{
+"id": 1085,
+"rodzic": 1083,
+"pok": 12,
+"imie": "Egon Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Zielińska",
+"opis": []
+}
+},
+{
+"id": 1086,
+"rodzic": 1083,
+"pok": 12,
+"imie": "Maria Łępkowska",
+"opis": []
+},
+{
+"id": 1087,
+"rodzic": 1085,
+"pok": 13,
+"imie": "Witalis Łępkowski",
+"opis": []
+},
+{
+"id": 1088,
+"rodzic": 1085,
+"pok": 13,
+"imie": "Andrzej Łępkowski",
+"opis": []
+},
+{
+"id": 1089,
+"rodzic": 1065,
+"pok": 11,
+"imie": "Jan Marynowski",
+"opis": []
+},
+{
+"id": 1090,
+"rodzic": 1065,
+"pok": 11,
+"imie": "Franciszek Marynowski",
+"opis": []
+},
+{
+"id": 1091,
+"rodzic": 1065,
+"pok": 11,
+"imie": "Aleksander Marynowski",
+"opis": []
+},
+{
+"id": 1092,
+"rodzic": 1065,
+"pok": 11,
+"imie": "Michalina Marynowska",
+"opis": []
+},
+{
+"id": 1093,
+"rodzic": 31,
+"pok": 9,
+"imie": "Apolonia Załęska",
+"opis": [
+{
+"t": "w Czaszynie"
+}
+],
+"malz": {
+"imie": "m. Wincenty Łępkowski",
+"opis": []
+}
+},
+{
+"id": 1094,
+"rodzic": 1093,
+"pok": 10,
+"imie": "Rafał Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. Konstancja Schmidt",
+"opis": []
+}
+},
+{
+"id": 1095,
+"rodzic": 1093,
+"pok": 10,
+"imie": "Adolf Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. …",
+"opis": []
+}
+},
+{
+"id": 1096,
+"rodzic": 1093,
+"pok": 10,
+"imie": "Maria Łępkowska",
+"opis": [
+{
+"t": "w Hoszanach"
+}
+],
+"malz": {
+"imie": "m. Henryk Janko",
+"opis": []
+}
+},
+{
+"id": 1097,
+"rodzic": 1093,
+"pok": 10,
+"imie": "Katarzyna Łępkowska",
+"opis": [
+{
+"t": "w Hoszanach"
+}
+],
+"malz": {
+"imie": "m. tenże Henryk Janko",
+"opis": []
+}
+},
+{
+"id": 1098,
+"rodzic": 1093,
+"pok": 10,
+"imie": "Helena Łępkowska",
+"opis": [],
+"malz": {
+"imie": "m. Bal",
+"opis": []
+}
+},
+{
+"id": 1099,
+"rodzic": 1094,
+"pok": 11,
+"imie": "Stan. Łępkowski",
+"opis": []
+},
+{
+"id": 1100,
+"rodzic": 1094,
+"pok": 11,
+"imie": "Tad. Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. Z. Łobaczewska",
+"opis": []
+}
+},
+{
+"id": 1101,
+"rodzic": 1094,
+"pok": 11,
+"imie": "Jan Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. Jadw. Milińska",
+"opis": []
+}
+},
+{
+"id": 1102,
+"rodzic": 1094,
+"pok": 11,
+"imie": "Mieczyst. Łępkowski",
+"opis": []
+},
+{
+"id": 1103,
+"rodzic": 1100,
+"pok": 12,
+"imie": "Lucjan Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. Wanda Podlewska",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 1104,
+"rodzic": 1100,
+"pok": 12,
+"imie": "Tomasz Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. Żebracka",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 1105,
+"rodzic": 1100,
+"pok": 12,
+"imie": "Jan Łępkowski",
+"opis": [],
+"n": 1
+},
+{
+"id": 1106,
+"rodzic": 1101,
+"pok": 12,
+"imie": "Konstanty Łępkowski",
+"opis": [],
+"n": 1
+},
+{
+"id": 1107,
+"rodzic": 1101,
+"pok": 12,
+"imie": "Andr. Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. Zofia Lewandowska",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 1108,
+"rodzic": 1103,
+"pok": 13,
+"imie": "Teresa Łępkowska",
+"opis": [],
+"malz": {
+"imie": "m. Sapalski",
+"opis": []
+}
+},
+{
+"id": 1109,
+"rodzic": 1108,
+"pok": 14,
+"imie": "Tomasz Sapalski",
+"opis": []
+},
+{
+"id": 1110,
+"rodzic": 1095,
+"pok": 11,
+"imie": "Fryderyk Łępkowski",
+"opis": []
+},
+{
+"id": 1111,
+"rodzic": 1095,
+"pok": 11,
+"imie": "Helena Łępkowska",
+"opis": []
+},
+{
+"id": 1112,
+"rodzic": 1096,
+"pok": 11,
+"imie": "Maria Janko",
+"opis": [
+{
+"t": "w Stojańcach"
+}
+],
+"malz": {
+"imie": "m. Bolesław Śmiałowski",
+"opis": []
+}
+},
+{
+"id": 1113,
+"rodzic": 1112,
+"pok": 12,
+"imie": "Kazim. Śmiałowski",
+"opis": [],
+"malz": {
+"imie": "ż. S. Bielańska",
+"opis": []
+}
+},
+{
+"id": 1114,
+"rodzic": 1112,
+"pok": 12,
+"imie": "Henryk Śmiałowski",
+"opis": [],
+"malz": {
+"imie": "ż. Rosianka",
+"opis": []
+}
+},
+{
+"id": 1115,
+"rodzic": 1112,
+"pok": 12,
+"imie": "Józef Śmiałowski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Miesiągiewicz",
+"opis": []
+}
+},
+{
+"id": 1116,
+"rodzic": 1112,
+"pok": 12,
+"imie": "Zdzisław Śmiałowski",
+"opis": []
+},
+{
+"id": 1117,
+"rodzic": 1112,
+"pok": 12,
+"imie": "Tad. Śmiałowski",
+"opis": [],
+"malz": {
+"imie": "ż. Ł. Łastowiecka",
+"opis": []
+}
+},
+{
+"id": 1118,
+"rodzic": 1112,
+"pok": 12,
+"imie": "Zofia Śmiałowska",
+"opis": []
+},
+{
+"id": 1119,
+"rodzic": 1112,
+"pok": 12,
+"imie": "Helena Śmiałowska",
+"opis": [],
+"malz": {
+"imie": "m. St. Pankowski",
+"opis": []
+}
+},
+{
+"id": 1120,
+"rodzic": 1113,
+"pok": 13,
+"imie": "Tolo Śmiałowski",
+"opis": [],
+"malz": {
+"imie": "ż. E. Korotkiewicz",
+"opis": []
+}
+},
+{
+"id": 1121,
+"rodzic": 1113,
+"pok": 13,
+"imie": "Bolesław Śmiałowski",
+"opis": []
+},
+{
+"id": 1122,
+"rodzic": 1113,
+"pok": 13,
+"imie": "Krystyna Śmiałowska",
+"opis": [],
+"malz": {
+"imie": "m. E. Romanowski",
+"opis": []
+}
+},
+{
+"id": 1123,
+"rodzic": 1113,
+"pok": 13,
+"imie": "Leszek Śmiałowski",
+"opis": [
+{
+"t": "zm. 1920"
+}
+]
+},
+{
+"id": 1124,
+"rodzic": 1113,
+"pok": 13,
+"imie": "Helena Śmiałowska",
+"opis": [],
+"malz": {
+"imie": "m. B. Skibniewski",
+"opis": []
+}
+},
+{
+"id": 1125,
+"rodzic": 1120,
+"pok": 14,
+"imie": "Andr. Śmiałowski",
+"opis": []
+},
+{
+"id": 1126,
+"rodzic": 1122,
+"pok": 14,
+"imie": "Teresa Romanowska",
+"opis": []
+},
+{
+"id": 1127,
+"rodzic": 1124,
+"pok": 14,
+"imie": "Izabella Skibniewska",
+"opis": [],
+"n": 1
+},
+{
+"id": 1128,
+"rodzic": 1115,
+"pok": 13,
+"imie": "Zygm. Śmiałowski",
+"opis": [],
+"malz": {
+"imie": "ż. M. Walter-Crone",
+"opis": []
+}
+},
+{
+"id": 1129,
+"rodzic": 1115,
+"pok": 13,
+"imie": "Mich. Śmiałowski",
+"opis": []
+},
+{
+"id": 1130,
+"rodzic": 1115,
+"pok": 13,
+"imie": "Maria Śmiałowska",
+"opis": []
+},
+{
+"id": 1131,
+"rodzic": 1115,
+"pok": 13,
+"imie": "Maria Śmiałowska",
+"opis": [],
+"malz": {
+"imie": "m. Sandos",
+"opis": []
+}
+},
+{
+"id": 1132,
+"rodzic": 1115,
+"pok": 13,
+"imie": "Łucja Śmiałowska",
+"opis": [],
+"malz": {
+"imie": "m. Z. Starorypiński",
+"opis": []
+}
+},
+{
+"id": 1133,
+"rodzic": 1128,
+"pok": 14,
+"imie": "Teresa Śmiałowska",
+"opis": []
+},
+{
+"id": 1134,
+"rodzic": 1128,
+"pok": 14,
+"imie": "Władysław Śmiałowski",
+"opis": []
+},
+{
+"id": 1135,
+"rodzic": 1132,
+"pok": 14,
+"imie": "Andr. Starorypiński",
+"opis": []
+},
+{
+"id": 1136,
+"rodzic": 1097,
+"pok": 11,
+"imie": "Jan Janko",
+"opis": [],
+"malz": {
+"imie": "ż. Gabr. Morawska",
+"opis": []
+}
+},
+{
+"id": 1137,
+"rodzic": 1097,
+"pok": 11,
+"imie": "Henryka Janko",
+"opis": []
+},
+{
+"id": 1138,
+"rodzic": 1097,
+"pok": 11,
+"imie": "Kazim. Janko",
+"opis": [],
+"malz": {
+"imie": "ż. Mich. Szymonowicz",
+"opis": []
+}
+},
+{
+"id": 1139,
+"rodzic": 1097,
+"pok": 11,
+"imie": "Stefan Janko",
+"opis": [
+{
+"t": "w Hoszanach"
+}
+],
+"malz": {
+"imie": "ż. Jadw. Stawińska",
+"opis": []
+}
+},
+{
+"id": 1140,
+"rodzic": 1136,
+"pok": 12,
+"imie": "Celestyna Janko",
+"opis": [],
+"malz": {
+"imie": "m. Stan. Pieniążek",
+"opis": []
+}
+},
+{
+"id": 1141,
+"rodzic": 1136,
+"pok": 12,
+"imie": "Helena Janko",
+"opis": [],
+"malz": {
+"imie": "m. Józef Hradil",
+"opis": []
+}
+},
+{
+"id": 1142,
+"rodzic": 1136,
+"pok": 12,
+"imie": "Danuta Janko",
+"opis": [],
+"malz": {
+"imie": "m. inż. Wacł. Popielski",
+"opis": []
+}
+},
+{
+"id": 1143,
+"rodzic": 1140,
+"pok": 13,
+"imie": "Zofia Pieniążek",
+"opis": [
+{
+"t": "zm. 194…"
+}
+]
+},
+{
+"id": 1144,
+"rodzic": 1140,
+"pok": 13,
+"imie": "Anna Pieniążek",
+"opis": []
+},
+{
+"id": 1145,
+"rodzic": 1141,
+"pok": 13,
+"imie": "Teresa Hradil",
+"opis": [],
+"malz": {
+"imie": "m. Bazyli Mielnikow",
+"opis": []
+}
+},
+{
+"id": 1146,
+"rodzic": 1145,
+"pok": 14,
+"imie": "Antoni Mielnikow",
+"opis": []
+},
+{
+"id": 1147,
+"rodzic": 1145,
+"pok": 14,
+"imie": "Anna Mielnikow",
+"opis": []
+},
+{
+"id": 1148,
+"rodzic": 1142,
+"pok": 13,
+"imie": "Wojciech Popielski",
+"opis": []
+},
+{
+"id": 1149,
+"rodzic": 1142,
+"pok": 13,
+"imie": "Gabriela Popielska",
+"opis": []
+},
+{
+"id": 1150,
+"rodzic": 1138,
+"pok": 12,
+"imie": "Zofia Janko",
+"opis": [],
+"malz": {
+"imie": "m. Bol. Nieniewski",
+"opis": []
+}
+},
+{
+"id": 1151,
+"rodzic": 1138,
+"pok": 12,
+"imie": "Anna Janko",
+"opis": []
+},
+{
+"id": 1152,
+"rodzic": 1138,
+"pok": 12,
+"imie": "Maria Janko",
+"opis": [],
+"malz": {
+"imie": "m. Leon Gedgowd",
+"opis": []
+}
+},
+{
+"id": 1153,
+"rodzic": 1138,
+"pok": 12,
+"imie": "Janina Janko",
+"opis": [],
+"malz": {
+"imie": "m. Aug. Nieniewski",
+"opis": []
+}
+},
+{
+"id": 1154,
+"rodzic": 1150,
+"pok": 13,
+"imie": "Andrzej Nieniewski",
+"opis": [],
+"malz": {
+"imie": "1. ż. M. Stocka",
+"opis": [
+{
+"t": "2. ż. Jresz"
+}
+]
+}
+},
+{
+"id": 1155,
+"rodzic": 1150,
+"pok": 13,
+"imie": "Krystyna Nieniewska",
+"opis": [],
+"malz": {
+"imie": "m. T. Krzyżanowski",
+"opis": []
+}
+},
+{
+"id": 1156,
+"rodzic": 1150,
+"pok": 13,
+"imie": "Zbigniew Nieniewski",
+"opis": []
+},
+{
+"id": 1157,
+"rodzic": 1150,
+"pok": 13,
+"imie": "Ewa Nieniewska",
+"opis": [],
+"malz": {
+"imie": "m. Otto Haberle",
+"opis": []
+}
+},
+{
+"id": 1158,
+"rodzic": 1154,
+"pok": 14,
+"imie": "Jerzy Nieniewski",
+"opis": []
+},
+{
+"id": 1159,
+"rodzic": 1154,
+"pok": 14,
+"imie": "Marek Nieniewski",
+"opis": []
+},
+{
+"id": 1160,
+"rodzic": 1154,
+"pok": 14,
+"imie": "Ewa Nieniewska",
+"opis": []
+},
+{
+"id": 1161,
+"rodzic": 1157,
+"pok": 14,
+"imie": "Krystyna Haberle",
+"opis": [],
+"n": 1
+},
+{
+"id": 1162,
+"rodzic": 1152,
+"pok": 13,
+"imie": "Barbara Gedgowd",
+"opis": [],
+"malz": {
+"imie": "m. St. Dzendzel",
+"opis": []
+}
+},
+{
+"id": 1163,
+"rodzic": 1152,
+"pok": 13,
+"imie": "Maria Gedgowd",
+"opis": []
+},
+{
+"id": 1164,
+"rodzic": 1152,
+"pok": 13,
+"imie": "Magdalena Gedgowd",
+"opis": []
+},
+{
+"id": 1165,
+"rodzic": 1139,
+"pok": 12,
+"imie": "Maria Janko",
+"opis": []
+},
+{
+"id": 1166,
+"rodzic": 1139,
+"pok": 12,
+"imie": "Henryk Janko",
+"opis": [],
+"malz": {
+"imie": "ż. Anna Raczyńska",
+"opis": []
+}
+},
+{
+"id": 1167,
+"rodzic": 1166,
+"pok": 13,
+"imie": "Andrzej Janko",
+"opis": []
+},
+{
+"id": 1168,
+"rodzic": 1166,
+"pok": 13,
+"imie": "Krystyna Janko",
+"opis": [
+{
+"t": "zm. 1940"
+}
+]
+},
+{
+"id": 1169,
+"rodzic": 1098,
+"pok": 11,
+"imie": "Józef Bal",
+"opis": [],
+"malz": {
+"imie": "ż. H. Maniewska",
+"opis": []
+}
+},
+{
+"id": 1170,
+"rodzic": 1169,
+"pok": 12,
+"imie": "Kazim. Bal",
+"opis": []
+},
+{
+"id": 1171,
+"rodzic": 1169,
+"pok": 12,
+"imie": "Stan. Bal",
+"opis": [],
+"malz": {
+"imie": "ż. M. Brunicka",
+"opis": []
+}
+},
+{
+"id": 1172,
+"rodzic": 1169,
+"pok": 12,
+"imie": "Stefan Bal",
+"opis": []
+},
+{
+"id": 1173,
+"rodzic": 1169,
+"pok": 12,
+"imie": "Maria Bal",
+"opis": []
+},
+{
+"id": 1174,
+"rodzic": 1171,
+"pok": 13,
+"imie": "Kinga Bal",
+"opis": [],
+"malz": {
+"imie": "m. Jerzy Turno",
+"opis": []
+}
+},
+{
+"id": 1175,
+"rodzic": 1171,
+"pok": 13,
+"imie": "Helena Bal",
+"opis": [],
+"malz": {
+"imie": "m. Jan Mycielski",
+"opis": []
+}
+},
+{
+"id": 1176,
+"rodzic": 1171,
+"pok": 13,
+"imie": "Maria Bal",
+"opis": [],
+"malz": {
+"imie": "m. K. Horodyski",
+"opis": []
+}
+},
+{
+"id": 1177,
+"rodzic": 1174,
+"pok": 14,
+"imie": "Stanisław Turno",
+"opis": []
+},
+{
+"id": 1178,
+"rodzic": 1174,
+"pok": 14,
+"imie": "Andrzej Turno",
+"opis": []
+},
+{
+"id": 1179,
+"rodzic": 1174,
+"pok": 14,
+"imie": "Aleksander Turno",
+"opis": []
+},
+{
+"id": 1180,
+"rodzic": 1175,
+"pok": 14,
+"imie": "Jan Mycielski",
+"opis": []
+},
+{
+"id": 1181,
+"rodzic": 1175,
+"pok": 14,
+"imie": "Paweł Mycielski",
+"opis": []
+},
+{
+"id": 1182,
+"rodzic": 1176,
+"pok": 14,
+"imie": "Kinga Horodyska",
+"opis": []
+},
+{
+"id": 1183,
+"rodzic": 1093,
+"pok": 10,
+"imie": "Karolina Łępkowska",
+"opis": [],
+"malz": {
+"imie": "m. Dr Grzegorz Ziembicki",
+"opis": []
+}
+},
+{
+"id": 1184,
+"rodzic": 1183,
+"pok": 11,
+"imie": "Jan Gwalbert Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. K. Ziembicka",
+"opis": []
+}
+},
+{
+"id": 1185,
+"rodzic": 1183,
+"pok": 11,
+"imie": "Miecz. Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. L. Kanierowska",
+"opis": []
+}
+},
+{
+"id": 1186,
+"rodzic": 1183,
+"pok": 11,
+"imie": "Bolest. Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. J. Horoszkiewicz",
+"opis": []
+}
+},
+{
+"id": 1187,
+"rodzic": 1183,
+"pok": 11,
+"imie": "Dr Grzeg. Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. B. Brayerówna",
+"opis": []
+}
+},
+{
+"id": 1188,
+"rodzic": 1183,
+"pok": 11,
+"imie": "Stan. Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. Dachmal",
+"opis": []
+}
+},
+{
+"id": 1189,
+"rodzic": 1184,
+"pok": 12,
+"imie": "Grzegorz Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. Kl. Koniarecka",
+"opis": []
+}
+},
+{
+"id": 1190,
+"rodzic": 1185,
+"pok": 12,
+"imie": "Karolina Ziembicka",
+"opis": [
+{
+"t": "patrz niżej"
+}
+],
+"malz": {
+"imie": "m. G. Łępkowski",
+"opis": []
+}
+},
+{
+"id": 1191,
+"rodzic": 1185,
+"pok": 12,
+"imie": "Olga Ziembicka",
+"opis": [],
+"malz": {
+"imie": "m. W. Mochnacki",
+"opis": []
+}
+},
+{
+"id": 1192,
+"rodzic": 1185,
+"pok": 12,
+"imie": "Irena Ziembicka",
+"opis": []
+},
+{
+"id": 1193,
+"rodzic": 1185,
+"pok": 12,
+"imie": "Helena Ziembicka",
+"opis": []
+},
+{
+"id": 1194,
+"rodzic": 1191,
+"pok": 13,
+"imie": "Jan Mochnacki",
+"opis": []
+},
+{
+"id": 1195,
+"rodzic": 1191,
+"pok": 13,
+"imie": "Ewa Mochnacka",
+"opis": [],
+"malz": {
+"imie": "m. R. Niewiarowicz",
+"opis": []
+}
+},
+{
+"id": 1196,
+"rodzic": 1191,
+"pok": 13,
+"imie": "Irena Mochnacka",
+"opis": []
+},
+{
+"id": 1197,
+"rodzic": 1195,
+"pok": 14,
+"imie": "Zygm. Niewiarowicz",
+"opis": [],
+"malz": {
+"imie": "ż. H. Koziej",
+"opis": []
+}
+},
+{
+"id": 1198,
+"rodzic": 1186,
+"pok": 12,
+"imie": "Maria Ziembicka",
+"opis": [],
+"malz": {
+"imie": "m. Kabłak",
+"opis": []
+}
+},
+{
+"id": 1199,
+"rodzic": 1186,
+"pok": 12,
+"imie": "Dr Witold Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. M. Grolla",
+"opis": []
+}
+},
+{
+"id": 1200,
+"rodzic": 1186,
+"pok": 12,
+"imie": "Feliks Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. …",
+"opis": []
+}
+},
+{
+"id": 1201,
+"rodzic": 1186,
+"pok": 12,
+"imie": "Anna Ziembicka",
+"opis": []
+},
+{
+"id": 1202,
+"rodzic": 1186,
+"pok": 12,
+"imie": "Kazimiera Ziembicka",
+"opis": []
+},
+{
+"id": 1203,
+"rodzic": 1198,
+"pok": 13,
+"imie": "Jan Kabłak-Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. K. Scipio",
+"opis": []
+}
+},
+{
+"id": 1204,
+"rodzic": 1198,
+"pok": 13,
+"imie": "Anna Kabłak",
+"opis": [],
+"malz": {
+"imie": "m. Strzelecki",
+"opis": []
+}
+},
+{
+"id": 1205,
+"rodzic": 1199,
+"pok": 13,
+"imie": "Jan G. Ziembicki",
+"opis": [],
+"malz": {
+"imie": "ż. Rosinkiewicz",
+"opis": []
+}
+},
+{
+"id": 1206,
+"rodzic": 1200,
+"pok": 13,
+"imie": "Jan G. Ziembicki",
+"opis": []
+},
+{
+"id": 1207,
+"rodzic": 1205,
+"pok": 14,
+"imie": "Grzegorz Ziembicki",
+"opis": []
+},
+{
+"id": 1208,
+"rodzic": 1187,
+"pok": 12,
+"imie": "Maria Ziembicka",
+"opis": [],
+"malz": {
+"imie": "m. St. Jaroszyński",
+"opis": []
+}
+},
+{
+"id": 1209,
+"rodzic": 1187,
+"pok": 12,
+"imie": "Jadwiga Ziembicka",
+"opis": []
+},
+{
+"id": 1210,
+"rodzic": 1187,
+"pok": 12,
+"imie": "Zofia Ziembicka",
+"opis": [],
+"malz": {
+"imie": "m. Roman Scipio",
+"opis": []
+}
+},
+{
+"id": 1211,
+"rodzic": 1208,
+"pok": 13,
+"imie": "Zbigniew Jaroszyński",
+"opis": [],
+"malz": {
+"imie": "ż. Z. Łastowiecka",
+"opis": []
+}
+},
+{
+"id": 1212,
+"rodzic": 1210,
+"pok": 13,
+"imie": "Andrzej Scipio",
+"opis": []
+},
+{
+"id": 1213,
+"rodzic": 1210,
+"pok": 13,
+"imie": "Katarzyna Scipio",
+"opis": [],
+"malz": {
+"imie": "m. J. K. Ziembicki",
+"opis": []
+}
+},
+{
+"id": 1214,
+"rodzic": 1188,
+"pok": 12,
+"imie": "Stan. Ziembicki",
+"opis": []
+},
+{
+"id": 1215,
+"rodzic": 1188,
+"pok": 12,
+"imie": "Jan Ziembicki",
+"opis": []
+},
+{
+"id": 1216,
+"rodzic": 1188,
+"pok": 12,
+"imie": "… Ziembicka",
+"opis": [],
+"malz": {
+"imie": "m. Radwański",
+"opis": []
+}
+},
+{
+"id": 1217,
+"rodzic": 31,
+"pok": 9,
+"imie": "Józefa Załęska",
+"opis": [],
+"malz": {
+"imie": "m. Karol Łępkowski",
+"opis": []
+}
+},
+{
+"id": 1218,
+"rodzic": 1217,
+"pok": 10,
+"imie": "Maksymilian Łępkowski",
+"opis": [
+{
+"t": "w Zastawiu"
+}
+],
+"malz": {
+"imie": "ż. Eug. Wisłocka (zob. wyżej)",
+"opis": []
+}
+},
+{
+"id": 1219,
+"rodzic": 1217,
+"pok": 10,
+"imie": "Franciszka Łępkowska",
+"opis": [],
+"malz": {
+"imie": "m. Cz. Kobuzowski",
+"opis": []
+}
+},
+{
+"id": 1220,
+"rodzic": 1217,
+"pok": 10,
+"imie": "Izabella Łępkowska",
+"opis": []
+},
+{
+"id": 1221,
+"rodzic": 1217,
+"pok": 10,
+"imie": "Aniela Łępkowska",
+"opis": [],
+"malz": {
+"imie": "m. Bog. Kobuzowski",
+"opis": []
+}
+},
+{
+"id": 1222,
+"rodzic": 1218,
+"pok": 11,
+"imie": "Karol Łępkowski",
+"opis": [
+{
+"t": "w Zastawiu"
+}
+],
+"malz": {
+"imie": "ż. G. Darowska",
+"opis": []
+}
+},
+{
+"id": 1223,
+"rodzic": 1218,
+"pok": 11,
+"imie": "Grzegorz Łępkowski",
+"opis": [],
+"malz": {
+"imie": "ż. K. Ziembicka (zob. wyżej)",
+"opis": []
+}
+},
+{
+"id": 1224,
+"rodzic": 1218,
+"pok": 11,
+"imie": "Maria Łępkowska",
+"opis": []
+},
+{
+"id": 1225,
+"rodzic": 1223,
+"pok": 12,
+"imie": "Olga Łępkowska",
+"opis": [],
+"malz": {
+"imie": "m. Dr Tad. Sulimirski",
+"opis": []
+}
+},
+{
+"id": 1226,
+"rodzic": 1225,
+"pok": 13,
+"imie": "Felicja Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. St. Janiszewski",
+"opis": []
+}
+},
+{
+"id": 1227,
+"rodzic": 1225,
+"pok": 13,
+"imie": "Maria Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. Zb. Romanowski",
+"opis": []
+}
+},
+{
+"id": 1228,
+"rodzic": 1225,
+"pok": 13,
+"imie": "Witold Sulimirski",
+"opis": []
+},
+{
+"id": 1229,
+"rodzic": 1225,
+"pok": 13,
+"imie": "Karol Sulimirski",
+"opis": []
+},
+{
+"id": 1230,
+"rodzic": 1225,
+"pok": 13,
+"imie": "Jerzy Sulimirski",
+"opis": []
+},
+{
+"id": 1231,
+"rodzic": 1226,
+"pok": 14,
+"imie": "Tomasz Janiszewski",
+"opis": []
+},
+{
+"id": 1232,
+"rodzic": 1227,
+"pok": 14,
+"imie": "Andrzej Romanowski",
+"opis": []
+},
+{
+"id": 1233,
+"rodzic": 1227,
+"pok": 14,
+"imie": "Hubert Romanowski",
+"opis": []
+},
+{
+"id": 1234,
+"rodzic": 1227,
+"pok": 14,
+"imie": "Anna Romanowska",
+"opis": []
+},
+{
+"id": 1235,
+"rodzic": 1219,
+"pok": 11,
+"imie": "Mieczyst. Kobuzowski",
+"opis": [],
+"malz": {
+"imie": "ż. Łukasiewicz",
+"opis": []
+}
+},
+{
+"id": 1236,
+"rodzic": 1219,
+"pok": 11,
+"imie": "Czesł. Kobuzowski",
+"opis": [],
+"malz": {
+"imie": "ż. Gebert",
+"opis": []
+}
+},
+{
+"id": 1237,
+"rodzic": 1219,
+"pok": 11,
+"imie": "Wanda Kobuzowska",
+"opis": [],
+"malz": {
+"imie": "m. Tad. Peszyński",
+"opis": []
+}
+},
+{
+"id": 1238,
+"rodzic": 1219,
+"pok": 11,
+"imie": "Celestyna Kobuzowska",
+"opis": [],
+"malz": {
+"imie": "m. B. Żurowski",
+"opis": []
+}
+},
+{
+"id": 1239,
+"rodzic": 1219,
+"pok": 11,
+"imie": "Franciszka Kobuzowska",
+"opis": [],
+"malz": {
+"imie": "m. K. Petelenc",
+"opis": []
+}
+},
+{
+"id": 1240,
+"rodzic": 1219,
+"pok": 11,
+"imie": "Bronisława Kobuzowska",
+"opis": [],
+"malz": {
+"imie": "m. St. Schmidt",
+"opis": []
+}
+},
+{
+"id": 1241,
+"rodzic": 1237,
+"pok": 12,
+"imie": "Stan. Peszyński",
+"opis": []
+},
+{
+"id": 1242,
+"rodzic": 1237,
+"pok": 12,
+"imie": "Oktawia Peszyńska",
+"opis": [],
+"malz": {
+"imie": "m. Wit. Sulimirski",
+"opis": []
+}
+},
+{
+"id": 1243,
+"rodzic": 1237,
+"pok": 12,
+"imie": "Kamilla Peszyńska",
+"opis": []
+},
+{
+"id": 1244,
+"rodzic": 1237,
+"pok": 12,
+"imie": "Wład. Peszyński",
+"opis": []
+},
+{
+"id": 1245,
+"rodzic": 1237,
+"pok": 12,
+"imie": "Maria Peszyńska",
+"opis": [],
+"malz": {
+"imie": "m. Tad. Horodyński",
+"opis": []
+}
+},
+{
+"id": 1246,
+"rodzic": 1237,
+"pok": 12,
+"imie": "Dr Emilia Peszyńska",
+"opis": []
+},
+{
+"id": 1247,
+"rodzic": 1242,
+"pok": 13,
+"imie": "Dr Tad. Sulimirski",
+"opis": [],
+"malz": {
+"imie": "ż. O. Łępkowska (zob. obok)",
+"opis": []
+}
+},
+{
+"id": 1248,
+"rodzic": 1242,
+"pok": 13,
+"imie": "Maria Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. K. Plisowski",
+"opis": []
+}
+},
+{
+"id": 1249,
+"rodzic": 1242,
+"pok": 13,
+"imie": "Oktawia Sulimirska",
+"opis": [],
+"malz": {
+"imie": "m. Tad. Wiktor",
+"opis": []
+}
+},
+{
+"id": 1250,
+"rodzic": 1248,
+"pok": 14,
+"imie": "Wanda Plisowska",
+"opis": [],
+"malz": {
+"imie": "m. Zb. Turkowski",
+"opis": []
+}
+},
+{
+"id": 1251,
+"rodzic": 1248,
+"pok": 14,
+"imie": "Teresa Plisowska",
+"opis": [],
+"malz": {
+"imie": "m. Kobecki",
+"opis": []
+}
+},
+{
+"id": 1252,
+"rodzic": 1249,
+"pok": 14,
+"imie": "Barbara Wiktor",
+"opis": []
+},
+{
+"id": 1253,
+"rodzic": 1245,
+"pok": 13,
+"imie": "Kazim. Horodyński",
+"opis": []
+},
+{
+"id": 1254,
+"rodzic": 1245,
+"pok": 13,
+"imie": "Krystyna Horodyńska",
+"opis": [],
+"malz": {
+"imie": "m. L. Roszkowski",
+"opis": []
+}
+},
+{
+"id": 1255,
+"rodzic": 1245,
+"pok": 13,
+"imie": "Andrzej Horodyński",
+"opis": [],
+"malz": {
+"imie": "ż. H. Zaworotniak",
+"opis": []
+}
+},
+{
+"id": 1256,
+"rodzic": 1254,
+"pok": 14,
+"imie": "Andrzej Roszkowski",
+"opis": []
+},
+{
+"id": 1257,
+"rodzic": 1254,
+"pok": 14,
+"imie": "Jacek Roszkowski",
+"opis": []
+},
+{
+"id": 1258,
+"rodzic": 1255,
+"pok": 14,
+"imie": "Ewa Horodyńska",
+"opis": []
+},
+{
+"id": 1259,
+"rodzic": 1239,
+"pok": 12,
+"imie": "Czesław Petelenc",
+"opis": [],
+"malz": {
+"imie": "ż. Garłowska",
+"opis": []
+}
+},
+{
+"id": 1260,
+"rodzic": 1239,
+"pok": 12,
+"imie": "Maria Petelenc",
+"opis": [
+{
+"t": "patrz wyżej"
+}
+],
+"malz": {
+"imie": "m. Z. Stobiecki",
+"opis": []
+}
+},
+{
+"id": 1261,
+"rodzic": 1221,
+"pok": 11,
+"imie": "Godzisław Kobuzowski",
+"opis": []
+},
+{
+"id": 1262,
+"rodzic": 1221,
+"pok": 11,
+"imie": "Maria Kobuzowska",
+"opis": [],
+"malz": {
+"imie": "m. W. Świeżawski",
+"opis": []
+}
+},
+{
+"id": 1263,
+"rodzic": 1221,
+"pok": 11,
+"imie": "Stanisława Kobuzowska",
+"opis": []
+},
+{
+"id": 1264,
+"rodzic": 1221,
+"pok": 11,
+"imie": "Bogusława Kobuzowska",
+"opis": []
+},
+{
+"id": 1265,
+"rodzic": 1221,
+"pok": 11,
+"imie": "Jadwiga Kobuzowska",
+"opis": [],
+"malz": {
+"imie": "m. Bukowski",
+"opis": []
+}
+},
+{
+"id": 1266,
+"rodzic": 1262,
+"pok": 12,
+"imie": "Adam Świeżawski",
+"opis": [],
+"malz": {
+"imie": "ż. H. Paygert",
+"opis": []
+}
+},
+{
+"id": 1267,
+"rodzic": 1262,
+"pok": 12,
+"imie": "Bog. Świeżawski",
+"opis": [],
+"malz": {
+"imie": "1. ż. M. Dymnicka",
+"opis": [
+{
+"t": "2. ż. Z. Niewada"
+}
+]
+}
+},
+{
+"id": 1268,
+"rodzic": 1262,
+"pok": 12,
+"imie": "ks. Tad. Świeżawski",
+"opis": []
+},
+{
+"id": 1269,
+"rodzic": 1262,
+"pok": 12,
+"imie": "Włodz. Świeżawski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Baczyńska",
+"opis": []
+}
+},
+{
+"id": 1270,
+"rodzic": 1262,
+"pok": 12,
+"imie": "Aniela Świeżawska",
+"opis": []
+},
+{
+"id": 1271,
+"rodzic": 1262,
+"pok": 12,
+"imie": "Ludwik Świeżawski",
+"opis": [],
+"malz": {
+"imie": "1. ż. Rozańska",
+"opis": [
+{
+"t": "2. ż. Jadw. Lubomirska"
+}
+]
+}
+},
+{
+"id": 1272,
+"rodzic": 1266,
+"pok": 13,
+"imie": "Marta Świeżawska",
+"opis": [],
+"malz": {
+"imie": "m. St. Jakiel",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 1273,
+"rodzic": 1266,
+"pok": 13,
+"imie": "Krystyna Świeżawska",
+"opis": [],
+"malz": {
+"imie": "m. J. Barski",
+"opis": []
+},
+"n": 1
+},
+{
+"id": 1274,
+"rodzic": 1266,
+"pok": 13,
+"imie": "Zofia Świeżawska",
+"opis": [],
+"n": 1
+},
+{
+"id": 1275,
+"rodzic": 1267,
+"pok": 13,
+"imie": "Marek Świeżawski",
+"opis": [],
+"n": 1
+},
+{
+"id": 1276,
+"rodzic": 1272,
+"pok": 14,
+"imie": "Krystyna Jakiel",
+"opis": []
+},
+{
+"id": 1277,
+"rodzic": 1272,
+"pok": 14,
+"imie": "Ludwik Jakiel",
+"opis": []
+},
+{
+"id": 1278,
+"rodzic": 1273,
+"pok": 14,
+"imie": "Małgorzata Barska",
+"opis": []
+},
+{
+"id": 1279,
+"rodzic": 1269,
+"pok": 13,
+"imie": "Wanda Świeżawska",
+"opis": [],
+"malz": {
+"imie": "m. A. Komornicki",
+"opis": []
+}
+},
+{
+"id": 1280,
+"rodzic": 1269,
+"pok": 13,
+"imie": "Maria Świeżawska",
+"opis": [],
+"malz": {
+"imie": "m. A. Ramwid",
+"opis": []
+}
+},
+{
+"id": 1281,
+"rodzic": 1280,
+"pok": 14,
+"imie": "Elżbieta Ramwid",
+"opis": []
+},
+{
+"id": 1282,
+"rodzic": 1280,
+"pok": 14,
+"imie": "Ryszard Ramwid",
+"opis": []
+},
+{
+"id": 1283,
+"rodzic": 1271,
+"pok": 13,
+"imie": "Daniel Świeżawski",
+"opis": []
+},
+{
+"id": 1284,
+"rodzic": 1271,
+"pok": 13,
+"imie": "Anna Świeżawska",
+"opis": [],
+"malz": {
+"imie": "m. Wood",
+"opis": []
+}
+},
+{
+"id": 1285,
+"rodzic": 1283,
+"pok": 14,
+"imie": "Danuta Świeżawska",
+"opis": [],
+"n": 1
+},
+{
+"id": 1286,
+"rodzic": 1283,
+"pok": 14,
+"imie": "Olga Świeżawska",
+"opis": [],
+"n": 1
+},
+{
+"id": 1287,
+"rodzic": 1265,
+"pok": 12,
+"imie": "Paweł Bukowski",
+"opis": [],
+"malz": {
+"imie": "ż. J. Filipow",
+"opis": []
+}
+},
+{
+"id": 1288,
+"rodzic": 1265,
+"pok": 12,
+"imie": "Jadwiga Bukowska",
+"opis": [],
+"malz": {
+"imie": "m. T. Staff",
+"opis": []
+}
+},
+{
+"id": 1289,
+"rodzic": 1265,
+"pok": 12,
+"imie": "Stanisława Bukowska",
+"opis": []
+},
+{
+"id": 1290,
+"rodzic": 1288,
+"pok": 13,
+"imie": "Jacek Staff",
+"opis": [],
+"malz": {
+"imie": "ż. Niejoch",
+"opis": []
+}
+},
+{
+"id": 1291,
+"rodzic": 1288,
+"pok": 13,
+"imie": "Andrzej Staff",
+"opis": [],
+"malz": {
+"imie": "ż. Z. Geil",
+"opis": []
+}
+},
+{
+"id": 1292,
+"rodzic": 1288,
+"pok": 13,
+"imie": "Franciszek Staff",
+"opis": [],
+"malz": {
+"imie": "ż. J. Geil",
+"opis": []
+}
+},
+{
+"id": 1293,
+"rodzic": 1290,
+"pok": 14,
+"imie": "Jacek-Franc. Staff",
+"opis": []
+},
+{
+"id": 1294,
+"rodzic": 1292,
+"pok": 14,
+"imie": "Lusia Staff",
+"opis": [],
+"n": 1
+}
+]
+}

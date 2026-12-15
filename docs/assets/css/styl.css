@@ -387,6 +387,15 @@ svg.dk-lin path.dk-niep{stroke-dasharray:5 5}
 .dl-legenda>span{display:inline-flex;align-items:center;gap:6px}
 @media(max-width:700px){body.dk-zkarta{padding-bottom:50vh}.dk-karta.dl{max-height:44vh;width:auto}}
 
+/* DRZEWO KRAIŃSKICH — wstęp i oznaczenia */
+.dkr-wstep{max-width:860px;margin:22px auto 0;padding:30px 36px;border-radius:28px;background:#fff;border:1px solid var(--sepia-pale);box-shadow:0 8px 30px rgba(30,26,20,.05)}
+.dkr-wstep h2{margin:0 0 6px;font:500 32px/1.15 var(--serif);color:var(--green-dark)}
+.dkr-wstep p{margin:12px 0 0;font:400 19px/1.6 var(--serif);color:var(--ink)}
+.dkr-wstep p.dkr-autor{margin-top:0;font:italic 400 17px/1.5 var(--serif);color:var(--sepia)}
+.dk-dq{display:inline-block;width:7px;height:7px;border-radius:50%;background:#4a6fa5}
+.dk-karta .dk-dp{margin-top:12px;padding:9px 13px;border-radius:14px;background:#eaf0f8;color:#34537d;font-size:13px}
+@media(max-width:700px){.dkr-wstep{margin:16px 8px 0;padding:22px 20px;border-radius:22px}.dkr-wstep p{font-size:18px}}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}

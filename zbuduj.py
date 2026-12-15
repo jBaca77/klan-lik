@@ -217,9 +217,12 @@ def main():
         for o in json.loads(czytaj(dane_drzewa))['osoby']:
             tekst = re.sub(r'</?b>', '', o[5]).split('|')
             indeks.append({'tytul': re.sub(r'\s*\*.*$', '', tekst[0]).strip() or tekst[0], 'url': 'genealogia/drzewo-klanowe.html?osoba=' + str(o[0]), 'dzial': 'Drzewo klanowe', 'tekst': ' · '.join(tekst)})
-    # osoby z drzewa Ładomirskich w wyszukiwarce
-    dane_lad = os.path.join(WYJSCIE, 'genealogia', 'drzewo-ladomirskich-dane.json')
-    if os.path.exists(dane_lad):
+    # osoby z drzew Ładomirskich i Kraińskich w wyszukiwarce
+    for plik, strona, dzial in (('drzewo-ladomirskich-dane.json', 'drzewo-ladomirskich.html', 'Drzewo Ładomirskich'),
+                                ('drzewo-krainskich-dane.json', 'drzewo-krainskich.html', 'Drzewo Kraińskich')):
+        dane_lad = os.path.join(WYJSCIE, 'genealogia', plik)
+        if not os.path.exists(dane_lad):
+            continue
         for o in json.loads(czytaj(dane_lad))['osoby']:
             if o.get('pusta'):
                 continue
@@ -227,7 +230,7 @@ def main():
             if o.get('malz'):
                 linie += [o['malz']['imie']] + [l['t'] for l in o['malz']['opis']]
             linie = [re.sub(r'</?b>', '', x) for x in linie]
-            indeks.append({'tytul': linie[0], 'url': 'genealogia/drzewo-ladomirskich.html?osoba=' + str(o['id']), 'dzial': 'Drzewo Ładomirskich', 'tekst': ' · '.join(linie)})
+            indeks.append({'tytul': linie[0], 'url': 'genealogia/' + strona + '?osoba=' + str(o['id']), 'dzial': dzial, 'tekst': ' · '.join(linie)})
     zapisz(os.path.join(WYJSCIE, 'szukaj-indeks.json'), json.dumps(indeks, ensure_ascii=False, separators=(',', ':')))
     zapisz(os.path.join(WYJSCIE, '.nojekyll'), '')
     print(f'Zbudowano {zbudowane} stron, {len(indeks)} pozycji w wyszukiwarce.')

@@ -1,126 +1,64 @@
 <!--strona
 {
  "tytul": "Drzewo Kraińskich",
- "opis": "Tablice genealogiczne klanu Kraińskich. Poznaj historię i powiązania rodzinne (15 pokoleń).",
- "zrodlo": "genealogia/drzewo-krainskich.html",
- "head": [],
+ "opis": "Drzewo Kraińskich herbu Jelita — zestawienie XV pokoleń opracowane w 1950 r. przez Antoniego Kraińskiego: 1294 osoby, od Jana Kraińskiego (ur. ok. 1478), z wyszukiwarką i kartami osób.",
+ "uklad": "tresc",
  "hero": {
-  "tytul_html": "Drzewo Klanu Kraińskich",
-  "znak": "Tablice Genealogiczne"
+  "znak": "Tablice Genealogiczne",
+  "tytul_html": "Drzewo <em>Kraińskich</em>",
+  "podtytul": "Zestawienie XV pokoleń z Krainki Kraińskich h. Jelita, z wyszczególnieniem wszystkich potomków po mieczu i kądzieli Antoniego i Tekli z Łazowskich Kraińskich z Hermanowic"
  },
- "ujednolicona": true
+ "skrypty": [
+  "assets/js/drzewo-kr.js"
+ ]
 }
 -->
-<style>
-.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--ink-light:#3d3628;--sepia:#7a6548;--sepia-light:#b09a7e;--sepia-pale:#e8ddd0;--gold:#9b7d4a;--gold-light:#c8a96e;--green-dark:#2c3e2d;--line:rgba(122, 101, 72, 0.2)}
-.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
-.legacy{scroll-behavior:smooth}
-.legacy{font-family:"Jost", sans-serif;font-weight:400;color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-.legacy a:focus-visible, .legacy button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-.legacy nav{background-color:var(--ink);padding:16px 24px;position:sticky;top:0;z-index:1000;border-bottom:1px solid var(--gold)}
-.legacy .nav-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
-.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.3rem;letter-spacing:3px;font-weight:400}
-.legacy .back-link{color:var(--cream);text-decoration:none;font-size:0.8rem;text-transform:uppercase;letter-spacing:1px;transition:color 0.3s}
-.legacy .back-link:hover{color:var(--gold-light)}
-.legacy .article-header{max-width:900px;margin:60px auto 20px;text-align:center;padding:0 24px}
-.legacy .meta-top{font-size:0.8rem;text-transform:uppercase;letter-spacing:3px;color:var(--sepia);margin-bottom:15px;display:block}
-.legacy h1{font-family:"Cormorant Garamond", serif;font-size:clamp(2.2rem, 5vw, 3.5rem);font-weight:400;margin-bottom:10px;color:var(--ink)}
-.legacy .s-line-main{width:50px;height:1px;background:var(--gold-light);margin:15px auto}
-.legacy main{max-width:1200px;margin:0 auto;padding:20px 24px 80px}
-.legacy .actions-wrapper{display:flex;justify-content:center;gap:15px;margin-bottom:40px;flex-wrap:wrap}
-.legacy .btn-action{display:inline-flex;align-items:center;gap:10px;padding:12px 24px;text-decoration:none;font-size:0.8rem;font-weight:500;letter-spacing:2px;text-transform:uppercase;border-radius:999px;transition:all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);cursor:pointer;font-family:"Jost", sans-serif;border:1px solid var(--gold)}
-.legacy .btn-pdf{background-color:var(--gold);color:var(--warm-white);box-shadow:0 4px 15px rgba(155, 125, 74, 0.2);border-radius:999px}
-.legacy .btn-pdf:hover, .legacy .btn-pdf:focus-visible{background-color:var(--gold-light);border-color:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 25px rgba(155, 125, 74, 0.3);border-radius:999px}
-.legacy .btn-outline{background-color:transparent;color:var(--gold);border-radius:999px}
-.legacy .btn-outline:hover, .legacy .btn-outline:focus-visible{background-color:var(--gold);color:var(--warm-white);transform:translateY(-2px);border-radius:999px}
-.legacy .btn-outline.active{background-color:var(--ink);border-color:var(--ink);color:var(--warm-white);border-radius:999px}
-.legacy .btn-action svg{width:18px;height:18px;fill:currentColor}
-.legacy .tree-wrapper{background:#fff;border:1px solid rgba(232,221,208,.55);padding:24px;border-radius:20px;box-shadow:0 10px 40px rgba(0,0,0,0.03);text-align:center}
-.legacy .zoom-container{position:relative;overflow:hidden;display:block;width:100%;cursor:default;border-radius:20px;border:1px solid var(--line);background:var(--warm-white)}
-.legacy .zoom-container.is-zooming{cursor:crosshair}
-.legacy .tree-image{width:100%;height:auto;display:block;margin:0 auto;transition:transform 0.15s ease-out;transform-origin:50% 50%;border-radius:16px}
-.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:80px 24px;font-size:0.85rem;letter-spacing:1px;margin-top:100px}
-@media (max-width: 900px) {.legacy main{padding:20px 24px 50px}
-.legacy .tree-wrapper{padding:16px}}
-@media (max-width: 480px) {.legacy .actions-wrapper{flex-direction:column;gap:10px}
-.legacy .btn-action{width:100%;justify-content:center;text-align:center;font-size:0.75rem;padding:14px 20px;border-radius:999px}
-.legacy .tree-wrapper{padding:10px}}
-</style>
+<div class="dk-pasek" role="search">
+  <div class="dk-szuk">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9b7d4a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
+    <label for="dkSzukaj" class="sr">Znajdź osobę w drzewie</label>
+    <input id="dkSzukaj" type="search" autocomplete="off" placeholder="Znajdź osobę: imię, nazwisko, miejscowość, rok…">
+    <ul class="dk-podp" id="dkPodp" hidden></ul>
+  </div>
+  <button class="dk-btn dk-okr" id="dkMniej" aria-label="Pomniejsz">−</button>
+  <span class="dk-zoom" id="dkZoom">100%</span>
+  <button class="dk-btn dk-okr" id="dkWiecej" aria-label="Powiększ">+</button>
+  <button class="dk-btn dk-tekst" id="dkZwin">Rozwiń wszystko</button>
+  <div class="dk-sciezka" id="dkSciezka" hidden aria-label="Wybrana osoba i jej przodkowie"></div>
+</div>
 
-<main>
-<section aria-labelledby="drzewo-tytul">
-<div class="actions-wrapper">
-<button aria-pressed="false" class="btn-action btn-outline" id="zoomToggleBtn">
-<svg id="zoomIcon" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zm.5-7H9v2H7v1h2v2h1v-2h2V9h-2z"></path>
-</svg>
-<span id="zoomText">Włącz przybliżanie</span>
-</button>
-<a class="btn-action btn-pdf" href="pdfy/drzewo_15_pok_Krainskich.pdf" rel="noopener" target="_blank">
-<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"></path>
-</svg>
-        Pobierz PDF (15 Pokoleń)
-      </a>
+<div class="dl-wstep">
+  <ul class="dl-liczby"><li><b>1294</b> osób</li><li><b>16</b> pokoleń</li><li>od <b>ok. 1478</b></li><li>opracował <b>Antoni Kraiński</b>, 1950</li></ul>
 </div>
-<div class="tree-wrapper">
-<div class="zoom-container" id="zoomContainer">
-<img alt="Zeskanowane drzewo genealogiczne klanu Kraińskich" class="tree-image" id="treeImg" loading="lazy" src="../img/genealogia/drzewo_kr.jpg"/>
-</div>
-</div>
+<section class="dkr-wstep" aria-labelledby="dkrWstepTyt">
+  <h2 id="dkrWstepTyt">Z dziejów rodu</h2>
+  <p class="dkr-autor">W roku 1950, z okazji dwusetnej rocznicy zawarcia związku małżeńskiego Antoniego i Tekli, opracował praprawnuk Antoni Kraiński.</p>
+  <p></p>
+  <p>Wedle ustnych tradycji przekazywanych domu tego sukcesorom, kolebką rodu z Krajna i Krainki Kraińskich h. Jelita była ziemia Sieradzka.</p>
+  <p>W niej to urodził się i żył sławny z bitwy pod Płowcami w 1331 r. pierwszy historyczny Jelitczyk Florian Szary (o którym pisze Bartosz Paprocki w „Herbach Rycerstwa Polskiego” wydanych w 1584 r. przy klejnocie Koźlarogi).</p>
+  <p>Trzej z wnuków Floriana walecznie stawali w 1410 r. w grunwaldzkiej potrzebie. Jeden z nich w dziale rodzinnym z ojcowskiego mienia dostał łany krajne (leżące na kraju włości), stąd pisał się z Krajna, potem z Krainki i tak też powstało później nazwisko Kraiński.</p>
+  <p>W 1454 wymienia Piotra z Krajna Maciej z Miechowa w „Regestrum Miraculorum”.</p>
+  <p>Za Króla Olbrachta żyjący współcześnie Kraiński (ojciec kilku córek i syna) wyrusza w 1494 r. wraz z szesnastoletnim jedynakiem na wyprawę bukowińską, w czasie której ginie.</p>
+  <p>Syn jego po kilkuletniej niewoli wołoskiej wraca do kraju w pierwszych latach XVI w. Wycieńczonego niewolą, podróżą i chorobą przygarniają Hermanowscy w Hermanowicach koło Przemyśla i przywracają go do zdrowia. Stąd młody Kraiński udaje się w Sieradzkie na swą ojcowiznę, ale bez dokumentów rodzinnych, które przechowywane ówczesnym zwyczajem za cholewą zaginęły wraz ze śmiercią ojca. Majątek ojcowski zostaje podzielony między zamężne siostry. Nie mogąc udowodnić swoich praw do majątku, powraca na ziemię ruską i tam osiada. Na okazywaniu rycerstwa w Sądowej Wiszni legitymują Kraińskiego współtowarzysze wyprawy bukowińskiej i niewoli wołoskiej.</p>
+  <p>Od XVI w. zaczyna się historia rodu Kraińskich poparta dokumentami. Najdawniejszy dokument to wzmianka o Kraińskich w dziale między Hermanowskimi a Gatoszami w 1560 r.</p>
+  <p>Następny to legitymacja szlachectwa Wojciecha Kraińskiego i czterech jego braci w grodzie przemyskim dn. 6 VIII 1609 r. Lib. 133 pag. 1350, według której:</p>
 </section>
-</main>
-<script>
-  const zoomToggleBtn = document.getElementById('zoomToggleBtn');
-  const zoomText = document.getElementById('zoomText');
-  const zoomIcon = document.getElementById('zoomIcon');
-  const zoomContainer = document.getElementById('zoomContainer');
-  const treeImage = document.getElementById('treeImg');
+<nav class="dk-linie" id="dkLinie" aria-label="Gałęzie rodu"></nav>
 
-  let isZoomEnabled = false;
+<div class="dk-ramka dl" id="dkRamka" data-dane="drzewo-krainskich-dane.json" aria-label="Drzewo Kraińskich">
+  <div class="dk-wnetrze" id="dkWn">
+    <div class="dk-pok" id="dkPok"></div>
+    <div class="dk-siatka" id="dkSiatka"><svg class="dk-lin" id="dkLin" aria-hidden="true"></svg></div>
+  </div>
+</div>
+<aside class="dk-karta dl" id="dkKarta" hidden aria-live="polite"></aside>
 
-  // Ikona lupy z plusem (Włącz) i lupy z minusem (Wyłącz)
-  const iconPlus = '<path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zm.5-7H9v2H7v1h2v2h1v-2h2V9h-2z"/>';
-  const iconMinus = '<path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14zM7 9h5v1H7z"/>';
-
-  zoomToggleBtn.addEventListener('click', () => {
-    isZoomEnabled = !isZoomEnabled;
-    zoomToggleBtn.setAttribute('aria-pressed', isZoomEnabled);
-    
-    if (isZoomEnabled) {
-      zoomToggleBtn.classList.add('active');
-      zoomContainer.classList.add('is-zooming');
-      zoomText.textContent = 'Wyłącz przybliżanie';
-      zoomIcon.innerHTML = iconMinus;
-    } else {
-      zoomToggleBtn.classList.remove('active');
-      zoomContainer.classList.remove('is-zooming');
-      zoomText.textContent = 'Włącz przybliżanie';
-      zoomIcon.innerHTML = iconPlus;
-      
-      // Reset przybliżenia
-      treeImage.style.transform = 'scale(1)';
-      treeImage.style.transformOrigin = 'center center';
-    }
-  });
-
-  zoomContainer.addEventListener('mousemove', (e) => {
-    if (!isZoomEnabled) return;
-    
-    // Obliczanie współrzędnych myszki wewnątrz kontenera (procentowo)
-    const rect = zoomContainer.getBoundingClientRect();
-    const x = ((e.clientX - rect.left) / rect.width) * 100;
-    const y = ((e.clientY - rect.top) / rect.height) * 100;
-    
-    // Ustawienie punktu centralnego przybliżenia i samej skali (tutaj: 3-krotne)
-    treeImage.style.transformOrigin = `${x}% ${y}%`;
-    treeImage.style.transform = 'scale(3)'; 
-  });
-
-  zoomContainer.addEventListener('mouseleave', () => {
-    if (!isZoomEnabled) return;
-    // Płynny powrót po wyjechaniu myszką poza obszar zdjęcia
-    treeImage.style.transform = 'scale(1)';
-    treeImage.style.transformOrigin = 'center center';
-  });
-</script>
+<div class="dk-stopka">
+  <p class="dl-legenda">
+    <span><span class="dk-nq"></span> odczyt niepewny — do sprawdzenia</span>
+    <span><span class="dk-dq"></span> dopisek ręczny na tablicy (po 1950)</span>
+  </p>
+  Drzewo przepisano ze skanu ręcznie pisanej tablicy, więc w pisowni nazwisk i powiązaniach mogą zdarzyć się błędy odczytu. Córkom zapisanym na tablicy samym imieniem dodano nazwisko po ojcu.<br>
+  Przesuwanie: przytrzymaj lewy przycisk myszy i przeciągnij albo przesuń palcem · przybliżanie: szczypanie, Ctrl + kółko lub + i − · kliknij osobę, aby zobaczyć szczegóły · liczba przy osobie zwija jej potomków.<br>
+  <a href="https://lik.info.pl/pdfy/drzewo_15_pok_Krainskich.pdf">Oryginał tablicy (skan PDF, 181 MB)</a> · Zobacz też: <a href="drzewo-klanowe.html">Drzewo Klanowe</a> · <a href="drzewo-ladomirskich.html">Drzewo Ładomirskich</a> · Zauważyłeś błąd? <a href="mailto:klan@lik.info.pl">Napisz do nas</a>
+</div>
