@@ -204,6 +204,12 @@ def main():
     if os.path.exists(dane_arch):
         for k, v in json.loads(czytaj(dane_arch)).items():
             indeks.append({'tytul': v.get('title', k), 'url': 'archiwum/archiwum.html?doc=' + k, 'dzial': 'Archiwum dokumentów', 'tekst': re.sub(r'\s+', ' ', v.get('text', ''))[:2000]})
+    # osoby z drzewa klanowego w wyszukiwarce
+    dane_drzewa = os.path.join(WYJSCIE, 'genealogia', 'drzewo-dane.json')
+    if os.path.exists(dane_drzewa):
+        for o in json.loads(czytaj(dane_drzewa))['osoby']:
+            tekst = re.sub(r'</?b>', '', o[5]).split('|')
+            indeks.append({'tytul': re.sub(r'\s*\*.*$', '', tekst[0]).strip() or tekst[0], 'url': 'genealogia/drzewo-klanowe.html?osoba=' + str(o[0]), 'dzial': 'Drzewo klanowe', 'tekst': ' · '.join(tekst)})
     zapisz(os.path.join(WYJSCIE, 'szukaj-indeks.json'), json.dumps(indeks, ensure_ascii=False, separators=(',', ':')))
     zapisz(os.path.join(WYJSCIE, '.nojekyll'), '')
     print(f'Zbudowano {zbudowane} stron, {len(indeks)} pozycji w wyszukiwarce.')
