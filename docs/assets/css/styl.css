@@ -73,9 +73,19 @@ img{max-width:100%}
 .dzial__lista{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .45s cubic-bezier(.22,.8,.24,1),opacity .35s ease}
 .dzial.on .dzial__lista{grid-template-rows:1fr;opacity:1}
 .dzial__lista>div{overflow:hidden;min-height:0}
-.dzial__lista ul{list-style:none;margin:0;padding:6px 0 10px 30px}
-.panel__lista .dzial__lista a{display:block;padding:6px 0;border-radius:0;background:none;text-transform:none;letter-spacing:.2px;font-size:15px;color:rgba(248,244,238,.8)}
-.panel__lista .dzial__lista a[aria-current]{color:var(--gold-light);background:none}
+.dzial__lista ul{list-style:none;margin:0;padding:8px 0 12px 18px}
+.dzial__lista > div > ul > li{margin:2px 0}
+/* poziom 2: podstrona działu */
+.panel__lista .dzial__lista a.poz,.dzial__lista .poz{display:flex;align-items:center;justify-content:flex-start;gap:12px;padding:8px 10px;border-radius:12px;background:none;text-transform:none;letter-spacing:.2px;font-size:16px;font-weight:500;color:var(--cream)}
+.panel__lista .dzial__lista a.poz::before,.dzial__lista .poz::before{content:'';flex:0 0 6px;height:6px;border-radius:50%;background:var(--gold-light)}
+.panel__lista .dzial__lista a.poz:hover{background:rgba(248,244,238,.06);color:var(--gold-light)}
+.dzial__lista .poz--grupa{color:rgba(248,244,238,.9);margin-top:4px}
+.dzial__lista .poz--grupa::before{background:none;border:1px solid var(--gold-light);box-sizing:border-box}
+/* poziom 3: podstrona podstrony */
+.dzial__lista ul.podpoz{margin:0 0 6px 13px;padding:2px 0 4px 16px;border-left:1px solid rgba(200,169,110,.35)}
+.panel__lista .dzial__lista ul.podpoz a{display:block;padding:5px 10px;border-radius:10px;font-size:14px;font-weight:400;letter-spacing:.1px;text-transform:none;color:rgba(248,244,238,.68);background:none}
+.panel__lista .dzial__lista ul.podpoz a:hover{color:var(--gold-light);background:rgba(248,244,238,.05)}
+.panel__lista .dzial__lista a[aria-current]{color:var(--gold-light)!important;background:rgba(200,169,110,.12)!important}
 .dzial__podtytul{display:block;padding:8px 0 2px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--sepia-light)}
 .panel__dol{padding:18px 34px;border-top:1px solid rgba(255,255,255,.06);font-size:11px;color:var(--sepia-light);letter-spacing:2px;text-transform:uppercase}
 body.menu-otwarte{overflow:hidden}

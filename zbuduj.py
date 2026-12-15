@@ -53,7 +53,7 @@ def dzial_strony(rel):
         if rel in d.get('strony', []):
             return d
         for l in d['linki']:
-            if l.get('url') == rel:
+            if l.get('url') == rel or any(c.get('url') == rel for c in l.get('dzieci', [])):
                 return d
     return None
 
@@ -70,9 +70,20 @@ def zbuduj_menu(rel, root):
         for l in d['linki']:
             if 'podtytul' in l:
                 pozycje.append(f'<li><span class="dzial__podtytul">{e(l["podtytul"])}</span></li>')
-            else:
+                continue
+            if l.get('url'):
                 cur = ' aria-current="page"' if l['url'] == rel else ''
-                pozycje.append(f'<li><a href="{root}{l["url"]}"{cur}>{e(l["nazwa"])}</a></li>')
+                glowna = f'<a class="poz" href="{root}{l["url"]}"{cur}>{e(l["nazwa"])}</a>'
+            else:
+                glowna = f'<span class="poz poz--grupa">{e(l["nazwa"])}</span>'
+            dzieci = ''
+            if l.get('dzieci'):
+                el = []
+                for c in l['dzieci']:
+                    cur = ' aria-current="page"' if c['url'] == rel else ''
+                    el.append(f'<li><a href="{root}{c["url"]}"{cur}>{e(c["nazwa"])}</a></li>')
+                dzieci = '<ul class="podpoz">' + ''.join(el) + '</ul>'
+            pozycje.append(f'<li>{glowna}{dzieci}</li>')
         wiersze.append(
             f'    <div class="dzial{" on" if on else ""}">'
             f'<button type="button" class="dzial__btn" aria-expanded="{"true" if on else "false"}" aria-controls="dzial{i}">{e(d["nazwa"])}<span class="pm" aria-hidden="true"><i></i><i></i></span></button>'
