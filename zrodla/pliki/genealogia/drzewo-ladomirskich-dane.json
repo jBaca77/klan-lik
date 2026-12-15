@@ -1,0 +1,954 @@
+{
+"_opis": "Drzewo Ładomirskich (przeniesione z lik.info.pl/drzewo_lad.php). Osoba: id, rodzic (-1 = protoplasta), pok (pokolenie od 0), imie (<b> = imię używane), opis: linie {t: tekst, n: 1 = informacja do weryfikacji, d: sygnatury dokumentów archiwum}, malz: {imie, opis, n}, wspolne, zdjecie (img/genealogia), herb, pusta (miejsce na rodzica nieustalonego), niepewny_rodzic.",
+"tytul": "Potomkowie Imć Państwa Antoniego i Ewy Zofii ze Sporczyków, prawych małżonków Ładomirskich",
+"osoby": [
+{
+"id": 0,
+"rodzic": -1,
+"pok": 0,
+"imie": "Antoni z Ładomirowa Ładomirski",
+"herb": "h. Łada",
+"opis": [
+{
+"t": "zmarł między 16.05.1738 a 28.03.1740"
+}
+],
+"malz": {
+"imie": "ż. Zofia Ewa Sporczyk (vel Porczyk)",
+"opis": [
+{
+"t": "córka Wiktora Sporczyka i Marianny z Sierakowa, zmarłych przed 1726"
+},
+{
+"t": "ur. ok. 1700",
+"n": 1
+},
+{
+"t": "zm. 07.08.1761 Krosno",
+"n": 1,
+"d": [
+"ladarch43"
+]
+}
+]
+},
+"wspolne": [
+{
+"t": "dzierżawcy dóbr Podniebyle i Długie",
+"d": [
+"ladarch1"
+]
+},
+{
+"t": "właściciele części dóbr Niewodna i Smarżowa"
+}
+],
+"zdjecie": "antoni_zofia_1726.jpg"
+},
+{
+"id": 1,
+"rodzic": 0,
+"pok": 1,
+"imie": "Józef Ładomirski",
+"opis": [
+{
+"t": "towarzysz chorągwi pancernej królewicza Ksawerego"
+},
+{
+"t": "cześnik, podczaszy, stolnik, podstoli żytomierski"
+},
+{
+"t": "podczaszy, podstoli kijowski"
+},
+{
+"t": "zm. na Syberii po 1774",
+"n": 1
+},
+{
+"t": "śl. ok. 1754"
+}
+],
+"malz": {
+"imie": "ż. Teresa Witosławska",
+"opis": [
+{
+"t": "1v Franciszek Swarcze(o)wski (zm. między 1750 a 1754)"
+},
+{
+"t": "dzieci Teresy z 1. małżeństwa: Józef, Barbara i Marianna"
+}
+]
+}
+},
+{
+"id": 2,
+"rodzic": 0,
+"pok": 1,
+"imie": "Barbara Ładomirska",
+"opis": [
+{
+"t": "śl. przed 1737"
+}
+],
+"malz": {
+"imie": "m. Jan Bańkowski",
+"opis": [
+{
+"t": "proboszcz greckokatolickiej parafii w Rzepniku"
+}
+]
+}
+},
+{
+"id": 3,
+"rodzic": 0,
+"pok": 1,
+"imie": "Jakub Joachim Ładomirski",
+"opis": [
+{
+"t": "chrz. 01.04.1720 Tarnowiec k/Jasła"
+},
+{
+"t": "gubernator / ekonom sędziszowski"
+},
+{
+"t": "cześnik pilzneński"
+},
+{
+"t": "zmarł przed rokiem 1778"
+}
+],
+"malz": {
+"imie": "ż. Rozalia Płoskońska",
+"opis": [
+{
+"t": "2v Jakub Jakielski",
+"d": [
+"ladarch31"
+]
+}
+]
+}
+},
+{
+"id": 4,
+"rodzic": 0,
+"pok": 1,
+"imie": "?",
+"pusta": 1,
+"opis": []
+},
+{
+"id": 5,
+"rodzic": 1,
+"pok": 2,
+"imie": "Kazimierz Ładomirski",
+"opis": [
+{
+"t": "ur. 1757"
+},
+{
+"t": "dzierż. wójtostwa / adwokacji w Śniatynie"
+},
+{
+"t": "zm. 07.07.1819 Filipkowce",
+"d": [
+"ladarch10"
+]
+},
+{
+"t": "poch. Krzywcze",
+"d": [
+"ladarch9"
+]
+},
+{
+"t": "śl. 17.02.1786 par. Krzywcze"
+}
+],
+"malz": {
+"imie": "ż. Eleonora Ludwika <b>Anna</b> Golejewska",
+"opis": [
+{
+"t": "ur. 21.02.1757"
+},
+{
+"t": "metr. 1758 par. Podkamień Rohatyński",
+"d": [
+"golejarch1"
+]
+},
+{
+"t": "dziedz. cz. Filipkowiec"
+},
+{
+"t": "zm. 12.05.1820 Filipkowce",
+"d": [
+"ladarch22"
+]
+},
+{
+"t": "poch. Krzywcze",
+"d": [
+"ladarch9"
+]
+}
+]
+}
+},
+{
+"id": 6,
+"rodzic": 1,
+"pok": 2,
+"imie": "Ignacy Ładomirski",
+"opis": [],
+"malz": {
+"imie": "ż. Katarzyna Trzecieska",
+"n": 1,
+"opis": []
+}
+},
+{
+"id": 7,
+"rodzic": 1,
+"pok": 2,
+"imie": "Franciszka Ładomirska",
+"opis": [],
+"malz": {
+"imie": "m. Jacek Borysławski",
+"n": 1,
+"opis": [
+{
+"t": "podkomorzy",
+"n": 1
+},
+{
+"t": "ur. ok. 1746",
+"n": 1
+},
+{
+"t": "zm. 15.03.1812 Korostowce",
+"n": 1,
+"d": [
+"borysarch2"
+]
+},
+{
+"t": "poch. w Meżyrowie",
+"n": 1
+}
+]
+}
+},
+{
+"id": 8,
+"rodzic": 4,
+"niepewny_rodzic": 1,
+"pok": 2,
+"imie": "Anna Ładomirska",
+"n": 1,
+"opis": [
+{
+"t": "ur. ok. 1767",
+"n": 1
+},
+{
+"t": "zm. 20.06.1806 Jazowsko",
+"n": 1
+},
+{
+"t": "śl. 05.02.1789 Fara Krosno",
+"n": 1
+}
+],
+"malz": {
+"imie": "m. Adam Iwelski",
+"n": 1,
+"opis": [
+{
+"t": "ur. ok. 1765",
+"n": 1
+},
+{
+"t": "zm. 17.11.1829 par. Borzęcin",
+"n": 1
+},
+{
+"t": "2v Marianna Łączkowska, 19.04.1807 par. Jazowsko",
+"n": 1
+}
+]
+}
+},
+{
+"id": 9,
+"rodzic": 3,
+"pok": 2,
+"imie": "Jan Ładomirski",
+"opis": [
+{
+"t": "ur. 13.03.1768 Zasów"
+},
+{
+"t": "chrz. 17.07.1768 W-wa par. św. Aleksandra",
+"d": [
+"ladarch2"
+]
+},
+{
+"t": "dzierż. dóbr Gusztynek, Bereżanka i Olesza"
+},
+{
+"t": "zm. 02.05.1843 Koniuszki",
+"d": [
+"ladarch44"
+]
+},
+{
+"t": "poch. 04.05.1843 Koniuszki"
+},
+{
+"t": "śl. 27.04.1794 parafia Krzywcze"
+}
+],
+"malz": {
+"imie": "ż. Łucja <b>Barbara</b> Teresa Golejewska",
+"opis": [
+{
+"t": "ur. 15.12.1763 Orelec par. Zabłotów",
+"d": [
+"golejarch2"
+]
+},
+{
+"t": "dziedziczka cz. Filipkowiec"
+},
+{
+"t": "zm. 04.02.1833 Filipkowce"
+},
+{
+"t": "poch. 06.02.1833 Krzywcze",
+"d": [
+"ladarch3"
+]
+}
+]
+}
+},
+{
+"id": 10,
+"rodzic": 5,
+"pok": 3,
+"imie": "Gracjan <b>Teofil</b> Jacek Ładomirski",
+"opis": [
+{
+"t": "ur. 18.12.1790 Filipkowce"
+},
+{
+"t": "chrz. 26.07.1792 Krzywcze"
+},
+{
+"t": "wł. cz. Filipkowiec"
+},
+{
+"t": "zm. 1826"
+},
+{
+"t": "poch. Krzywcze",
+"d": [
+"ladarch9"
+]
+},
+{
+"t": "śl. 13.11.1822 par. Martynów Nowy",
+"d": [
+"ladarch39"
+]
+}
+],
+"malz": {
+"imie": "ż. Elżbieta Małgorzata Zub-Więkniewicz",
+"opis": [
+{
+"t": "ur. i chrz. z wody 10.07.1800 Martynów N."
+},
+{
+"t": "cer. chrz. 04.12.1820 Martynów N.",
+"d": [
+"ladarch47"
+]
+},
+{
+"t": "wł. części dóbr Martynów N. i Siwka"
+},
+{
+"t": "2v Baltazar Czarkowski, 14.02.1833 Martynów Nowy",
+"d": [
+"ladarch25"
+]
+}
+]
+}
+},
+{
+"id": 11,
+"rodzic": 7,
+"pok": 3,
+"imie": "Joanna Borysławska",
+"opis": [
+{
+"t": "wł. Jankułowa",
+"n": 1
+},
+{
+"t": "zm. 1864, poch. Ozarzyńce",
+"n": 1
+},
+{
+"t": "śl. 24.03.1812 Korostowce, par. Meżyrów",
+"n": 1,
+"d": [
+"borysarch1"
+]
+}
+],
+"malz": {
+"imie": "m. Julian Górski",
+"opis": [
+{
+"t": "wł. dóbr Śledzie",
+"n": 1
+},
+{
+"t": "ur. 14.10.1784",
+"n": 1
+},
+{
+"t": "zm. 9.2.1853, poch. Ozarzyńce",
+"n": 1,
+"d": [
+"gorarch1"
+]
+},
+{
+"t": "co najmniej pięcioro dzieci",
+"n": 1
+}
+]
+}
+},
+{
+"id": 12,
+"rodzic": 7,
+"pok": 3,
+"imie": "Wincenty Borysławski",
+"opis": [
+{
+"t": "zm. 1812",
+"n": 1
+}
+]
+},
+{
+"id": 13,
+"rodzic": 9,
+"pok": 3,
+"imie": "Maciej <b>Brutus</b> Ładomirski",
+"opis": [
+{
+"t": "ur. 24.02.1798 Filipkowce"
+},
+{
+"t": "chrz. 21.04.1815 Krzywcze"
+},
+{
+"t": "dzierż. dóbr Taurów, Koniuszki i Kozłów"
+},
+{
+"t": "oficjalista w Kozłowie k/Buska w dobrach Adama Kleta hr. Zamoyskiego"
+},
+{
+"t": "wł. dóbr Wierzchnia"
+}
+],
+"malz": {
+"imie": "ż. Karolina Weronika Janicka",
+"opis": [
+{
+"t": "ur. 31.01.1795 Demianów"
+},
+{
+"t": "chrz. 30.03.1796 Martynów Nowy",
+"d": [
+"ladarch21"
+]
+},
+{
+"t": "wł. cz. dóbr Martynów S. i Hałuszczyńce"
+},
+{
+"t": "zm. 26.05.1874 Markowce",
+"d": [
+"ladarch46"
+]
+}
+]
+}
+},
+{
+"id": 14,
+"rodzic": 9,
+"pok": 3,
+"imie": "Józefa Ładomirska",
+"opis": [
+{
+"t": "ur. ok. marca 1807"
+},
+{
+"t": "zm. 20.04.1807 Olesza"
+},
+{
+"t": "poch. Monasterzyska",
+"d": [
+"ladarch42"
+]
+}
+]
+},
+{
+"id": 15,
+"rodzic": 10,
+"pok": 4,
+"imie": "Franciszek Ksawery Ładomirski",
+"opis": [
+{
+"t": "ur. 21.12.1823 Filipkowce",
+"n": 1,
+"d": [
+"ladarch23"
+]
+},
+{
+"t": "zm. 19.03.1832 Martynów Nowy",
+"d": [
+"ladarch26"
+]
+}
+]
+},
+{
+"id": 16,
+"rodzic": 10,
+"pok": 4,
+"imie": "Pryska <b>Ferdynanda</b> Marianna Ładomirska",
+"opis": [
+{
+"t": "ur. 18.01.1825 Filipkowce",
+"d": [
+"ladarch24"
+]
+},
+{
+"t": "zm. 10.03.1832 Martynów Nowy",
+"d": [
+"ladarch26"
+]
+}
+]
+},
+{
+"id": 17,
+"rodzic": 13,
+"pok": 4,
+"imie": "Filipina <b>Zefiryna</b> Józefina Ładomirska",
+"opis": [
+{
+"t": "ur. 23.08.1825 Taurów",
+"d": [
+"ladarch12"
+]
+},
+{
+"t": "chrz. 28.08.1825 Kozłów k/Tarnopola"
+},
+{
+"t": "zm. 02.11.1898 Stanisławów",
+"d": [
+"ladarch38",
+"ladarch14"
+]
+}
+],
+"malz": {
+"imie": "m. Franciszek Prus-Jabłonowski",
+"opis": []
+}
+},
+{
+"id": 18,
+"rodzic": 13,
+"pok": 4,
+"imie": "Kaliksta <b>Joanna</b> Ładomirska",
+"opis": [
+{
+"t": "ur. 14.10.1827 Taurów",
+"d": [
+"ladarch13"
+]
+},
+{
+"t": "chrz. 18.10.1827 Kozłów k/Tarnopola"
+},
+{
+"t": "zm. 11.06.1905 Markowce"
+},
+{
+"t": "poch. 14.06.1905 Stanisławów",
+"d": [
+"ladarch37",
+"ladarch15"
+]
+}
+]
+},
+{
+"id": 19,
+"rodzic": 13,
+"pok": 4,
+"imie": "Leonard Adolf Ładomirski",
+"opis": [
+{
+"t": "ur. 08.11.1829 Taurów",
+"d": [
+"ladarch28"
+]
+},
+{
+"t": "chrz. 11.11.1829 Kozłów k/Tarnopola"
+},
+{
+"t": "zm. 01.04.1831 Taurów"
+},
+{
+"t": "poch. 03.04.1831 Kozłów k/Tarnopola",
+"d": [
+"ladarch29",
+"ladarch27"
+]
+}
+]
+},
+{
+"id": 20,
+"rodzic": 13,
+"pok": 4,
+"imie": "Walenty <b>Konstanty</b> Brutus Ładomirski",
+"opis": [
+{
+"t": "ur. 14.02.1832 Taurów"
+},
+{
+"t": "chrz. 05.05.1832 Kozłów k/Tarnopola",
+"d": [
+"ladarch8"
+]
+},
+{
+"t": "dzierż. dóbr Babin k/Wojniłowa, Suchrów i Tomaszowce"
+},
+{
+"t": "wł. dóbr Markowce, Dzieduszyce Małe i in."
+},
+{
+"t": "zatwierdz. staropolskiego szlachectwa 25.08.1892",
+"d": [
+"ladarch5"
+]
+},
+{
+"t": "zm. 05.12.1895 w Markowcach",
+"d": [
+"ladarch16",
+"ladarch33"
+]
+},
+{
+"t": "śl. 28.01.1862 parafia Stanisławów",
+"d": [
+"ladarch35"
+]
+}
+],
+"malz": {
+"imie": "ż. Katarzyna Walentyna Gołaszewska",
+"opis": [
+{
+"t": "ur. 13.02.1841 Tarnów-Zamieście",
+"d": [
+"golaszarch7"
+]
+},
+{
+"t": "zm. 16.10.1917 Markowce",
+"d": [
+"ladarch41"
+]
+}
+]
+}
+},
+{
+"id": 21,
+"rodzic": 20,
+"pok": 5,
+"imie": "Emeryk <b>Stanisław</b> Ładomirski",
+"opis": [
+{
+"t": "ur. 05.11.1862 Babin",
+"d": [
+"ladarch34"
+]
+},
+{
+"t": "chrz. 09.11.1862 Wojniłów"
+},
+{
+"t": "zm. 28.03.1898 Lwów",
+"d": [
+"ladarch45"
+]
+},
+{
+"t": "poch. Markowce",
+"d": [
+"ladarch33"
+]
+}
+]
+},
+{
+"id": 22,
+"rodzic": 20,
+"pok": 5,
+"imie": "Zdzisław Fabian Ładomirski",
+"opis": [
+{
+"t": "ur. 20.01.1864 Babin",
+"d": [
+"ladarch7"
+]
+},
+{
+"t": "chrz. 28.01.1864 Wojniłów"
+},
+{
+"t": "zm. 1950 Poznań",
+"d": [
+"ladarch30"
+]
+},
+{
+"t": "śl. 21.11.1895 Jabłonka",
+"d": [
+"ladarch"
+]
+}
+],
+"malz": {
+"imie": "ż. Anna Maria Kraińska",
+"opis": [
+{
+"t": "ur. 22.02.1875 Miejsce Piastowe"
+},
+{
+"t": "zm. 29.05.1959 Poznań",
+"d": [
+"ladarch30"
+]
+}
+]
+}
+},
+{
+"id": 23,
+"rodzic": 20,
+"pok": 5,
+"imie": "Jan Dominik Ładomirski",
+"opis": [
+{
+"t": "ur. 04.08.1865 Suchrów",
+"d": [
+"ladarch32"
+]
+},
+{
+"t": "chrz. 26.08.1865 Nowosielce"
+}
+]
+},
+{
+"id": 24,
+"rodzic": 20,
+"pok": 5,
+"imie": "Zofia Waleria Ładomirska",
+"opis": [
+{
+"t": "ur. 27.11.1866 Suchrów",
+"d": [
+"ladarch11"
+]
+},
+{
+"t": "chrz. 30.11.1866 Chodorów"
+},
+{
+"t": "zm. 01.06.1927 Markowce",
+"d": [
+"krobarch13"
+]
+},
+{
+"t": "śl. 12.01.1889 Markowce",
+"d": [
+"ladarch20"
+]
+}
+],
+"malz": {
+"imie": "m. Michał <b>Leon</b> Eleutery Krobicki",
+"opis": [
+{
+"t": "ur. 29.09.1854 Harklowa"
+},
+{
+"t": "chrz. 03.12.1854 Harklowa"
+},
+{
+"t": "zm. 29.12.1923 Kraków",
+"d": [
+"krobarch9",
+"krobarch4",
+"krobarch3"
+]
+}
+]
+}
+},
+{
+"id": 25,
+"rodzic": 20,
+"pok": 5,
+"imie": "Marian Maciej Ładomirski",
+"opis": [
+{
+"t": "ur. 02.08.1868 Tomaszowce",
+"d": [
+"ladarch40"
+]
+},
+{
+"t": "chrz. 26.08.1868 Wojniłów"
+}
+]
+},
+{
+"id": 26,
+"rodzic": 20,
+"pok": 5,
+"imie": "Helena Karolina Ładomirska",
+"opis": [
+{
+"t": "ur. 29.04.1873 Markowce",
+"d": [
+"ladarch36"
+]
+},
+{
+"t": "chrz. 01.06.1873 Tyśmienica"
+},
+{
+"t": "zm. 02.05.1918 Marianów",
+"d": [
+"golebarch"
+]
+},
+{
+"t": "poch. Sławentyn"
+},
+{
+"t": "śl. 28.09.1895 Markowce",
+"d": [
+"ladarch19"
+]
+}
+],
+"malz": {
+"imie": "m. Kazimierz Gołębski",
+"opis": [
+{
+"t": "ur. 28.03.1868 Sławentyn"
+},
+{
+"t": "zm. 19.01.1935 Lipica Górna",
+"d": [
+"golebarch12"
+]
+},
+{
+"t": "poch. Sławentyn",
+"d": [
+"golebarch2"
+]
+}
+]
+}
+},
+{
+"id": 27,
+"rodzic": 20,
+"pok": 5,
+"imie": "Seweryna Ładomirska",
+"opis": [
+{
+"t": "ur. 07.01.1875 Markowce",
+"d": [
+"ladarch17"
+]
+},
+{
+"t": "chrz. 14.02.1875 Tyśmienica"
+},
+{
+"t": "zm. 1943 Sokal"
+},
+{
+"t": "śl. 27.08.1898 Markowce",
+"d": [
+"ladarch18"
+]
+}
+],
+"malz": {
+"imie": "m. Feliks Domański",
+"opis": [
+{
+"t": "ur. 09.01.1868 Warszawa",
+"d": [
+"domarch3"
+]
+},
+{
+"t": "chrz. 29.01.1868 par. Naw. NMP"
+},
+{
+"t": "zm. 29.06.1939 Ubinie",
+"d": [
+"domarch2",
+"domarch1"
+]
+}
+]
+}
+}
+]
+}

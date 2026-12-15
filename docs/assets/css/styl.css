@@ -344,6 +344,49 @@ svg.dk-lin path{fill:none;stroke-width:1.6;stroke-opacity:.7}
 .dk-ramka{margin-left:16px;margin-right:16px}
 @media(max-width:700px){.dk-ramka{margin-left:8px;margin-right:8px}}
 
+/* =========================================================
+   DRZEWO ŁADOMIRSKICH — dodatki do wykresu pokoleń (.dl)
+   ========================================================= */
+.dl-wstep{max-width:1240px;margin:22px auto 0;padding:0 12px;text-align:center}
+.dl-podpis{margin:0 auto;max-width:560px;padding:10px 18px 8px;border-radius:20px;background:#f4ecdc;border:1px solid var(--sepia-pale)}
+.dl-podpis img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.dl-podpis figcaption{margin-top:4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia)}
+.dl-liczby{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.dl-liczby li{padding:6px 14px;border-radius:999px;background:#fff;border:1px solid var(--sepia-pale);font-size:13px;color:var(--sepia)}
+.dl-liczby b{color:var(--gold);font-weight:600}
+.dk-ramka .dk-odstep{position:absolute;top:0;height:1px;width:1px}
+.dk-pok span em{font-style:normal;color:rgba(248,244,238,.75);margin-left:8px;letter-spacing:.04em;text-transform:none}
+.dl .dk-os{padding:8px 30px 8px 15px;border-radius:16px}
+.dl .dk-os .dk-dt{margin-top:2px}
+.dk-os .dk-rl{font-size:11.5px;font-style:italic;color:var(--sepia);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
+.dk-os .dk-zn{position:absolute;right:8px;top:7px;display:flex;gap:4px;align-items:center;font-size:10.5px;color:var(--gold)}
+.dk-os .dk-zn svg{display:block}
+.dk-nq{display:inline-block;width:7px;height:7px;border-radius:50%;background:#b6453c}
+.dk-os.dk-pusta{border-style:dashed;background:#faf6ef;box-shadow:none}
+.dk-os.dk-pusta b.dk-im{font-size:28px;color:var(--sepia);text-align:center}
+.dk-os.dk-pusta .dk-dt{text-align:center}
+.dk-os.dk-niepew b.dk-im{color:#9c3b33}
+svg.dk-lin path.dk-niep{stroke-dasharray:5 5}
+.dk-karta.dl{width:min(400px,calc(100vw - 32px));max-height:min(78vh,640px)}
+.dk-karta .dk-herb{font:italic 17px var(--serif);color:var(--sepia)}
+.dk-karta.dl .dk-ln{padding-right:44px}
+.dk-karta ul.dk-op li{padding:4px 0 4px 14px;position:relative;line-height:1.4}
+.dk-karta ul.dk-op li::before{content:'';position:absolute;left:0;top:12px;width:5px;height:5px;border-radius:50%;background:var(--gold-light)}
+.dk-karta .dk-n{color:#a3392f;font-style:italic}
+.dk-karta .dk-n::after{content:' ?';font-style:normal;font-weight:600}
+.dk-karta.dl .dk-mzl{margin-top:12px;padding:12px 16px;border-radius:16px}
+.dk-karta.dl .dk-mzl strong{font:600 19px/1.2 var(--serif)}
+.dk-karta.dl .dk-mzl strong b{color:var(--gold)}
+.dk-karta a.dk-dok{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:1px 9px;border:1px solid var(--sepia-pale);border-radius:999px;font-size:11.5px;color:var(--gold);vertical-align:1px}
+.dk-karta a.dk-dok:hover{background:var(--gold-light);border-color:var(--gold-light);color:#1e1a14}
+.dk-karta .dk-uw{margin-top:12px;padding:9px 13px;border-radius:14px;background:#fbecea;color:#8a2f27;font-size:13px}
+.dk-karta .dk-podpis{margin:12px 0 0;padding:8px 10px;border-radius:14px;background:#f4ecdc}
+.dk-karta .dk-podpis img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.dk-karta .dk-podpis figcaption{font-size:11px;color:var(--sepia);margin-top:2px}
+.dl-legenda{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:0 0 10px}
+.dl-legenda>span{display:inline-flex;align-items:center;gap:6px}
+@media(max-width:700px){body.dk-zkarta{padding-bottom:50vh}.dk-karta.dl{max-height:44vh;width:auto}}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}
