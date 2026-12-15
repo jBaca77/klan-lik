@@ -33,14 +33,17 @@ miejsce i organizatora, potem zbuduj stronę.
 {
  "tytul": "Tytuł strony",
  "opis": "Jedno zdanie opisu (dla Google i podglądu linku)",
- "uklad": "tresc"
+ "uklad": "tresc",
+ "hero": { "znak": "Mała etykieta nad tytułem", "tytul_html": "Tytuł <em>strony</em>", "podtytul": "Cytat lub podtytuł" }
 }
 -->
-<div class="tresc">
-  <h1>Tytuł strony</h1>
+<div class="tresc karta">
   <p>Treść…</p>
 </div>
 ```
+
+Tytuł z pola `hero` trafia do zielonego nagłówka (tak jak na wszystkich podstronach).
+Wspólny wygląd treści (karty, zdjęcia, przyciski) jest w `docs/assets/css/styl.css`, w części „PODSTRONY”.
 
 Dopisz ją do `zrodla/menu.json`, jeśli ma być w menu.
 

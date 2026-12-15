@@ -5,72 +5,57 @@
  "zrodlo": "pamiec/miejsca-pochowku.html",
  "head": [
   "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>"
- ]
+ ],
+ "ujednolicona": true,
+ "hero": {
+  "znak": "Pielęgnując Pamięć",
+  "tytul_html": "Miejsca Pochówku"
+ }
 }
 -->
 <style>
-.legacy{
-    --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6; 
-    --ink: #1e1a14; --ink-light: #3d3628; --sepia: #7a6548; 
-    --sepia-light: #b09a7e; --sepia-pale: #e8ddd0; --gold: #9b7d4a; 
-    --gold-light: #c8a96e; --green-dark: #2c3e2d; --line: rgba(122, 101, 72, 0.2); 
-  }
-.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
-.legacy{ scroll-behavior: smooth; }
-.legacy{ font-family: "Jost", sans-serif; font-weight: 300; background-color: var(--warm-white); color: var(--ink); line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
-.legacy nav{ background-color: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 30px rgba(0,0,0,.4); }
-.legacy .nav-inner{ max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; }
-.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.3rem; letter-spacing: 3px; font-weight: 400; }
-.legacy .btn-back{ font-family: "Jost", sans-serif; color: var(--gold-light); text-decoration: none; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; transition: 0.3s; display: flex; align-items: center; gap: 8px; }
-.legacy .btn-back:hover{ color: var(--cream); }
-.legacy main{ max-width: 1200px; margin: 0 auto; padding: 60px 24px 100px; }
-.legacy .s-label{ font-size: .7rem; letter-spacing: .4em; text-transform: uppercase; color: var(--sepia-light); margin-bottom: 12px; display: block; text-align: center; }
-.legacy .s-title{ font-family: "Cormorant Garamond", serif; font-size: clamp(2.5rem, 6vw, 3.5rem); margin-bottom: 10px; color: var(--ink); text-align: center; font-weight: 300; line-height: 1.1; }
-.legacy .s-line{ width: 50px; height: 1.5px; background: var(--gold); margin: 0 auto 45px; }
-.legacy .map-layout{ display: flex; gap: 30px; align-items: flex-start; }
-.legacy .map-column{ flex: 3; min-width: 0; }
-.legacy .sidebar-column{ flex: 1; height: 550px; overflow-y: auto; background: var(--parchment); padding: 10px; border: 1px solid var(--sepia-pale); }
-.legacy .sidebar-column::-webkit-scrollbar{ width: 4px; }
-.legacy .sidebar-column::-webkit-scrollbar-thumb{ background: var(--sepia); border-radius: 2px; }
-.legacy #map{ 
-    height: 550px; width: 100%; border: 1px solid var(--sepia-pale); border-radius: 2px; margin-bottom: 20px; 
-    filter: sepia(10%) contrast(98%) brightness(98%); 
-    box-shadow: 0 15px 45px rgba(0,0,0,0.05); 
-    z-index: 1; 
-  }
-.legacy .geo-grid{ display: grid; grid-template-columns: 1fr; gap: 8px; }
-.legacy .geo-box{ 
-    background: #fff; border: 1px solid var(--sepia-pale); padding: 6px 10px; 
-    position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 2px;
-    transition: all 0.3s;
-  }
-.legacy .geo-box:hover{ border-color: var(--gold); transform: translateX(5px); }
-.legacy .ribbon{ 
-    position: absolute; top: 0; right: 15px; width: 14px; height: 28px; 
-    background: var(--gold); z-index: 2; 
-  }
-.legacy .ribbon::after{ 
-    content: ""; position: absolute; bottom: 0; left: 0; width: 0; height: 0; 
-    border-left: 7px solid transparent; border-right: 7px solid transparent; border-bottom: 5px solid #fff; 
-  }
-.legacy .box-title{ font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 0.9rem; color: var(--ink); padding-right: 25px; line-height: 1.2; }
-.legacy .box-rod{ font-family: "Jost", sans-serif; font-size: 0.55rem; color: var(--sepia); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; margin-top: 4px; }
-.legacy .box-actions{ display: flex; justify-content: space-between; align-items: center; margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--line); }
-.legacy .btn-locate{ font-size: 0.6rem; color: var(--sepia); cursor: pointer; text-transform: uppercase; font-weight: 600; letter-spacing: 1px; transition: 0.3s; }
-.legacy .btn-locate:hover{ color: var(--gold); }
-.legacy .btn-more{ font-size: 0.6rem; background: var(--ink); color: var(--cream); padding: 3px 10px; text-decoration: none; text-transform: uppercase; letter-spacing: 1px; border-radius: 1px; transition: 0.3s; }
-.legacy .btn-more:hover{ background: var(--gold); }
-.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.85rem; letter-spacing: 1px; margin-top: 80px; }
-@media (max-width: 900px) {.legacy main{ padding: 40px 24px 60px; }
-.legacy .map-layout{ flex-direction: column; }
-.legacy .map-column{ width: 100%; }
-.legacy .sidebar-column{ height: 400px; width: 100%; }
-.legacy #map{ height: 400px; }}
+.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--ink-light:#3d3628;--sepia:#7a6548;--sepia-light:#b09a7e;--sepia-pale:#e8ddd0;--gold:#9b7d4a;--gold-light:#c8a96e;--green-dark:#2c3e2d;--line:rgba(122, 101, 72, 0.2)}
+.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
+.legacy{scroll-behavior:smooth}
+.legacy{font-family:"Jost", sans-serif;font-weight:400;color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.legacy nav{background-color:var(--ink);position:sticky;top:0;z-index:1000;box-shadow:0 4px 30px rgba(0,0,0,.4)}
+.legacy .nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
+.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.3rem;letter-spacing:3px;font-weight:400}
+.legacy .btn-back{font-family:"Jost", sans-serif;color:var(--gold-light);text-decoration:none;font-size:0.85rem;text-transform:uppercase;letter-spacing:2px;transition:0.3s;display:flex;align-items:center;gap:8px}
+.legacy .btn-back:hover{color:var(--cream)}
+.legacy main{max-width:1200px;margin:0 auto;padding:60px 24px 100px}
+.legacy .s-label{font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:var(--sepia-light);margin-bottom:12px;display:block;text-align:center}
+.legacy .s-title{font-family:"Cormorant Garamond", serif;font-size:clamp(2.5rem, 6vw, 3.5rem);margin-bottom:10px;color:var(--ink);text-align:center;font-weight:300;line-height:1.1}
+.legacy .s-line{width:50px;height:1.5px;background:var(--gold);margin:0 auto 45px}
+.legacy .map-layout{display:flex;gap:30px;align-items:flex-start}
+.legacy .map-column{flex:3;min-width:0}
+.legacy .sidebar-column{flex:1;height:550px;overflow-y:auto;background:var(--parchment);padding:10px;border:1px solid rgba(232,221,208,.55);border-radius:22px}
+.legacy .sidebar-column::-webkit-scrollbar{width:4px}
+.legacy .sidebar-column::-webkit-scrollbar-thumb{background:var(--sepia);border-radius:16px}
+.legacy #map{height:550px;width:100%;border:1px solid var(--sepia-pale);border-radius:20px;margin-bottom:20px;filter:sepia(10%) contrast(98%) brightness(98%);box-shadow:0 15px 45px rgba(0,0,0,0.05);z-index:1}
+.legacy .geo-grid{display:grid;grid-template-columns:1fr;gap:8px}
+.legacy .geo-box{background:#fff;border:1px solid rgba(232,221,208,.55);padding:6px 10px;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:2px;transition:all 0.3s;border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
+.legacy .geo-box:hover{border-color:var(--gold);transform:translateX(5px)}
+.legacy .ribbon{position:absolute;top:0;right:15px;width:14px;height:28px;background:var(--gold);z-index:2}
+.legacy .ribbon::after{content:"";position:absolute;bottom:0;left:0;width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:5px solid #fff}
+.legacy .box-title{font-family:"Cormorant Garamond", serif;font-weight:600;font-size:0.9rem;color:var(--ink);padding-right:25px;line-height:1.2}
+.legacy .box-rod{font-family:"Jost", sans-serif;font-size:0.55rem;color:var(--sepia);text-transform:uppercase;letter-spacing:1px;margin-bottom:2px;margin-top:4px}
+.legacy .box-actions{display:flex;justify-content:space-between;align-items:center;margin-top:5px;padding-top:5px;border-top:1px solid var(--line)}
+.legacy .btn-locate{font-size:0.6rem;color:var(--sepia);cursor:pointer;text-transform:uppercase;font-weight:600;letter-spacing:1px;transition:0.3s}
+.legacy .btn-locate:hover{color:var(--gold)}
+.legacy .btn-more{font-size:0.6rem;background:var(--ink);color:var(--cream);padding:3px 10px;text-decoration:none;text-transform:uppercase;letter-spacing:1px;border-radius:999px;transition:0.3s}
+.legacy .btn-more:hover{background:var(--gold);border-radius:999px}
+.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:80px 24px;font-size:0.85rem;letter-spacing:1px;margin-top:80px}
+@media (max-width: 900px) {.legacy main{padding:40px 24px 60px}
+.legacy .map-layout{flex-direction:column}
+.legacy .map-column{width:100%}
+.legacy .sidebar-column{height:400px;width:100%}
+.legacy #map{height:400px}}
 </style>
 <main>
-<span class="s-label">Pielęgnując Pamięć</span>
-<h2 class="s-title">Miejsca Pochówku</h2>
-<div class="s-line"></div>
+
+
+
 <div class="map-layout">
 <div class="map-column">
 <div id="map"></div>

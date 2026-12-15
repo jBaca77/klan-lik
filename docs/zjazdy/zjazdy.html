@@ -23,188 +23,83 @@
     </div>
   </div>
   <nav class="okruszki" aria-label="Okruszki"><ol><li><a href="../index.html">Strona główna</a></li><li aria-current="page">Kronika Zjazdów</li></ol></nav>
+  <div class="hero-pod"><span class="hero__znak">Pół wieku tradycji spotkań</span><h1>Kronika Zjazdów</h1><p class="hero-pod__cytat">„Spotykamy się nie tylko po to, by wspominać przeszłość, ale by wspólnie budować mosty ku przyszłym pokoleniom.” — Kronika Rodowa L&amp;K</p></div>
 </header>
 
 <div id="tresc" class="legacy">
 <style>
-.legacy{
-    --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
-    --ink: #1e1a14; --ink-light: #3d3628; --sepia: #7a6548;
-    --sepia-light: #b09a7e; --sepia-pale: #e8ddd0; --gold: #9b7d4a;
-    --gold-light: #c8a96e; --green-dark: #2c3e2d; --line: rgba(122, 101, 72, 0.2);
-    
-    --c-ladomirscy: #fcc000; --c-krainscy: #cc0000; --c-domanscy: #2d7a2d;
-  }
-.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
-.legacy{ scroll-behavior: smooth; }
-.legacy{ font-family: "Jost", sans-serif; font-weight: 300; background-color: var(--warm-white); color: var(--ink); line-height: 1.7; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
-.legacy a:focus-visible, .legacy button:focus-visible{ outline: 2px solid var(--gold); outline-offset: 4px; }
-.legacy header{ background-color: var(--green-dark); color: var(--cream); text-align: center; padding: 120px 24px 100px; position: relative; overflow: hidden; }
-.legacy header::before{ content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px), repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px); pointer-events: none; }
-.legacy .header-ornament{ font-family: "Cormorant Garamond", serif; font-size: 13px; letter-spacing: .4em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 25px; display: block; position: relative; z-index: 1; }
-.legacy header h1{ font-family: "Cormorant Garamond", serif; font-weight: 300; font-size: clamp(2.8rem, 7vw, 5.2rem); line-height: 1; margin-bottom: 20px; position: relative; z-index: 1; }
-.legacy .header-quote{ font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.2rem; color: rgba(248,244,238,.7); max-width: 650px; margin: 0 auto; position: relative; z-index: 1; line-height: 1.5; }
-.legacy nav{ background-color: var(--ink); position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 30px rgba(0,0,0,.4); }
-.legacy .nav-inner{ max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; }
-.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.3rem; letter-spacing: 3px; font-weight: 400; }
-.legacy .menu-btn{ background: none; border: none; cursor: pointer; display: flex; flex-direction: column; gap: 6px; z-index: 1100; padding: 5px; }
-.legacy .menu-btn span{ display: block; width: 30px; height: 1.5px; background: var(--gold-light); transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
-.legacy .drawer{ 
-    position: fixed; top: 0; right: -340px; width: 340px; height: 100vh; 
-    background: var(--ink); z-index: 1050; padding: 50px 0; 
-    transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1); 
-    box-shadow: -15px 0 40px rgba(0,0,0,0.6); 
-    display: flex; flex-direction: column; overflow-y: auto;
-  }
-.legacy .drawer::-webkit-scrollbar{ width: 4px; }
-.legacy .drawer::-webkit-scrollbar-thumb{ background: var(--sepia); border-radius: 10px; }
-.legacy .drawer.open{ right: 0; }
-.legacy .drawer-header{ padding: 0 40px 35px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 25px; }
-.legacy .drawer-header span{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-transform: uppercase; letter-spacing: 4px; font-size: 0.7rem; display: block; margin-bottom: 8px; opacity: 0.8; }
-.legacy .drawer-header h2{ font-family: "Cormorant Garamond", serif; color: var(--cream); font-size: 1.8rem; font-weight: 300; letter-spacing: 1px; }
-.legacy .drawer-links{ list-style: none; padding: 0 25px; }
-.legacy .drawer-links li{ margin-bottom: 4px; }
-.legacy .drawer-links a{ 
-    color: rgba(248,244,238, 0.85); text-decoration: none; font-size: 0.85rem; 
-    text-transform: uppercase; letter-spacing: 2px; padding: 14px 25px; 
-    display: block; transition: all 0.3s; position: relative; border-radius: 2px;
-  }
-.legacy .drawer-links a::before{ content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 0; height: 50%; background: var(--gold); transition: 0.3s; }
-.legacy .drawer-links a:hover{ color: var(--gold-light); background: rgba(255,255,255,0.04); padding-left: 35px; }
-.legacy .drawer-links a:hover::before{ width: 3px; }
-.legacy .drawer-links a.active{
-    color: var(--gold-light);
-    background: rgba(255,255,255,0.06);
-    padding-left: 35px;
-  }
-.legacy .drawer-links a.active::before{
-    width: 3px;
-  }
-.legacy .drawer-footer{ margin-top: auto; padding: 40px; border-top: 1px solid rgba(255,255,255,0.05); }
-.legacy .drawer-footer p{ font-size: 0.6rem; color: var(--sepia-light); letter-spacing: 2px; text-transform: uppercase; opacity: 0.6; }
-.legacy .overlay{ position: fixed; inset: 0; background: rgba(10, 8, 6, 0.75); backdrop-filter: blur(6px); z-index: 1040; opacity: 0; pointer-events: none; transition: 0.4s; }
-.legacy .overlay.active{ opacity: 1; pointer-events: auto; }
-.legacy main{ max-width: 1100px; margin: 0 auto; padding: 80px 24px; }
-.legacy .s-label{ font-size: .7rem; letter-spacing: .4em; text-transform: uppercase; color: var(--sepia-light); margin-bottom: 12px; display: block; text-align: center; }
-.legacy .s-title{ font-family: "Cormorant Garamond", serif; font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 10px; color: var(--ink); text-align: center; font-weight: 400; }
-.legacy .s-line{ width: 60px; height: 1.5px; background: var(--gold); margin: 0 auto 45px; }
-.legacy #map{ 
-    height: 550px; width: 100%; border: 1px solid var(--sepia-pale); 
-    margin-bottom: 30px; border-radius: 2px;
-    filter: sepia(15%) contrast(95%) brightness(98%);
-    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
-    z-index: 1;
-  }
-.legacy .leaflet-interactive{ cursor: pointer !important; }
-.legacy .map-marker-dot{
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    border: 1.5px solid #fff;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.25);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: "Jost", sans-serif;
-    font-size: 9px;
-    font-weight: 500;
-    color: #fff;
-    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s;
-  }
-.legacy .leaflet-marker-inner-hover:hover .map-marker-dot{
-    transform: scale(1.15);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.35);
-  }
-.legacy .legend{ 
-    display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; 
-    margin-bottom: 60px; padding: 25px; background: var(--cream); 
-    border: 1px solid var(--line);
-  }
-.legacy .leg-item{ display: flex; align-items: center; gap: 10px; font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: var(--sepia); font-weight: 500; }
-.legacy .dot{ width: 12px; height: 12px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.1); }
-.legacy .z-grid{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
-.legacy .z-row{
-    background: var(--cream);
-    border: 1px solid var(--sepia-pale);
-    padding: 16px 24px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    text-decoration: none;
-    color: inherit;
-    transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
-    position: relative;
-    overflow: hidden;
-  }
-.legacy .z-row::before{
-    content: "";
-    position: absolute;
-    left: 0; top: 0; bottom: 0;
-    width: 4px;
-    background: var(--row-color);
-    transition: width 0.3s;
-  }
-.legacy .z-row:hover, .legacy .z-row:focus-visible{
-    background-color: #fff;
-    border-color: var(--gold-light);
-    transform: translateX(4px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
-  }
-.legacy .z-row:hover::before, .legacy .z-row:focus-visible::before{ width: 8px; }
-.legacy .badge-lecie{
-    background: var(--gold);
-    color: var(--warm-white);
-    font-family: "Cormorant Garamond", serif;
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    padding: 3px 10px;
-    border-radius: 4px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    white-space: nowrap;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-  }
-.legacy .badge-lecie svg{
-    width: 10px;
-    height: 10px;
-    fill: currentColor;
-  }
-.legacy .z-row-left{ display: flex; align-items: center; gap: 20px; }
-.legacy .z-row-num{ 
-    font-family: "Cormorant Garamond", serif; 
-    font-size: 1.5rem; 
-    color: var(--ink-light); 
-    font-weight: 500;
-    min-width: 45px;
-  }
-.legacy .z-row-title{ display: flex; flex-direction: column; }
-.legacy .z-row-title strong{ font-family: "Cormorant Garamond", serif; font-size: 1.3rem; font-weight: 500; line-height: 1.2; margin-bottom: 2px; }
-.legacy .z-row-title span{ font-size: 0.85rem; color: var(--sepia); font-style: italic; }
-.legacy .z-row-right{ text-align: right; }
-.legacy .z-row-year{ font-weight: 500; font-size: 1.1rem; color: var(--ink); }
-.legacy .z-row-clan{ font-size: 0.65rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 600; margin-top: 2px; }
-.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.85rem; letter-spacing: 1px; margin-top: 100px; }
-@media (max-width: 900px) {.legacy .drawer{ width: 100%; right: -100%; }
-.legacy main{ padding: 50px 24px; }
-.legacy #map{ height: 400px; }
-.legacy .z-grid{ grid-template-columns: 1fr; }}
-@media (max-width: 480px) {.legacy .z-row{ padding: 14px 12px; }
-.legacy .z-row-left{ gap: 10px; }
-.legacy .z-row-num{ min-width: 30px; font-size: 1.2rem; }
-.legacy .z-row-title strong{ font-size: 1.1rem; }
-.legacy .badge-lecie{ font-size: 0.6rem; padding: 2px 6px; letter-spacing: 1px; }
-.legacy .badge-lecie svg{ width: 8px; height: 8px; }}
+.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--ink-light:#3d3628;--sepia:#7a6548;--sepia-light:#b09a7e;--sepia-pale:#e8ddd0;--gold:#9b7d4a;--gold-light:#c8a96e;--green-dark:#2c3e2d;--line:rgba(122, 101, 72, 0.2);--c-ladomirscy:#fcc000;--c-krainscy:#cc0000;--c-domanscy:#2d7a2d}
+.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
+.legacy{scroll-behavior:smooth}
+.legacy{font-family:"Jost", sans-serif;font-weight:400;color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.legacy a:focus-visible, .legacy button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.legacy header{background-color:var(--green-dark);color:var(--cream);text-align:center;padding:120px 24px 100px;position:relative;overflow:hidden}
+.legacy header::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px), repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px);pointer-events:none}
+.legacy .header-ornament{font-family:"Cormorant Garamond", serif;font-size:13px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold-light);margin-bottom:25px;display:block;position:relative;z-index:1}
+.legacy header h1{font-family:"Cormorant Garamond", serif;font-weight:300;font-size:clamp(2.8rem, 7vw, 5.2rem);line-height:1;margin-bottom:20px;position:relative;z-index:1}
+.legacy .header-quote{font-family:"Cormorant Garamond", serif;font-style:italic;font-size:1.2rem;color:rgba(248,244,238,.7);max-width:650px;margin:0 auto;position:relative;z-index:1;line-height:1.5}
+.legacy nav{background-color:var(--ink);position:sticky;top:0;z-index:1000;box-shadow:0 4px 30px rgba(0,0,0,.4)}
+.legacy .nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
+.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.3rem;letter-spacing:3px;font-weight:400}
+.legacy .menu-btn{background:none;border:none;cursor:pointer;display:flex;flex-direction:column;gap:6px;z-index:1100;padding:5px;border-radius:999px}
+.legacy .menu-btn span{display:block;width:30px;height:1.5px;background:var(--gold-light);transition:0.4s cubic-bezier(0.4, 0, 0.2, 1);border-radius:999px}
+.legacy .drawer{position:fixed;top:0;right:-340px;width:340px;height:100vh;background:var(--ink);z-index:1050;padding:50px 0;transition:0.5s cubic-bezier(0.4, 0, 0.2, 1);box-shadow:-15px 0 40px rgba(0,0,0,0.6);display:flex;flex-direction:column;overflow-y:auto}
+.legacy .drawer::-webkit-scrollbar{width:4px}
+.legacy .drawer::-webkit-scrollbar-thumb{background:var(--sepia);border-radius:10px}
+.legacy .drawer.open{right:0}
+.legacy .drawer-header{padding:0 40px 35px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:25px}
+.legacy .drawer-header span{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-transform:uppercase;letter-spacing:4px;font-size:0.7rem;display:block;margin-bottom:8px;opacity:0.8}
+.legacy .drawer-header h2{font-family:"Cormorant Garamond", serif;color:var(--cream);font-size:1.8rem;font-weight:300;letter-spacing:1px}
+.legacy .drawer-links{list-style:none;padding:0 25px}
+.legacy .drawer-links li{margin-bottom:4px}
+.legacy .drawer-links a{color:rgba(248,244,238, 0.85);text-decoration:none;font-size:0.85rem;text-transform:uppercase;letter-spacing:2px;padding:14px 25px;display:block;transition:all 0.3s;position:relative;border-radius:20px}
+.legacy .drawer-links a::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:0;height:50%;background:var(--gold);transition:0.3s}
+.legacy .drawer-links a:hover{color:var(--gold-light);background:rgba(255,255,255,0.04);padding-left:35px}
+.legacy .drawer-links a:hover::before{width:3px}
+.legacy .drawer-links a.active{color:var(--gold-light);background:rgba(255,255,255,0.06);padding-left:35px}
+.legacy .drawer-links a.active::before{width:3px}
+.legacy .drawer-footer{margin-top:auto;padding:40px;border-top:1px solid rgba(255,255,255,0.05)}
+.legacy .drawer-footer p{font-size:0.6rem;color:var(--sepia-light);letter-spacing:2px;text-transform:uppercase;opacity:0.6}
+.legacy .overlay{position:fixed;inset:0;background:rgba(10, 8, 6, 0.75);backdrop-filter:blur(6px);z-index:1040;opacity:0;pointer-events:none;transition:0.4s}
+.legacy .overlay.active{opacity:1;pointer-events:auto}
+.legacy main{max-width:1100px;margin:0 auto;padding:80px 24px}
+.legacy .s-label{font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:var(--sepia-light);margin-bottom:12px;display:block;text-align:center}
+.legacy .s-title{font-family:"Cormorant Garamond", serif;font-size:clamp(2rem, 5vw, 2.8rem);margin-bottom:10px;color:var(--ink);text-align:center;font-weight:400}
+.legacy .s-line{width:60px;height:1.5px;background:var(--gold);margin:0 auto 45px}
+.legacy #map{height:550px;width:100%;border:1px solid var(--sepia-pale);margin-bottom:30px;border-radius:20px;filter:sepia(15%) contrast(95%) brightness(98%);box-shadow:0 10px 40px rgba(0,0,0,0.05);z-index:1}
+.legacy .leaflet-interactive{cursor:pointer !important}
+.legacy .map-marker-dot{width:22px;height:22px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,0.25);display:flex;align-items:center;justify-content:center;font-family:"Jost", sans-serif;font-size:9px;font-weight:500;color:#fff;transition:transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s}
+.legacy .leaflet-marker-inner-hover:hover .map-marker-dot{transform:scale(1.15);box-shadow:0 4px 10px rgba(0,0,0,0.35)}
+.legacy .legend{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin-bottom:60px;padding:25px;background:#fff;border:1px solid rgba(232,221,208,.55);border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
+.legacy .leg-item{display:flex;align-items:center;gap:10px;font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;color:var(--sepia);font-weight:500}
+.legacy .dot{width:12px;height:12px;border-radius:50%;border:1px solid rgba(0,0,0,0.1)}
+.legacy .z-grid{display:grid;grid-template-columns:repeat(2, 1fr);gap:15px}
+.legacy .z-row{background:#fff;border:1px solid rgba(232,221,208,.55);padding:16px 24px;display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:inherit;transition:all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);position:relative;overflow:hidden;border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
+.legacy .z-row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--row-color);transition:width 0.3s}
+.legacy .z-row:hover, .legacy .z-row:focus-visible{background-color:#fff;border-color:var(--gold-light);transform:translateX(4px);box-shadow:0 8px 20px rgba(0,0,0,0.04)}
+.legacy .z-row:hover::before, .legacy .z-row:focus-visible::before{width:8px}
+.legacy .badge-lecie{background:var(--gold);color:var(--warm-white);font-family:"Cormorant Garamond", serif;font-size:0.7rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:3px 10px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
+.legacy .badge-lecie svg{width:10px;height:10px;fill:currentColor}
+.legacy .z-row-left{display:flex;align-items:center;gap:20px}
+.legacy .z-row-num{font-family:"Cormorant Garamond", serif;font-size:1.5rem;color:var(--ink-light);font-weight:500;min-width:45px}
+.legacy .z-row-title{display:flex;flex-direction:column}
+.legacy .z-row-title strong{font-family:"Cormorant Garamond", serif;font-size:1.3rem;font-weight:500;line-height:1.2;margin-bottom:2px}
+.legacy .z-row-title span{font-size:0.85rem;color:var(--sepia);font-style:italic}
+.legacy .z-row-right{text-align:right}
+.legacy .z-row-year{font-weight:500;font-size:1.1rem;color:var(--ink)}
+.legacy .z-row-clan{font-size:0.65rem;text-transform:uppercase;letter-spacing:2px;font-weight:600;margin-top:2px}
+.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:80px 24px;font-size:0.85rem;letter-spacing:1px;margin-top:100px}
+@media (max-width: 900px) {.legacy .drawer{width:100%;right:-100%}
+.legacy main{padding:50px 24px}
+.legacy #map{height:400px}
+.legacy .z-grid{grid-template-columns:1fr}}
+@media (max-width: 480px) {.legacy .z-row{padding:14px 12px}
+.legacy .z-row-left{gap:10px}
+.legacy .z-row-num{min-width:30px;font-size:1.2rem}
+.legacy .z-row-title strong{font-size:1.1rem}
+.legacy .badge-lecie{font-size:0.6rem;padding:2px 6px;letter-spacing:1px;border-radius:999px}
+.legacy .badge-lecie svg{width:8px;height:8px}}
 </style>
-<header>
-<span class="header-ornament">Pół wieku tradycji spotkań</span>
-<h1>Kronika Zjazdów</h1>
-<p class="header-quote">„Spotykamy się nie tylko po to, by wspominać przeszłość, ale by wspólnie budować mosty ku przyszłym pokoleniom.” — Kronika Rodowa L&amp;K</p>
-</header>
-
 
 <main>
 <section aria-labelledby="mapa-tytul">

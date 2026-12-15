@@ -105,6 +105,21 @@ def popraw_png(t):
         t = t.replace(a, b)
     return t
 
+def zbuduj_hero(dane):
+    h = dane.get('hero')
+    if not h:
+        return ''
+    e = html.escape
+    czesci = ['<div class="hero-pod">']
+    if h.get('znak'):
+        czesci.append(f'<span class="hero__znak">{e(h["znak"])}</span>')
+    czesci.append(f'<h1>{h["tytul_html"]}</h1>')
+    if h.get('podtytul'):
+        autor = f' <span class="hero-pod__autor">— {e(h["autor"])}</span>' if h.get('autor') else ''
+        czesci.append(f'<p class="hero-pod__cytat">{e(h["podtytul"])}{autor}</p>')
+    czesci.append('</div>')
+    return ''.join(czesci)
+
 def tekst_do_indeksu(t):
     t = re.sub(r'<(script|style)\b.*?</\1>', ' ', t, flags=re.S | re.I)
     t = re.sub(r'<[^>]+>', ' ', t)
@@ -124,6 +139,8 @@ def main():
             root = root_dla(rel)
             uklad = dane.get('uklad', 'legacy')
             tytul = dane.get('tytul') or rel
+            if dane.get('hero') and len(tytul) > 70:
+                tytul = re.sub('<[^>]+>', '', dane['hero']['tytul_html'])
             # skrypty strony (w treści na końcu) zostają tam, gdzie są
             tresc = popraw_png(tresc).replace('{{ROOT}}', root)
             for k, v in ZJAZD.items():
@@ -139,7 +156,7 @@ def main():
                 klasa_main = ''
                 tytul_pelny = tytul
             else:
-                naglowek = NAGLOWEK.replace('{{OKRUSZKI}}', zbuduj_okruszki(rel, root, tytul.split(':')[0] if len(tytul) > 60 else tytul, dane))
+                naglowek = NAGLOWEK.replace('{{HERO}}', zbuduj_hero(dane)).replace('{{OKRUSZKI}}', zbuduj_okruszki(rel, root, tytul.split(':')[0] if len(tytul) > 60 else tytul, dane))
                 klasa_main = 'legacy' if uklad == 'legacy' else ''
                 tytul_pelny = f'{tytul} | Klan Ładomirskich i Kraińskich'
             strona = (SZABLON

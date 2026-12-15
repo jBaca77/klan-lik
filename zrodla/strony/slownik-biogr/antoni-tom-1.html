@@ -3,194 +3,92 @@
  "tytul": "Fedorowiczowie z Klebanówki i Kamionek",
  "opis": "",
  "zrodlo": "slownik-biogr/antoni-tom-1.html",
- "head": []
+ "head": [],
+ "hero": {
+  "tytul_html": "Fedorowiczowie z Klebanówki i Kamionek",
+  "znak": "Historia Rodzinna • Linia Kraińskich",
+  "podtytul": "Zofia z Kraińskich i Aleksander Fedorowicz"
+ },
+ "ujednolicona": true
 }
 -->
 <style>
-.legacy{
-            --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
-            --ink: #1e1a14; --sepia: #7a6548; --gold: #9b7d4a; --gold-light: #c8a96e;
-            --line: rgba(122, 101, 72, 0.2);
-            --sepia-pale: #e8ddd0;
-        }
-.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
-.legacy{ font-family: "Jost", sans-serif; background-color: var(--warm-white); color: var(--ink); line-height: 1.8; }
-.legacy nav{ background-color: var(--ink); padding: 16px 24px; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid var(--gold); }
-.legacy .nav-inner{ max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
-.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.2rem; letter-spacing: 2px; }
-.legacy .back-link{ color: var(--cream); text-decoration: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; }
-.legacy .profile-header{ max-width: 1000px; margin: 60px auto; padding: 0 24px; display: grid; grid-template-columns: 350px 1fr; gap: 50px; align-items: center; }
-.legacy .main-photo-frame{ background: white; padding: 15px; border: 1px solid var(--line); box-shadow: 15px 15px 0px var(--parchment); }
-.legacy .main-photo-frame img{ width: 100%; height: auto; display: block; filter: sepia(15%); }
-.legacy .header-info h1{ font-family: "Cormorant Garamond", serif; font-size: 2.8rem; font-weight: 300; margin-bottom: 10px; line-height: 1.1; }
-.legacy .header-info .subtitle{ font-family: "Cormorant Garamond", serif; font-size: 1.4rem; color: var(--gold); font-style: italic; display: block; margin-bottom: 20px; }
-.legacy .meta-tag{ font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; color: var(--sepia); display: block; margin-bottom: 5px; }
-.legacy .content-wrap{ max-width: 850px; margin: 0 auto; padding: 0 24px; }
-.legacy .bio-para{ margin-bottom: 25px; text-align: justify; font-size: 1.1rem; }
-.legacy .bio-para:first-of-type::first-letter{ float: left; font-family: "Cormorant Garamond", serif; font-size: 4.5rem; line-height: 0.8; padding: 8px 12px 4px 0; color: var(--gold); font-weight: 300; }
-.legacy .bio-para a{ color: var(--gold); text-decoration: none; font-weight: 500; transition: color 0.3s; }
-.legacy .bio-para a:hover{ color: var(--ink); text-decoration: underline; }
-.legacy .inline-photo{ margin: 45px 0; text-align: center; clear: both; }
-.legacy .inline-photo img{ max-width: 100%; height: auto; border: 1px solid var(--line); padding: 10px; background: white; }
-.legacy .caption{ display: block; margin-top: 10px; font-family: "Cormorant Garamond", serif; font-style: italic; color: var(--sepia); font-size: 1rem; }
-.legacy .descendants{ margin-top: 80px; border-top: 2px solid var(--gold-light); padding-top: 40px; }
-.legacy .descendants h2{ font-family: "Cormorant Garamond", serif; font-size: 2.2rem; margin-bottom: 40px; text-align: center; }
-.legacy .child-item{ 
-            background: var(--cream); 
-            border: 1px solid var(--sepia-pale); 
-            border-radius: 6px; 
-            padding: 35px; 
-            margin-bottom: 35px; 
-            transition: all 0.3s ease;
-        }
-.legacy .child-item:hover{
-            border-color: var(--gold);
-            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
-            transform: translateY(-2px);
-        }
-.legacy .child-item h3{ 
-            font-family: "Cormorant Garamond", serif; 
-            font-size: 1.8rem; 
-            color: var(--gold); 
-            margin-bottom: 20px; 
-            border-bottom: 1px solid var(--sepia-pale); 
-            padding-bottom: 10px; 
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-.legacy .child-layout{
-            display: flex;
-            gap: 35px;
-            align-items: flex-start;
-        }
-.legacy .child-text{
-            flex: 1;
-            font-size: 1.05rem;
-            color: #444;
-            text-align: justify;
-        }
-.legacy .child-text p{ margin-bottom: 15px; }
-.legacy .child-text p:last-child{ margin-bottom: 0; }
-.legacy .child-media{
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-            gap: 20px;
-            flex-shrink: 0;
-            width: 100%;
-            max-width: 420px;
-        }
-.legacy .child-media.single{ max-width: 240px; grid-template-columns: 1fr; }
-.legacy .child-img-wrapper{
-            background: white;
-            padding: 10px;
-            border: 1px solid var(--line);
-            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
-            display: flex;
-            flex-direction: column;
-        }
-.legacy .child-img-wrapper img{
-            width: 100%;
-            aspect-ratio: 3/4;
-            object-fit: cover;
-            filter: sepia(15%) grayscale(20%);
-            transition: filter 0.3s ease;
-        }
-.legacy .child-img-wrapper:hover img{ filter: sepia(0%) grayscale(0%); }
-.legacy .child-img-caption{
-            font-family: "Cormorant Garamond", serif;
-            font-style: italic;
-            color: var(--sepia);
-            font-size: 0.9rem;
-            text-align: center;
-            margin-top: 10px;
-            line-height: 1.3;
-        }
-.legacy .note-box{ 
-            background: var(--cream); 
-            border: 1px solid var(--sepia-pale); 
-            padding: 35px 35px 35px 65px; 
-            margin: 50px 0; 
-            font-style: italic; 
-            position: relative;
-            transition: all 0.3s ease;
-            text-align: justify;
-            z-index: 1;
-        }
-.legacy .note-box:hover{ border-color: var(--gold); }
-.legacy .note-box::before{ 
-            content: "“"; 
-            font-family: "Cormorant Garamond", serif; 
-            font-size: 5rem; 
-            color: var(--parchment); 
-            position: absolute; 
-            top: 40px; 
-            left: 15px; 
-            line-height: 0;
-            z-index: -1;
-        }
-.legacy .note-inline{
-            background: var(--parchment);
-            padding: 10px 20px;
-            border-left: 3px solid var(--gold);
-            font-style: italic;
-            font-size: 0.95rem;
-            margin-bottom: 20px;
-            display: inline-block;
-        }
-.legacy .pictogram-link{
-            display: inline-flex; align-items: center; justify-content: center; vertical-align: middle;
-            color: var(--gold); text-decoration: none; transition: all 0.3s ease;
-            background: var(--warm-white); border: 1px solid var(--sepia-pale); border-radius: 4px; padding: 4px;
-        }
-.legacy .pictogram-link:hover{
-            border-color: var(--gold); background: white; transform: translateY(-2px); box-shadow: 0 2px 4px rgba(0,0,0,0.05); color: var(--gold-light);
-        }
-.legacy .pictogram-link svg{ width: 16px; height: 16px; }
-.legacy .source-note{ background: #f0ede6; padding: 30px; margin: 40px 0; border-left: 4px solid var(--gold); font-size: 1rem; position: relative; text-align: center;}
-.legacy .editorial-note{ 
-            display: block; margin-top: 20px; font-size: 0.75rem; color: #a09a90; font-style: italic; border-top: 1px solid rgba(0,0,0,0.05); padding-top: 10px;
-        }
-.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.3); text-align: center; padding: 60px 24px; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; margin-top: 100px; }
-.legacy .menu-toggle{ display: none; background: none; border: none; color: var(--gold-light); font-size: 1.8rem; cursor: pointer; }
-.legacy .drawer-overlay{ position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(30, 26, 20, 0.8); z-index: 1001; opacity: 0; visibility: hidden; transition: 0.3s; }
-.legacy .drawer-overlay.active{ opacity: 1; visibility: visible; }
-.legacy .drawer{ position: fixed; top: 0; right: -300px; width: 300px; max-width: 80vw; height: 100%; background: var(--warm-white); z-index: 1002; transition: 0.3s ease-in-out; padding: 40px 24px; box-shadow: -5px 0 20px rgba(0,0,0,0.1); overflow-y: auto; }
-.legacy .drawer.active{ right: 0; }
-.legacy .drawer-close{ background: none; border: none; font-size: 1.5rem; color: var(--ink); cursor: pointer; position: absolute; top: 20px; right: 24px; }
-.legacy .drawer-menu{ list-style: none; margin-top: 40px; }
-.legacy .drawer-menu li{ margin-bottom: 20px; }
-.legacy .drawer-menu a{ text-decoration: none; color: var(--ink); font-size: 1.2rem; font-family: "Cormorant Garamond", serif; transition: color 0.2s; }
-@media (max-width: 900px) {.legacy .child-layout{ flex-direction: column; }
-.legacy .child-media{ max-width: 100%; order: -1; margin-bottom: 10px; }
-.legacy .child-media.single{ max-width: 300px; margin: 0 auto 20px auto; }}
-@media (max-width: 800px) {.legacy .profile-header{ grid-template-columns: 1fr; text-align: center; }
-.legacy .main-photo-frame{ max-width: 300px; margin: 0 auto 30px; }
-.legacy .bio-para{ text-align: left; }
-.legacy .nav-inner .back-link{ display: none; }
-.legacy .menu-toggle{ display: block; }}
-@media (max-width: 600px) {.legacy .child-item{ padding: 20px; }
-.legacy .note-box{ padding: 25px 20px 25px 45px; }
-.legacy .note-box::before{ font-size: 4rem; top: 30px; left: 10px; }}
+.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--sepia:#7a6548;--gold:#9b7d4a;--gold-light:#c8a96e;--line:rgba(122, 101, 72, 0.2);--sepia-pale:#e8ddd0}
+.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
+.legacy{font-family:"Jost", sans-serif;color:var(--ink);line-height:1.8}
+.legacy nav{background-color:var(--ink);padding:16px 24px;position:sticky;top:0;z-index:1000;border-bottom:1px solid var(--gold)}
+.legacy .nav-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.2rem;letter-spacing:2px}
+.legacy .back-link{color:var(--cream);text-decoration:none;font-size:0.75rem;text-transform:uppercase;letter-spacing:1px}
+.legacy .profile-header{max-width:1000px;margin:60px auto;padding:0 24px;display:grid;grid-template-columns:350px 1fr;gap:50px;align-items:center}
+.legacy .main-photo-frame{background:white;padding:15px;border:1px solid rgba(232,221,208,.55);box-shadow:15px 15px 0px var(--parchment);border-radius:16px}
+.legacy .main-photo-frame img{width:100%;height:auto;display:block;filter:sepia(15%);border-radius:16px}
+.legacy .header-info h1{font-family:"Cormorant Garamond", serif;font-size:2.8rem;font-weight:300;margin-bottom:10px;line-height:1.1}
+.legacy .header-info .subtitle{font-family:"Cormorant Garamond", serif;font-size:1.4rem;color:var(--gold);font-style:italic;display:block;margin-bottom:20px}
+.legacy .meta-tag{font-size:0.7rem;text-transform:uppercase;letter-spacing:3px;color:var(--sepia);display:block;margin-bottom:5px}
+.legacy .content-wrap{max-width:850px;margin:0 auto;padding:0 24px}
+.legacy .bio-para{margin-bottom:25px;text-align:justify;font-size:1.1rem}
+.legacy .bio-para:first-of-type::first-letter{float:left;font-family:"Cormorant Garamond", serif;font-size:4.5rem;line-height:0.8;padding:8px 12px 4px 0;color:var(--gold);font-weight:300}
+.legacy .bio-para a{color:var(--gold);text-decoration:none;font-weight:500;transition:color 0.3s}
+.legacy .bio-para a:hover{color:var(--ink);text-decoration:underline}
+.legacy .inline-photo{margin:45px 0;text-align:center;clear:both;border-radius:16px}
+.legacy .inline-photo img{max-width:100%;height:auto;border:1px solid rgba(232,221,208,.55);padding:10px;background:white;border-radius:16px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
+.legacy .caption{display:block;margin-top:10px;font-family:"Cormorant Garamond", serif;font-style:italic;color:var(--sepia);font-size:1rem}
+.legacy .descendants{margin-top:80px;border-top:2px solid var(--gold-light);padding-top:40px}
+.legacy .descendants h2{font-family:"Cormorant Garamond", serif;font-size:2.2rem;margin-bottom:40px;text-align:center}
+.legacy .child-item{background:#fff;border:1px solid rgba(232,221,208,.55);border-radius:20px;padding:35px;margin-bottom:35px;transition:all 0.3s ease;box-shadow:0 8px 30px rgba(30,26,20,.06)}
+.legacy .child-item:hover{border-color:var(--gold);box-shadow:0 5px 20px rgba(0,0,0,0.03);transform:translateY(-2px)}
+.legacy .child-item h3{font-family:"Cormorant Garamond", serif;font-size:1.8rem;color:var(--gold);margin-bottom:20px;border-bottom:1px solid var(--sepia-pale);padding-bottom:10px;display:flex;align-items:center;gap:12px}
+.legacy .child-layout{display:flex;gap:35px;align-items:flex-start}
+.legacy .child-text{flex:1;font-size:1.05rem;color:#444;text-align:justify}
+.legacy .child-text p{margin-bottom:15px}
+.legacy .child-text p:last-child{margin-bottom:0}
+.legacy .child-media{display:grid;grid-template-columns:repeat(auto-fit, minmax(160px, 1fr));gap:20px;flex-shrink:0;width:100%;max-width:420px}
+.legacy .child-media.single{max-width:240px;grid-template-columns:1fr}
+.legacy .child-img-wrapper{background:white;padding:10px;border:1px solid rgba(232,221,208,.55);box-shadow:0 4px 10px rgba(0,0,0,0.03);display:flex;flex-direction:column;border-radius:16px}
+.legacy .child-img-wrapper img{width:100%;aspect-ratio:3/4;object-fit:cover;filter:sepia(15%) grayscale(20%);transition:filter 0.3s ease;border-radius:16px}
+.legacy .child-img-wrapper:hover img{filter:sepia(0%) grayscale(0%)}
+.legacy .child-img-caption{font-family:"Cormorant Garamond", serif;font-style:italic;color:var(--sepia);font-size:0.9rem;text-align:center;margin-top:10px;line-height:1.3}
+.legacy .note-box{background:#fff;border:1px solid rgba(232,221,208,.55);padding:35px 35px 35px 65px;margin:50px 0;font-style:italic;position:relative;transition:all 0.3s ease;text-align:justify;z-index:1;border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
+.legacy .note-box:hover{border-color:var(--gold)}
+.legacy .note-box::before{content:"“";font-family:"Cormorant Garamond", serif;font-size:5rem;color:var(--parchment);position:absolute;top:40px;left:15px;line-height:0;z-index:-1}
+.legacy .note-inline{background:var(--parchment);padding:10px 20px;border-left:3px solid var(--gold);font-style:italic;font-size:0.95rem;margin-bottom:20px;display:inline-block;border-radius:22px}
+.legacy .pictogram-link{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;color:var(--gold);text-decoration:none;transition:all 0.3s ease;background:var(--warm-white);border:1px solid var(--sepia-pale);border-radius:999px;padding:4px}
+.legacy .pictogram-link:hover{border-color:var(--gold);background:white;transform:translateY(-2px);box-shadow:0 2px 4px rgba(0,0,0,0.05);color:var(--gold-light);border-radius:999px}
+.legacy .pictogram-link svg{width:16px;height:16px}
+.legacy .source-note{background:#f0ede6;padding:30px;margin:40px 0;border-left:4px solid var(--gold);font-size:1rem;position:relative;text-align:center}
+.legacy .editorial-note{display:block;margin-top:20px;font-size:0.75rem;color:#a09a90;font-style:italic;border-top:1px solid rgba(0,0,0,0.05);padding-top:10px}
+.legacy footer{background:var(--ink);color:rgba(248,244,238,0.3);text-align:center;padding:60px 24px;font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;margin-top:100px}
+.legacy .menu-toggle{display:none;background:none;border:none;color:var(--gold-light);font-size:1.8rem;cursor:pointer;border-radius:999px}
+.legacy .drawer-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(30, 26, 20, 0.8);z-index:1001;opacity:0;visibility:hidden;transition:0.3s}
+.legacy .drawer-overlay.active{opacity:1;visibility:visible}
+.legacy .drawer{position:fixed;top:0;right:-300px;width:300px;max-width:80vw;height:100%;background:#fff;z-index:1002;transition:0.3s ease-in-out;padding:40px 24px;box-shadow:-5px 0 20px rgba(0,0,0,0.1);overflow-y:auto;border-radius:22px}
+.legacy .drawer.active{right:0}
+.legacy .drawer-close{background:none;border:none;font-size:1.5rem;color:var(--ink);cursor:pointer;position:absolute;top:20px;right:24px}
+.legacy .drawer-menu{list-style:none;margin-top:40px}
+.legacy .drawer-menu li{margin-bottom:20px}
+.legacy .drawer-menu a{text-decoration:none;color:var(--ink);font-size:1.2rem;font-family:"Cormorant Garamond", serif;transition:color 0.2s}
+@media (max-width: 900px) {.legacy .child-layout{flex-direction:column}
+.legacy .child-media{max-width:100%;order:-1;margin-bottom:10px}
+.legacy .child-media.single{max-width:300px;margin:0 auto 20px auto}}
+@media (max-width: 800px) {.legacy .profile-header{grid-template-columns:1fr;text-align:center}
+.legacy .main-photo-frame{max-width:300px;margin:0 auto 30px;border-radius:16px}
+.legacy .bio-para{text-align:left}
+.legacy .nav-inner .back-link{display:none}
+.legacy .menu-toggle{display:block}}
+@media (max-width: 600px) {.legacy .child-item{padding:20px}
+.legacy .note-box{padding:25px 20px 25px 45px}
+.legacy .note-box::before{font-size:4rem;top:30px;left:10px}}
 </style>
-<div class="drawer" id="navDrawer">
-<button class="drawer-close" id="drawerClose">✕</button>
-<ul class="drawer-menu">
-<li><a href="../index.html">Strona Główna</a></li>
-<li><a href="biografie.html">Biografie</a></li>
-<li><a href="../genealogia/drzewo-klanowe.html">Drzewo Genealogiczne</a></li>
-<li><a href="../zjazdy/zjazdy.html">Zjazdy Rodzinne</a></li>
-</ul>
-</div>
 <article>
-<header class="profile-header">
+<header class="profile-header po-hero">
 <div class="main-photo-frame">
-<img alt="Zofia i Aleksander Fedorowiczowie" loading="lazy" onerror="this.src='https://via.placeholder.com/400x500?text=Zofia+i+Aleksander+Fedorowicz'" src="img/zofia_aleksander.jpg"/>
+<img alt="Zofia i Aleksander Fedorowiczowie" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/zofia_aleksander.jpg"/>
 </div>
 <div class="header-info">
-<span class="meta-tag">Historia Rodzinna • Linia Kraińskich</span>
-<h1>Fedorowiczowie z Klebanówki i Kamionek</h1>
-<span class="subtitle">Zofia z Kraińskich i Aleksander Fedorowicz</span>
+
+
+
 <p style="font-size: 0.9rem; color: var(--sepia);">Wyszatyce • Szyły • Klebanówka • Kamionki</p>
 </div>
 </header>
@@ -211,14 +109,14 @@
             Tymczasem starsi Państwo przenieśli się do Kamionek, które wprawdzie były w dzierżawie, ale dom mieszkalny z ogrodem, oddalony od folwarku, był wolny. Sasza objął gospodarstwo w Klebanówce i Jacowcach dzierżawionych od jakiejś fundacji, zarządzanej przez Wydział Krajowy.
         </div>
 <div class="inline-photo">
-<img alt="Dwór w Klebanówce" loading="lazy" onerror="this.src='https://via.placeholder.com/700x350?text=Dwór+w+Klebanówce'" src="img/klebanowka_dwor.jpg"/>
+<img alt="Dwór w Klebanówce" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/klebanowka_dwor.jpg"/>
 <span class="caption">Dwór w Klebanówce</span>
 </div>
 <div class="bio-para">
             Gospodarz był doskonały, skończył Hohenheim, a od ojca bardzo wymagającego dokładności ścisłości nabrał rutyny tak, że wszystko szło jak w zegarku, a Sasza był wesoły, polował z chartami, w jesieni konno na zające, w zimie z sani na lisy, a polowanie w kniei też lubił. Dzieci przybywało. Jeden chłopiec zmarł dzieckiem we Lwowie. 1910 przybył Janek, potem Marysia (1912), Ali (1914) i na końcu w czasie wojny Anielcia (1916).
         </div>
 <div class="inline-photo">
-<img alt="Dzieci Fedorowiczów" loading="lazy" onerror="this.src='https://via.placeholder.com/700x450?text=Tadeusz+Tyszkiewicz+oraz+Dzieci+Fedorowiczów'" src="img/rodzina_fedorowicz.jpg"/>
+<img alt="Dzieci Fedorowiczów" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/rodzina_fedorowicz.jpg"/>
 <span class="caption">Tadeusz Tyszkiewicz oraz Jurek, Druś, Tadzio, Olga, Janek, Marysia, Ali i Anielcia Fedorowiczowie</span>
 </div>
 <div class="bio-para">
@@ -256,11 +154,11 @@
 </div>
 <div class="child-media">
 <div class="child-img-wrapper">
-<img alt="Ks. Tadeusz Fedorowicz" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=Tadeusz+Fedorowicz'" src="img/tadeusz_fedorowicz.jpg"/>
+<img alt="Ks. Tadeusz Fedorowicz" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/tadeusz_fedorowicz.jpg"/>
 <span class="child-img-caption">Ks. Tadeusz Fedorowicz</span>
 </div>
 <div class="child-img-wrapper">
-<img alt="Św. Jerzy" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=Św.+Jerzy'" src="img/tadeusz_sw_jerzy.jpg"/>
+<img alt="Św. Jerzy" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/tadeusz_sw_jerzy.jpg"/>
 <span class="child-img-caption">św. Jerzy - fresk z katedry ormiańskiej do którego pozował Tadeusz</span>
 </div>
 </div>
@@ -277,11 +175,11 @@
 </div>
 <div class="child-media">
 <div class="child-img-wrapper">
-<img alt="Olga Fedorowicz" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=Olga+Fedorowicz'" src="img/olga_fedorowicz.jpg"/>
+<img alt="Olga Fedorowicz" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/olga_fedorowicz.jpg"/>
 <span class="child-img-caption">Olga Fedorowicz</span>
 </div>
 <div class="child-img-wrapper">
-<img alt="Olga przed wyjazdem do Chin - Marsylia 1934" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=Olga+w+Marsylii'" src="img/olga_marsylia.jpg"/>
+<img alt="Olga przed wyjazdem do Chin - Marsylia 1934" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/olga_marsylia.jpg"/>
 <span class="child-img-caption">Olga przed wyjazdem do Chin, Marsylia 1934</span>
 </div>
 </div>
@@ -317,7 +215,7 @@
 </div>
 <div class="child-media single">
 <div class="child-img-wrapper">
-<img alt="Aleksander Ali Fedorowicz" loading="lazy" onerror="this.src='https://via.placeholder.com/300x400?text=Ks.+Ali'" src="img/ali_fedorowicz.jpg"/>
+<img alt="Aleksander Ali Fedorowicz" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/ali_fedorowicz.jpg"/>
 <span class="child-img-caption">Aleksander (Ali) Fedorowicz</span>
 </div>
 </div>
@@ -345,9 +243,7 @@
 <span class="editorial-note">*Zapiski i wspomnienia spisane w oparciu o kronikę rodzinną.</span>
 </section>
 </div>
-<footer>
-        DOKUMENTACJA RODZINY ŁADOMIRSKICH © 2026 | ARCHIWUM L&amp;K
-    </footer>
+
 </article>
 <script>
     // OBSŁUGA BOCZNEGO MENU (DRAWER)

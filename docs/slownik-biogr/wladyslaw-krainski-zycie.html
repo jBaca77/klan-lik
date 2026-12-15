@@ -23,108 +23,61 @@
     </div>
   </div>
   <nav class="okruszki" aria-label="Okruszki"><ol><li><a href="../index.html">Strona główna</a></li><li><a href="../slownik-biogr/biografie.html">Biografie</a></li><li aria-current="page">Władysław Marian Kraiński - Biografia</li></ol></nav>
+  <div class="hero-pod"><span class="hero__znak">Prawnik • Poseł • Prezes TKZ</span><h1>Władysław Marian Walenty Kraiński</h1><p class="hero-pod__cytat">1841 – 1926</p></div>
 </header>
 
 <main id="tresc" class="legacy">
 <style>
-.legacy{
-            --cream: #f8f4ee; 
-            --parchment: #ede8df; 
-            --warm-white: #fdfaf6;
-            --ink: #1e1a14; 
-            --ink-light: #3d3628;
-            --sepia: #7a6548; 
-            --sepia-light: #b09a7e; 
-            --sepia-pale: #e8ddd0;
-            --gold: #9b7d4a; 
-            --gold-light: #c8a96e; 
-            --green-dark: #2c3e2d;
-            --line: rgba(122, 101, 72, 0.2);
-        }
-.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
-.legacy{ font-family: "Jost", sans-serif; background-color: var(--warm-white); color: var(--ink); line-height: 1.8; }
-.legacy nav{ background-color: var(--ink); padding: 16px 24px; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid var(--gold); }
-.legacy .nav-inner{ max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
-.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.2rem; letter-spacing: 2px; }
-.legacy .back-link{ color: var(--cream); text-decoration: none; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; }
-.legacy .back-link:hover{ color: var(--gold-light); }
-.legacy .article-header{ max-width: 900px; margin: 80px auto 40px; padding: 0 24px; text-align: center; }
-.legacy .meta-top{ font-size: 0.8rem; text-transform: uppercase; letter-spacing: 4px; color: var(--sepia); margin-bottom: 15px; display: block; }
-.legacy h1{ font-family: "Cormorant Garamond", serif; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 15px; letter-spacing: 1px; color: var(--ink); }
-.legacy .dates{ font-family: "Cormorant Garamond", serif; font-size: 1.8rem; color: var(--gold); font-style: italic; position: relative; display: inline-block; padding: 0 40px; }
-.legacy .dates::before, .legacy .dates::after{ content: ""; position: absolute; top: 50%; width: 30px; height: 1px; background: var(--gold-light); }
-.legacy .dates::before{ left: 0; }
-.legacy .dates::after{ right: 0; }
-.legacy .content-container{ max-width: 850px; margin: 0 auto; padding: 0 24px; }
-.legacy .life-stage{ margin-bottom: 60px; position: relative; }
-.legacy .life-stage p{ margin-bottom: 25px; text-align: justify; font-size: 1.1rem; color: #333; }
-.legacy .life-stage p:first-of-type::first-letter{
-            float: left; font-family: "Cormorant Garamond", serif;
-            font-size: 4.5rem; line-height: 0.8; padding: 8px 12px 4px 0;
-            color: var(--gold); font-weight: 300;
-        }
-.legacy .section-tag{ font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; color: var(--gold); display: block; margin-bottom: 10px; font-weight: 500; }
-.legacy .family-box{
-            background: var(--parchment);
-            padding: 40px;
-            border: 1px solid var(--line);
-            margin: 60px 0;
-        }
-.legacy .family-box h3{ font-family: "Cormorant Garamond", serif; font-size: 1.6rem; margin-bottom: 20px; color: var(--ink); border-bottom: 1px solid var(--gold-light); display: inline-block; }
-.legacy .family-list{ list-style: none; font-size: 1.05rem; }
-.legacy .family-list li{ margin-bottom: 10px; }
-.legacy .family-note{ font-size: 0.85rem; font-style: italic; color: var(--sepia); margin-top: 20px; border-top: 1px solid var(--line); padding-top: 10px; line-height: 1.6; }
-.legacy .media-section{ max-width: 1000px; margin: 100px auto; padding: 0 24px; border-top: 1px solid var(--line); padding-top: 60px; }
-.legacy .media-title{ font-family: "Cormorant Garamond", serif; font-size: 2.2rem; text-align: center; margin-bottom: 40px; color: var(--ink); }
-.legacy .photo-grid{ display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
-.legacy .photo-card{ position: relative; overflow: hidden; background: #fff; padding: 10px; border: 1px solid var(--line); transition: 0.4s; cursor: pointer; }
-.legacy .photo-card img{ width: 100%; height: 100%; aspect-ratio: 1/1; object-fit: cover; filter: grayscale(50%); transition: 0.5s; }
-.legacy .photo-card:hover{ transform: translateY(-10px); border-color: var(--gold); }
-.legacy .photo-card:hover img{ filter: grayscale(0%); }
-.legacy .sources-section{ max-width: 850px; margin: 80px auto; padding: 40px; background: #fff; border: 1px solid var(--line); }
-.legacy .sources-section h3{ font-family: "Cormorant Garamond", serif; font-size: 1.4rem; margin-bottom: 20px; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; }
-.legacy .sources-list{ list-style: none; }
-.legacy .sources-list li{ font-size: 0.9rem; margin-bottom: 12px; padding-left: 25px; position: relative; color: var(--sepia); line-height: 1.5; }
-.legacy .sources-list li::before{ content: "•"; position: absolute; left: 0; color: var(--gold); font-size: 1.5rem; top: -5px; }
-.legacy .sub-pagination{ max-width: 900px; margin: 40px auto 100px; padding: 40px 24px; border-top: 1px solid var(--line); display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
-.legacy .sub-btn{ text-decoration: none; color: var(--sepia); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 2px; padding: 12px 24px; border: 1px solid var(--line); transition: 0.3s; background: white; }
-.legacy .sub-btn:hover{ border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
-.legacy .pictogram-link{
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            vertical-align: middle;
-            margin: 0 4px;
-            color: var(--gold);
-            text-decoration: none;
-            transition: all 0.3s ease;
-            background: var(--cream);
-            border: 1px solid var(--sepia-pale);
-            border-radius: 4px;
-            padding: 4px;
-        }
-.legacy .pictogram-link:hover{
-            border-color: var(--gold);
-            background: var(--warm-white);
-            transform: translateY(-2px);
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            color: var(--gold-light);
-        }
-.legacy .pictogram-link svg{
-            width: 14px;
-            height: 14px;
-        }
-.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 80px 24px; font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase; }
-@media (max-width: 600px) {.legacy .photo-grid{ grid-template-columns: repeat(2, 1fr); gap: 10px; }
-.legacy .article-header{ margin-top: 40px; }
-.legacy .family-box{ padding: 25px; }}
+.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--ink-light:#3d3628;--sepia:#7a6548;--sepia-light:#b09a7e;--sepia-pale:#e8ddd0;--gold:#9b7d4a;--gold-light:#c8a96e;--green-dark:#2c3e2d;--line:rgba(122, 101, 72, 0.2)}
+.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
+.legacy{font-family:"Jost", sans-serif;color:var(--ink);line-height:1.8}
+.legacy nav{background-color:var(--ink);padding:16px 24px;position:sticky;top:0;z-index:1000;border-bottom:1px solid var(--gold)}
+.legacy .nav-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.2rem;letter-spacing:2px}
+.legacy .back-link{color:var(--cream);text-decoration:none;font-size:0.75rem;text-transform:uppercase;letter-spacing:1px;transition:0.3s}
+.legacy .back-link:hover{color:var(--gold-light)}
+.legacy .article-header{max-width:900px;margin:80px auto 40px;padding:0 24px;text-align:center}
+.legacy .meta-top{font-size:0.8rem;text-transform:uppercase;letter-spacing:4px;color:var(--sepia);margin-bottom:15px;display:block}
+.legacy h1{font-family:"Cormorant Garamond", serif;font-size:clamp(2rem, 5vw, 3.2rem);font-weight:300;line-height:1.1;margin-bottom:15px;letter-spacing:1px;color:var(--ink)}
+.legacy .dates{font-family:"Cormorant Garamond", serif;font-size:1.8rem;color:var(--gold);font-style:italic;position:relative;display:inline-block;padding:0 40px}
+.legacy .dates::before, .legacy .dates::after{content:"";position:absolute;top:50%;width:30px;height:1px;background:var(--gold-light)}
+.legacy .dates::before{left:0}
+.legacy .dates::after{right:0}
+.legacy .content-container{max-width:850px;margin:0 auto;padding:0 24px}
+.legacy .life-stage{margin-bottom:60px;position:relative}
+.legacy .life-stage p{margin-bottom:25px;text-align:justify;font-size:1.1rem;color:#333}
+.legacy .life-stage p:first-of-type::first-letter{float:left;font-family:"Cormorant Garamond", serif;font-size:4.5rem;line-height:0.8;padding:8px 12px 4px 0;color:var(--gold);font-weight:300;border-radius:999px}
+.legacy .section-tag{font-size:0.7rem;text-transform:uppercase;letter-spacing:3px;color:var(--gold);display:block;margin-bottom:10px;font-weight:500}
+.legacy .family-box{background:var(--parchment);padding:40px;border:1px solid rgba(232,221,208,.55);margin:60px 0;border-radius:22px}
+.legacy .family-box h3{font-family:"Cormorant Garamond", serif;font-size:1.6rem;margin-bottom:20px;color:var(--ink);border-bottom:1px solid var(--gold-light);display:inline-block}
+.legacy .family-list{list-style:none;font-size:1.05rem}
+.legacy .family-list li{margin-bottom:10px}
+.legacy .family-note{font-size:0.85rem;font-style:italic;color:var(--sepia);margin-top:20px;border-top:1px solid var(--line);padding-top:10px;line-height:1.6}
+.legacy .media-section{max-width:1000px;margin:100px auto;padding:0 24px;border-top:1px solid var(--line);padding-top:60px}
+.legacy .media-title{font-family:"Cormorant Garamond", serif;font-size:2.2rem;text-align:center;margin-bottom:40px;color:var(--ink)}
+.legacy .photo-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(180px, 1fr));gap:20px;border-radius:16px}
+.legacy .photo-card{position:relative;overflow:hidden;background:#fff;padding:10px;border:1px solid rgba(232,221,208,.55);transition:0.4s;cursor:pointer;border-radius:16px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
+.legacy .photo-card img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;filter:grayscale(50%);transition:0.5s;border-radius:16px}
+.legacy .photo-card:hover{transform:translateY(-10px);border-color:var(--gold)}
+.legacy .photo-card:hover img{filter:grayscale(0%)}
+.legacy .sources-section{max-width:850px;margin:80px auto;padding:40px;background:#fff;border:1px solid rgba(232,221,208,.55);border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
+.legacy .sources-section h3{font-family:"Cormorant Garamond", serif;font-size:1.4rem;margin-bottom:20px;color:var(--gold);text-transform:uppercase;letter-spacing:2px}
+.legacy .sources-list{list-style:none}
+.legacy .sources-list li{font-size:0.9rem;margin-bottom:12px;padding-left:25px;position:relative;color:var(--sepia);line-height:1.5}
+.legacy .sources-list li::before{content:"•";position:absolute;left:0;color:var(--gold);font-size:1.5rem;top:-5px}
+.legacy .sub-pagination{max-width:900px;margin:40px auto 100px;padding:40px 24px;border-top:1px solid var(--line);display:flex;justify-content:center;gap:15px;flex-wrap:wrap;border-radius:999px}
+.legacy .sub-btn{text-decoration:none;color:var(--sepia);font-size:0.7rem;text-transform:uppercase;letter-spacing:2px;padding:12px 24px;border:1px solid var(--line);transition:0.3s;background:white;border-radius:999px}
+.legacy .sub-btn:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.legacy .pictogram-link{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;margin:0 4px;color:var(--gold);text-decoration:none;transition:all 0.3s ease;background:var(--cream);border:1px solid var(--sepia-pale);border-radius:999px;padding:4px}
+.legacy .pictogram-link:hover{border-color:var(--gold);background:var(--warm-white);transform:translateY(-2px);box-shadow:0 2px 4px rgba(0,0,0,0.05);color:var(--gold-light);border-radius:999px}
+.legacy .pictogram-link svg{width:14px;height:14px}
+.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:80px 24px;font-size:0.75rem;letter-spacing:3px;text-transform:uppercase}
+@media (max-width: 600px) {.legacy .photo-grid{grid-template-columns:repeat(2, 1fr);gap:10px;border-radius:16px}
+.legacy .article-header{margin-top:40px}
+.legacy .family-box{padding:25px}}
 </style>
 <article>
-<header class="article-header">
-<span class="meta-top">Prawnik • Poseł • Prezes TKZ</span>
-<h1>Władysław Marian Walenty Kraiński</h1>
-<div class="dates">1841 – 1926</div>
-</header>
+
 <div class="content-container">
 <section class="life-stage">
 <span class="section-tag">Początki i Edukacja</span>
@@ -158,16 +111,16 @@
 <section class="media-section">
 <h2 class="media-title">Archiwum Fotograficzne</h2>
 <div class="photo-grid">
-<div class="photo-card"><img alt="Portret" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Portret+Władysława'" src="img/wk_portret_1.jpg"/></div>
-<div class="photo-card"><img alt="Wyszatyce" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Dwór+Wyszatyce'" src="img/wk_foto_2.jpg"/></div>
-<div class="photo-card"><img alt="Rodzina" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Rodzina+Kraińskich'" src="img/wk_foto_3.jpg"/></div>
-<div class="photo-card"><img alt="Lwów TKZ" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Gmach+TKZ+Lwów'" src="img/wk_foto_4.jpg"/></div>
-<div class="photo-card"><img alt="Dokumenty" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Dokumenty+archiwalne'" src="img/wk_foto_5.jpg"/></div>
-<div class="photo-card"><img alt="Foto 6" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Foto+6'" src="img/wk_foto_6.jpg"/></div>
-<div class="photo-card"><img alt="Foto 7" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Foto+7'" src="img/wk_foto_7.jpg"/></div>
-<div class="photo-card"><img alt="Foto 8" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Foto+8'" src="img/wk_foto_8.jpg"/></div>
-<div class="photo-card"><img alt="Foto 9" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Foto+9'" src="img/wk_foto_9.jpg"/></div>
-<div class="photo-card"><img alt="Nagrobek" loading="lazy" onerror="this.src='https://via.placeholder.com/200?text=Cmentarz+w+Dydni'" src="img/wk_foto_10.jpg"/></div>
+<div class="photo-card"><img alt="Portret" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_portret_1.jpg"/></div>
+<div class="photo-card"><img alt="Wyszatyce" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_2.jpg"/></div>
+<div class="photo-card"><img alt="Rodzina" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_3.jpg"/></div>
+<div class="photo-card"><img alt="Lwów TKZ" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_4.jpg"/></div>
+<div class="photo-card"><img alt="Dokumenty" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_5.jpg"/></div>
+<div class="photo-card"><img alt="Foto 6" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_6.jpg"/></div>
+<div class="photo-card"><img alt="Foto 7" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_7.jpg"/></div>
+<div class="photo-card"><img alt="Foto 8" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_8.jpg"/></div>
+<div class="photo-card"><img alt="Foto 9" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_9.jpg"/></div>
+<div class="photo-card"><img alt="Nagrobek" loading="lazy" onerror="this.onerror=null;this.classList.add('brak-zdjecia')" src="img/wk_foto_10.jpg"/></div>
 </div>
 </section>
 <section class="sources-section">

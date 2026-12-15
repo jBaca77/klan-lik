@@ -33,6 +33,20 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') schowaj(); });
   if (panel) panel.querySelectorAll('a[href*="#"]').forEach(function (a) { a.addEventListener('click', schowaj); });
 
+  // Brakujące zdjęcia w treści: chowamy zdjęcie razem z podpisem zamiast pokazywać pusty kadr
+  var RAMKI = '.inline-photo, .img-float-left, .img-float-right, .photo-card, figure, .main-photo-frame, .profile-frame, .img-wrap, .letter-images';
+  function schowajZdjecie(img) {
+    img.classList.add('brak-zdjecia');
+    var p = img.parentElement;
+    if (p && p.querySelectorAll('img').length === 1 && !p.classList.contains('legacy') && p.tagName !== 'P' && (p.textContent || '').trim().length < 250) p.classList.add('brak-zdjecia');
+    var r = img.closest(RAMKI);
+    if (r && (r.textContent || '').trim().length < 400 && !Array.prototype.some.call(r.querySelectorAll('img'), function (i) { return !i.classList.contains('brak-zdjecia'); })) r.classList.add('brak-zdjecia');
+  }
+  document.querySelectorAll('.legacy img').forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) schowajZdjecie(img);
+    img.addEventListener('error', function () { schowajZdjecie(img); });
+  });
+
   // Rozwijane działy: naraz otwarty jeden
   var dzialy = document.querySelectorAll('.dzial');
   dzialy.forEach(function (d) {

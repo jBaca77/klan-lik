@@ -23,109 +23,54 @@
     </div>
   </div>
   <nav class="okruszki" aria-label="Okruszki"><ol><li><a href="../index.html">Strona główna</a></li><li><a href="../zjazdy/zjazdy.html">Zjazdy</a></li><li aria-current="page">I Zjazd: Modlin i Buraków</li></ol></nav>
+  <div class="hero-pod"><span class="hero__znak">Archiwum Rodzinne • 1975</span><h1>I Zjazd: Modlin i Buraków</h1></div>
 </header>
 
 <main id="tresc" class="legacy">
 <style>
-.legacy{
-            --cream: #f8f4ee; --parchment: #ede8df; --warm-white: #fdfaf6;
-            --ink: #1e1a14; --sepia: #7a6548; --gold: #9b7d4a; --gold-light: #c8a96e;
-            --line: rgba(122, 101, 72, 0.2);
-        }
-.legacy *, .legacy *::before, .legacy *::after{ box-sizing: border-box; margin: 0; padding: 0; }
-.legacy{ font-family: "Jost", sans-serif; background-color: var(--warm-white); color: var(--ink); line-height: 1.8; }
-.legacy nav{ background-color: var(--ink); padding: 16px 24px; position: sticky; top: 0; z-index: 1000; }
-.legacy .nav-inner{ max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
-.legacy .nav-logo{ font-family: "Cormorant Garamond", serif; color: var(--gold-light); text-decoration: none; font-size: 1.2rem; letter-spacing: 2px; }
-.legacy .back-link{ color: var(--cream); text-decoration: none; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
-.legacy .article-header{ max-width: 900px; margin: 60px auto 40px; padding: 0 24px; text-align: center; }
-.legacy .meta-top{ font-size: 0.8rem; text-transform: uppercase; letter-spacing: 3px; color: var(--sepia); margin-bottom: 15px; display: block; }
-.legacy h1{ font-family: "Cormorant Garamond", serif; font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 400; line-height: 1.2; margin-bottom: 10px; }
-.legacy .info-panel{ 
-            max-width: 850px; margin: 0 auto 50px; padding: 30px; 
-            background: var(--parchment); border-radius: 4px;
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;
-        }
-.legacy .info-item{ font-size: 0.9rem; }
-.legacy .info-item strong{ display: block; text-transform: uppercase; letter-spacing: 1px; color: var(--sepia); font-size: 0.75rem; }
-.legacy .hero-container{ max-width: 1100px; margin: 0 auto 60px; padding: 0 24px; }
-.legacy .main-img{ width: 100%; height: auto; border: 1px solid var(--line); padding: 10px; background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
-.legacy .memories-section{ max-width: 800px; margin: 60px auto; padding: 0 24px; }
-.legacy .section-title{ font-family: "Cormorant Garamond", serif; font-size: 2.2rem; text-align: center; margin-bottom: 40px; }
-.legacy .memory-card{ 
-            border-left: 3px solid var(--gold); padding: 10px 0 10px 30px; margin-bottom: 50px; 
-            font-style: italic; position: relative;
-        }
-.legacy .memory-card::before{ 
-            content: "“"; font-family: "Cormorant Garamond", serif; font-size: 5rem; 
-            color: var(--gold-light); position: absolute; left: -15px; top: -30px; opacity: 0.25; 
-        }
-.legacy .memory-author{ display: block; margin-top: 15px; font-style: normal; font-weight: 500; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 1px; color: var(--sepia); }
-.legacy .gallery-wrapper{ max-width: 1200px; margin: 0 auto; padding: 0 20px 60px; }
-.legacy .simple-gallery{ 
-            display: grid; 
-            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); 
-            grid-auto-rows: 180px; gap: 12px; 
-        }
-.legacy .gallery-item{ overflow: hidden; cursor: pointer; border-radius: 2px; background: var(--ink); border: 1px solid var(--line); }
-.legacy .gallery-item img{ 
-            width: 100%; height: 100%; object-fit: cover; 
-            transition: all 0.5s ease; opacity: 0.8; filter: grayscale(30%); 
-        }
-.legacy .gallery-item:hover img{ opacity: 1; filter: none; transform: scale(1.08); }
-.legacy .zjazdy-pagination{ 
-            max-width: 800px; margin: 0 auto 80px; padding: 40px 24px; 
-            border-top: 1px solid var(--line); display: flex; 
-            justify-content: center; gap: 20px; flex-wrap: wrap;
-        }
-.legacy .pagination-btn{
-            text-decoration: none; color: var(--sepia); font-size: 0.75rem; 
-            text-transform: uppercase; letter-spacing: 2px; padding: 12px 24px;
-            border: 1px solid var(--line); transition: 0.3s; background: transparent;
-        }
-.legacy .pagination-btn:hover{ border-color: var(--gold); color: var(--gold); background: var(--parchment); }
-.legacy #lightbox{
-            display: none; position: fixed; z-index: 2000; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(15, 13, 10, 0.98); justify-content: center; align-items: center; 
-            user-select: none; padding: 20px;
-        }
-.legacy .lb-container{
-            display: flex; flex-direction: column; align-items: center;
-            max-width: 95%; max-height: 95%; position: relative;
-        }
-.legacy .lb-close{
-            margin-bottom: 15px; color: var(--parchment); font-size: 0.9rem;
-            text-transform: uppercase; letter-spacing: 3px; cursor: pointer;
-            transition: 0.3s; padding: 5px 10px;
-        }
-.legacy #lb-img{ 
-            max-width: 100%; max-height: 70vh; border: 1px solid var(--gold); 
-            padding: 8px; background: white; box-shadow: 0 0 40px rgba(0,0,0,0.5); 
-            object-fit: contain;
-        }
-.legacy .lb-controls{
-            margin-top: 20px; display: flex; align-items: center; gap: 40px;
-        }
-.legacy .lb-arrow{
-            background: none; border: none; color: var(--gold-light);
-            font-size: 3rem; cursor: pointer; transition: 0.3s;
-            font-family: "Cormorant Garamond", serif; line-height: 1;
-        }
-.legacy .lb-counter{
-            color: var(--gold-light); font-size: 0.8rem; letter-spacing: 2px;
-            text-transform: uppercase; font-family: "Jost", sans-serif;
-        }
-.legacy footer{ background: var(--ink); color: rgba(248,244,238,0.4); text-align: center; padding: 60px 24px; font-size: 0.8rem; letter-spacing: 2px; }
-@media (max-width: 600px) {.legacy .simple-gallery{ grid-template-columns: repeat(4, 1fr); grid-auto-rows: 140px; gap: 2px; }
-.legacy .lb-controls{ gap: 60px; }
-.legacy .lb-arrow{ font-size: 3.5rem; }
-.legacy .article-header{ margin: 40px auto 30px; }}
+.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--sepia:#7a6548;--gold:#9b7d4a;--gold-light:#c8a96e;--line:rgba(122, 101, 72, 0.2)}
+.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
+.legacy{font-family:"Jost", sans-serif;color:var(--ink);line-height:1.8}
+.legacy nav{background-color:var(--ink);padding:16px 24px;position:sticky;top:0;z-index:1000}
+.legacy .nav-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.2rem;letter-spacing:2px}
+.legacy .back-link{color:var(--cream);text-decoration:none;font-size:0.8rem;text-transform:uppercase;letter-spacing:1px}
+.legacy .article-header{max-width:900px;margin:60px auto 40px;padding:0 24px;text-align:center}
+.legacy .meta-top{font-size:0.8rem;text-transform:uppercase;letter-spacing:3px;color:var(--sepia);margin-bottom:15px;display:block}
+.legacy h1{font-family:"Cormorant Garamond", serif;font-size:clamp(2.2rem, 5vw, 3.5rem);font-weight:400;line-height:1.2;margin-bottom:10px}
+.legacy .info-panel{max-width:850px;margin:0 auto 50px;padding:30px;background:var(--parchment);border-radius:20px;display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:20px}
+.legacy .info-item{font-size:0.9rem}
+.legacy .info-item strong{display:block;text-transform:uppercase;letter-spacing:1px;color:var(--sepia);font-size:0.75rem}
+.legacy .hero-container{max-width:1100px;margin:0 auto 60px;padding:0 24px}
+.legacy .main-img{width:100%;height:auto;border:1px solid rgba(232,221,208,.55);padding:10px;background:white;box-shadow:0 10px 30px rgba(0,0,0,0.05);border-radius:16px}
+.legacy .memories-section{max-width:800px;margin:60px auto;padding:0 24px}
+.legacy .section-title{font-family:"Cormorant Garamond", serif;font-size:2.2rem;text-align:center;margin-bottom:40px}
+.legacy .memory-card{border-left:3px solid var(--gold);padding:10px 0 10px 30px;margin-bottom:50px;font-style:italic;position:relative}
+.legacy .memory-card::before{content:"“";font-family:"Cormorant Garamond", serif;font-size:5rem;color:var(--gold-light);position:absolute;left:-15px;top:-30px;opacity:0.25}
+.legacy .memory-author{display:block;margin-top:15px;font-style:normal;font-weight:500;text-transform:uppercase;font-size:0.75rem;letter-spacing:1px;color:var(--sepia)}
+.legacy .gallery-wrapper{max-width:1200px;margin:0 auto;padding:0 20px 60px}
+.legacy .simple-gallery{display:grid;grid-template-columns:repeat(auto-fill, minmax(180px, 1fr));grid-auto-rows:180px;gap:12px}
+.legacy .gallery-item{overflow:hidden;cursor:pointer;border-radius:20px;background:var(--ink);border:1px solid var(--line)}
+.legacy .gallery-item img{width:100%;height:100%;object-fit:cover;transition:all 0.5s ease;opacity:0.8;filter:grayscale(30%);border-radius:16px}
+.legacy .gallery-item:hover img{opacity:1;filter:none;transform:scale(1.08)}
+.legacy .zjazdy-pagination{max-width:800px;margin:0 auto 80px;padding:40px 24px;border-top:1px solid var(--line);display:flex;justify-content:center;gap:20px;flex-wrap:wrap;border-radius:999px}
+.legacy .pagination-btn{text-decoration:none;color:var(--sepia);font-size:0.75rem;text-transform:uppercase;letter-spacing:2px;padding:12px 24px;border:1px solid var(--line);transition:0.3s;background:transparent;border-radius:999px}
+.legacy .pagination-btn:hover{border-color:var(--gold);color:var(--gold);background:var(--parchment);border-radius:999px}
+.legacy #lightbox{display:none;position:fixed;z-index:2000;top:0;left:0;width:100%;height:100%;background:rgba(15, 13, 10, 0.98);justify-content:center;align-items:center;user-select:none;padding:20px}
+.legacy .lb-container{display:flex;flex-direction:column;align-items:center;max-width:95%;max-height:95%;position:relative}
+.legacy .lb-close{margin-bottom:15px;color:var(--parchment);font-size:0.9rem;text-transform:uppercase;letter-spacing:3px;cursor:pointer;transition:0.3s;padding:5px 10px;border-radius:999px}
+.legacy #lb-img{max-width:100%;max-height:70vh;border:1px solid rgba(232,221,208,.55);padding:8px;background:white;box-shadow:0 0 40px rgba(0,0,0,0.5);object-fit:contain;border-radius:16px}
+.legacy .lb-controls{margin-top:20px;display:flex;align-items:center;gap:40px}
+.legacy .lb-arrow{background:none;border:none;color:var(--gold-light);font-size:3rem;cursor:pointer;transition:0.3s;font-family:"Cormorant Garamond", serif;line-height:1;border-radius:999px}
+.legacy .lb-counter{color:var(--gold-light);font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;font-family:"Jost", sans-serif}
+.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:60px 24px;font-size:0.8rem;letter-spacing:2px}
+@media (max-width: 600px) {.legacy .simple-gallery{grid-template-columns:repeat(4, 1fr);grid-auto-rows:140px;gap:2px}
+.legacy .lb-controls{gap:60px}
+.legacy .lb-arrow{font-size:3.5rem}
+.legacy .article-header{margin:40px auto 30px}}
 </style>
 <article>
-<header class="article-header">
-<span class="meta-top">Archiwum Rodzinne • 1975</span>
-<h1>I Zjazd: Modlin i Buraków</h1>
-</header>
+
 <div class="info-panel">
 <div class="info-item"><strong>Data zjazdu</strong> 27-28 września 1975</div>
 <div class="info-item"><strong>Miejsce</strong> Ośrodek Wypoczynku Ludzi Pracy, Dom Wycieczkowy Nowy Dwór Mazowiecki - Modlin Dom Sióstr Niepokalanek Buraków-Wrzosów (od 1989 osiedle miasta Łomianki)</div>
