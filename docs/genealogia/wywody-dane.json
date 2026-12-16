@@ -1,0 +1,1237 @@
+[
+{
+"id": "domanscy-ladomirscy",
+"tytul": "Wywód Przodków I - Linia Domańskich",
+"etykieta": "Domańscy | Ładomirscy",
+"hero": {
+"tytul_html": "Linia Domańskich",
+"znak": "Tablica Genealogiczna I"
+},
+"pradziadkowie": [
+{
+"imie": "Feliks Paweł Hilary Domański",
+"tytul": "sędzia pokoju okr. siennickiego, wł. dóbr: Grzebowilk, Iłówiec, Kotuszów i Pilichowice",
+"daty": "(Grzebowilk 1790 [d:domarch15] - Piotrków Trybunalski 1866 [d:domarch16] [d:domarch17] [d:domarch37] )\n\n\n/2∞ Wa-wa, 1838, Franciszka Starzyńska [d:domarch20] /",
+"herby": [
+{
+"src": "larysza.png",
+"alt": "Larissa"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Barbara Felicjanna Proszkowska",
+"tytul": "",
+"daty": "(Biejków 1795 [d:domarch13] - Warszawa 1837 [d:domarch14] )",
+"herby": [
+{
+"src": "lada1.png",
+"alt": "Łada"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Franciszek Salezy W. R. Karczewski",
+"tytul": "wł. dóbr Brzozowa, Gulin, Rożenek i Milczany",
+"daty": "(Ciepielów 1804 [d:karczarch3] - Budków 1886 [d:karczarch5] [d:karczarch6] )",
+"herby": [
+{
+"src": "jasienczyk.png",
+"alt": "Jasieńczyk"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Józefa Dunin-Brzezińska",
+"tytul": "",
+"daty": "(Dąbrowa Podłężna 1814 [d:karczarch4] - Wielgie 1874 [d:karczarch7] )",
+"herby": [
+{
+"src": "labedz.png",
+"alt": "Łabędź"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Maciej <b>Brutus</b> Ładomirski",
+"tytul": "oficjalista w Kozłowie k/Buska\ndzierż. dóbr Taurów, Koniuszki i Kozłów\nwł. dóbr Wierzchnia",
+"daty": "(Filipkowce 1798 - )",
+"herby": [
+{
+"src": "lada2.png",
+"alt": "Łada"
+},
+{
+"src": "ladomirski.png",
+"alt": "Własny"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Karolina Weronika Janicka",
+"tytul": "wł. części dóbr Martynów i Hałuszczyńce",
+"daty": "(Martynów Nowy 1795 [d:ladarch21] - Markowce 1874 [d:ladarch46] )",
+"herby": [
+{
+"src": "rola.png",
+"alt": "Rola"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Maciej Gołaszewski",
+"tytul": "radca sądów we Lwowie, Samborze, Tarnowie i Stanisławowie\nwł. dóbr Honoratówka",
+"daty": "(Kałusz 1797 [d:golaszarch2] - Honoratówka 1873 [d:golaszarch19] [d:golaszarch] )",
+"herby": [
+{
+"src": "kosciesza1.png",
+"alt": "Kościesza"
+},
+{
+"src": "kosciesza.png",
+"alt": "Własny"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Rafała Wiktoria Malczewska",
+"tytul": "",
+"daty": "(Lwów 1801 [d:malczarch3] - Honoratówka 1863 [d:golaszarch1] [d:golaszarch] )",
+"herby": [
+{
+"src": "tarnawa.png",
+"alt": "Tarnawa"
+},
+{
+"src": "przyjaciel.png",
+"alt": "Przyjaciel"
+}
+],
+"strona": "P"
+}
+],
+"sluby_pradz": [
+"∞ 1825 Ługowa Wola, par. Promna [d:domarch12]",
+"∞ 1835 Gulin, par. Zakrzew [d:karczarch2]",
+"∞ ok. 1824",
+"∞ 1825 Podbórze, par. Podkamień [d:golaszarch6]"
+],
+"dziadkowie": [
+{
+"imie": "Edward Maxymilian Domański",
+"tytul": "dzierż. dóbr Jarochy, Żytniów i folw. w Piotrkowie Tryb., urzędn. szp. św. Jana w Warszawie",
+"daty": "(Iłówiec 1831 [d:domarch8] - Moszków 1886 [d:domarch7] [d:domarch6] [d:domarch5] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Teodozja Karczewska",
+"tytul": "",
+"daty": "(Gulin 1837 [d:karczarch1] - Warszawa 1873 [d:domarch11] [d:domarch10] [d:domarch9] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Walenty <b>Konstanty</b> Brutus Ładomirski",
+"tytul": "dzierż. dóbr Babin i Suchrów, wł. dóbr Tomaszowce, Markowce i Dzieduszyce Małe",
+"daty": "(Taurów 1832 [d:ladarch8] - Markowce 1895 [d:ladarch16] [d:ladarch33] )",
+"herby": [],
+"strona": "P"
+},
+{
+"imie": "Katarzyna Walentyna Gołaszewska",
+"tytul": "",
+"daty": "(Tarnów-Zamieście 1841 [d:golaszarch7] - Markowce 1917 [d:ladarch41] )",
+"herby": [],
+"strona": "P"
+}
+],
+"sluby_dziadk": [
+"∞ 1857 Rożenek, par. Dąbrowa nad Czarną [d:domarch4]",
+"∞ 1862 par. Stanisławów [d:ladarch35]"
+],
+"rodzice": [
+{
+"imie": "Felix Domański",
+"tytul": "Obrońca Lwowa\nwł. dóbr Ubinie ze Strutynem",
+"daty": "(Warszawa 1868 [d:domarch3] - Ubinie 1939 [d:domarch39] [d:domarch2] [d:domarch1] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Seweryna Ładomirska",
+"tytul": "",
+"daty": "(Markowce 1875 [d:ladarch17] - Sokal 1943)",
+"herby": [],
+"strona": "P"
+}
+],
+"slub_rodz": [
+"∞ 1898 Markowce, par. Tyśmienica [d:ladarch18]"
+],
+"potomkowie": {
+"herb": "laryszad.png",
+"tekst": "Stanisław Konstanty, Helena Aleksandra i Edward <b>Zbigniew</b>\nz Domanina <b>Domańscy</b>",
+"link": "../slownik-geo/geografia.html?filter=c1-c4"
+}
+},
+{
+"id": "golebscy-ladomirscy",
+"tytul": "Wywód Przodków - Gołębscy i Ładomirscy",
+"etykieta": "Gołębscy | Ładomirscy",
+"hero": {
+"tytul_html": "Linia Gołębskich i Ładomirskich",
+"znak": "Tablica Genealogiczna"
+},
+"pradziadkowie": [
+{
+"imie": "Jan Alojzy Gołębski",
+"tytul": "kupiec, obywatel m. Lwowa\n\nwł. dóbr Sławentyn i Krasnolesie",
+"daty": "(Lwów 1788 [d:golebarch6] - Lwów 1876 [d:golebarch7] [d:golebarch8] )\n\n\n/2∞ Lwów, 1830, Filipina Lunda [d:golebarch14] /",
+"herby": [
+{
+"src": "pobog.png",
+"alt": "Pobóg"
+},
+{
+"src": "ogonczyk.png",
+"alt": "Ogończyk"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Amalia Fryderyka Schütz (Szyc)",
+"tytul": "",
+"daty": "(ok. 1795 - Lwów 1823 [d:golebarch5] [d:golebarch10] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Wincenty Agapit Kürschner (Kirschner)",
+"tytul": "kupiec, obywatel m. Lwowa",
+"daty": "(Noviny pod Ralskem 1797 [d:kirarch3]\n\n- Lwów 1861 [d:kirarch4] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Ludwika Hennemann",
+"tytul": "",
+"daty": "(Lwów ok. 1801 - Lwów 1855 [d:kirarch5] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Maciej <b>Brutus</b> Ładomirski",
+"tytul": "oficjalista w Kozłowie k/Buska\ndzierż. dóbr Taurów, Koniuszki i Kozłów\nwł. dóbr Wierzchnia",
+"daty": "(Filipkowce 1798 - )",
+"herby": [
+{
+"src": "lada2.png",
+"alt": "Łada"
+},
+{
+"src": "ladomirski.png",
+"alt": "Własny"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Karolina Weronika Janicka",
+"tytul": "wł. części dóbr Martynów i Hałuszczyńce",
+"daty": "(Martynów Nowy 1795 [d:ladarch21] - Markowce 1874 [d:ladarch46] )",
+"herby": [
+{
+"src": "rola.png",
+"alt": "Rola"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Maciej Gołaszewski",
+"tytul": "radca sądów we Lwowie, Samborze,\nTarnowie i Stanisławowie\nwł. dóbr Honoratówka",
+"daty": "(Kałusz 1797 [d:golaszarch2] - Honoratówka 1873 [d:golaszarch19] [d:golaszarch] )",
+"herby": [
+{
+"src": "kosciesza1.png",
+"alt": "Kościesza"
+},
+{
+"src": "kosciesza.png",
+"alt": "Własny"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Rafała Wiktoria Malczewska",
+"tytul": "",
+"daty": "(Lwów 1801 [d:malczarch3] - Honoratówka 1863 [d:golaszarch1] [d:golaszarch] )",
+"herby": [
+{
+"src": "tarnawa.png",
+"alt": "Tarnawa"
+},
+{
+"src": "przyjaciel.png",
+"alt": "Przyjaciel"
+}
+],
+"strona": "P"
+}
+],
+"sluby_pradz": [
+"∞ 1814 Lwów, par. Bożego Ciała [d:golebarch13]",
+"∞ 1824 Lwów, par. Bożego Ciała [d:kirarch2]",
+"∞ ok. 1824",
+"∞ 1825 Podbórze, par. Podkamień [d:golaszarch6]"
+],
+"dziadkowie": [
+{
+"imie": "Marceli Jan Chrzciciel Gołębski",
+"tytul": "wł. dóbr Sławentyn i Krasnolesie",
+"daty": "(Lwów 1819 [d:golebarch9] - Sławentyn 1890 [d:golebarch4] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Antonina Józefa Kirschner (Kirszner)",
+"tytul": "",
+"daty": "(Lwów 1833 [d:kirarch1] - Sławentyn 1907 [d:golebarch3] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Walenty <b>Konstanty</b> Brutus Ładomirski",
+"tytul": "dzierż. dóbr Babin i Suchrów,\nwł. dóbr Tomaszowce, Markowce i Dzieduszyce Małe",
+"daty": "(Taurów 1832 [d:ladarch8]\n\n- Markowce 1895 [d:ladarch16] [d:ladarch33] )",
+"herby": [],
+"strona": "P"
+},
+{
+"imie": "Katarzyna Walentyna Gołaszewska",
+"tytul": "",
+"daty": "(Tarnów-Zamieście 1841 [d:golaszarch7]\n\n- Markowce 1917 [d:ladarch41] )",
+"herby": [],
+"strona": "P"
+}
+],
+"sluby_dziadk": [
+"∞ 1852 Lwów, par. Bożego Ciała [d:golebarch11]",
+"∞ 1862 par. Stanisławów [d:ladarch35]"
+],
+"rodzice": [
+{
+"imie": "Jan <b>Kazimierz</b> Gołębski",
+"tytul": "wł. dóbr Szumlany i Marianów\nmierniczy i urządzeniowiec lasów prywatnych",
+"daty": "(Sławentyn 1868 - Lipica Górna / Sławentyn 1935 [d:golebarch12] [d:golebarch2] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Helena Karolina Ładomirska",
+"tytul": "",
+"daty": "(Markowce 1873 [d:ladarch36] - Sławentyn 1918 [d:golebarch] )",
+"herby": [],
+"strona": "P"
+}
+],
+"slub_rodz": [
+"∞ 1895 Markowce, par. Tyśmienica [d:ladarch19]"
+],
+"potomkowie": {
+"herb": "pobogd.png",
+"tekst": "Konstanty, Stefan, Maria i Jerzy\n\n<b>GOŁĘBSCY</b>",
+"link": "../slownik-geo/geografia.html?filter=c2-c4"
+}
+},
+{
+"id": "krobiccy-ladomirscy",
+"tytul": "Wywód Przodków - Krobiccy i Ładomirscy",
+"etykieta": "Krobiccy | Ładomirscy",
+"hero": {
+"tytul_html": "Linia Krobickich i Ładomirskich",
+"znak": "Tablica Genealogiczna"
+},
+"pradziadkowie": [
+{
+"imie": "Eleutery Krobicki",
+"tytul": "wł. dóbr Górowa, Siedlce i Harklowa\n\ndzierż. d. Szczawnica, Gródek nad Dunajcem, Rożnów i Łapsze",
+"daty": "(Bierówka 1793 - Horná Lehota 1875 [d:krobarch15] )",
+"herby": [
+{
+"src": "nowina.png",
+"alt": "Nowina"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Antonina Franciszka Katarzyna Hołubowicz",
+"tytul": "",
+"daty": "(Rożnów 1799 [d:holubarch2] - Harklowa 1867 [d:krobarch16] )",
+"herby": [
+{
+"src": "janina.png",
+"alt": "Janina"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Maciej Gołaszewski",
+"tytul": "radca sądów we Lwowie, Samborze,\nTarnowie i Stanisławowie\n\nwł. dóbr Honoratówka",
+"daty": "(Kałusz 1797 [d:golaszarch2] - Honoratówka 1873 [d:golaszarch19] [d:golaszarch] )",
+"herby": [
+{
+"src": "kosciesza1.png",
+"alt": "Kościesza"
+},
+{
+"src": "kosciesza.png",
+"alt": "Własny"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Rafała (Rafaela) Wiktoria Malczewska",
+"tytul": "",
+"daty": "(Lwów 1801 [d:malczarch3] - Honoratówka 1863 [d:golaszarch1] [d:golaszarch] )",
+"herby": [
+{
+"src": "tarnawa.png",
+"alt": "Tarnawa"
+},
+{
+"src": "przyjaciel.png",
+"alt": "Przyjaciel"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Maciej <b>Brutus</b> Ładomirski",
+"tytul": "oficjalista w Kozłowie k/Buska\n\ndzierż. dóbr Taurów, Koniuszki i Kozłów\n\nwł. dóbr Wierzchnia",
+"daty": "(Filipkowce 1798 - )",
+"herby": [
+{
+"src": "lada2.png",
+"alt": "Łada"
+},
+{
+"src": "ladomirski.png",
+"alt": "Własny"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Karolina Weronika Janicka",
+"tytul": "wł. części dóbr Martynów i Hałuszczyńce",
+"daty": "(Martynów Nowy 1795 [d:ladarch21] - Markowce 1874 [d:ladarch46] )",
+"herby": [
+{
+"src": "rola.png",
+"alt": "Rola"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Maciej Gołaszewski",
+"tytul": "radca sądów we Lwowie, Samborze,\nTarnowie i Stanisławowie\n\nwł. dóbr Honoratówka",
+"daty": "(Kałusz 1797 [d:golaszarch2] - Honoratówka 1873 [d:golaszarch19] [d:golaszarch] )",
+"herby": [
+{
+"src": "kosciesza1.png",
+"alt": "Kościesza"
+},
+{
+"src": "kosciesza.png",
+"alt": "Własny"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Rafała (Rafaela) Wiktoria Malczewska",
+"tytul": "",
+"daty": "(Lwów 1801 [d:malczarch3] - Honoratówka 1863 [d:golaszarch1] [d:golaszarch] )",
+"herby": [
+{
+"src": "tarnawa.png",
+"alt": "Tarnawa"
+},
+{
+"src": "przyjaciel.png",
+"alt": "Przyjaciel"
+}
+],
+"strona": "P"
+}
+],
+"sluby_pradz": [
+"∞ 1818 Podole, par. Podole-Górowa [d:krobarch5]",
+"∞ 1825 Podbórze, par. Podkamień [d:golaszarch6]",
+"∞ ok. 1824",
+"∞ 1825 Podbórze, par. Podkamień [d:golaszarch6]"
+],
+"dziadkowie": [
+{
+"imie": "Ignacy <b>Konstanty</b> Krobicki",
+"tytul": "urz. rady miasta Krakowa, urz. cukrowni w Tłumaczu\n\nsekr. Tow. wzaj. ubezp. od ognia,\nuczestnik powstania styczniowego",
+"daty": "(Gródek nad Dunajcem 1824 [d:krobarch12]\n\n- Kraków 1864 [d:krobarch10] [d:krobarch2] [d:krobarch11] [d:krobarch3] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Teofila Józefa Gołaszewska",
+"tytul": "",
+"daty": "(Sambor ok. 1826 -\n\nKołomyja 1905 [d:krobarch7] [d:krobarch] [d:krobarch8] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Walenty <b>Konstanty</b> Brutus Ładomirski",
+"tytul": "dzierż. dóbr Babin i Suchrów,\n\nwł. dóbr Tomaszowce, Markowce i Dzieduszyce Małe",
+"daty": "(Taurów 1832 [d:ladarch8]\n\n- Markowce 1895 [d:ladarch16] [d:ladarch33] )",
+"herby": [],
+"strona": "P"
+},
+{
+"imie": "Katarzyna Walentyna Gołaszewska",
+"tytul": "",
+"daty": "(Tarnów-Zamieście 1841 [d:golaszarch7]\n\n- Markowce 1917 [d:ladarch41] )",
+"herby": [],
+"strona": "P"
+}
+],
+"sluby_dziadk": [
+"∞ 1849 Lwów, par. św. Mikołaja [d:krobarch6]",
+"∞ 1862 par. Stanisławów [d:ladarch35]"
+],
+"rodzice": [
+{
+"imie": "Michał <b>Leon</b> Eleutery Krobicki",
+"tytul": "c.k. inżynier we Lwowie, Kołomyi, Złoczowie i Bochni\n\ninżynier prywatny we Lwowie i Zakopanem",
+"daty": "(Harklowa 1854 - Kraków 1923 [d:krobarch9] [d:krobarch4] [d:krobarch3] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Zofia Waleria Ładomirska",
+"tytul": "",
+"daty": "(Suchrów 1866 [d:ladarch11] - Markowce 1927 [d:krobarch13] [d:krobarch17] )",
+"herby": [],
+"strona": "P"
+}
+],
+"slub_rodz": [
+"∞ 1889 Markowce, par. Tyśmienica [d:ladarch20]"
+],
+"potomkowie": {
+"herb": "nowinad.png",
+"tekst": "Mieczysław, Witold, Konstanty Adam i Władysław\n\n<b>z Rozprzy KROBICCY</b>",
+"link": "../slownik-geo/geografia.html?filter=c3-c4"
+}
+},
+{
+"id": "ladomirscy-krainscy",
+"tytul": "Wywód Przodków - Ładomirscy i Kraińscy",
+"etykieta": "Ładomirscy | Kraińscy",
+"hero": {
+"tytul_html": "Linia Ładomirskich i Kraińskich",
+"znak": "Tablica Genealogiczna IV"
+},
+"pradziadkowie": [
+{
+"imie": "Maciej <b>Brutus</b> Ładomirski",
+"tytul": "oficjalista w Kozłowie k/Buska\n\ndzierż. dóbr Taurów, Koniuszki i Kozłów\n\nwł. dóbr Wierzchnia",
+"daty": "(Filipkowce 1798 - )",
+"herby": [
+{
+"src": "lada2.png",
+"alt": "Łada"
+},
+{
+"src": "ladomirski.png",
+"alt": "Własny"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Karolina Weronika Janicka",
+"tytul": "wł. części dóbr Martynów i Hałuszczyńce",
+"daty": "(Martynów Nowy 1795 [d:ladarch21] - Markowce 1874 [d:ladarch46] )",
+"herby": [
+{
+"src": "rola.png",
+"alt": "Rola"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Maciej Gołaszewski",
+"tytul": "radca sądów we Lwowie, Samborze,\nTarnowie i Stanisławowie\n\nwł. dóbr Honoratówka",
+"daty": "(Kałusz 1797 [d:golaszarch2] - Honoratówka 1873 [d:golaszarch19] [d:golaszarch] )",
+"herby": [
+{
+"src": "kosciesza1.png",
+"alt": "Kościesza"
+},
+{
+"src": "kosciesza.png",
+"alt": "Własny"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Rafała (Rafaela) Wiktoria Malczewska",
+"tytul": "",
+"daty": "(Lwów 1801 [d:malczarch3] - Honoratówka 1863 [d:golaszarch1] [d:golaszarch] )",
+"herby": [
+{
+"src": "tarnawa.png",
+"alt": "Tarnawa"
+},
+{
+"src": "przyjaciel.png",
+"alt": "Przyjaciel"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Władysław Jerzy Wojciech Kraiński",
+"tytul": "wł. dóbr Hermanowice",
+"daty": "(Hermanowice 1797 [d:kraarch] -\nHermanowice 1840)",
+"herby": [
+{
+"src": "jelita.png",
+"alt": "Jelita"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Aniela Wiktor",
+"tytul": "",
+"daty": "(Wola Sękowa 1816 - Hermanowice 1887 [d:kraarch6] )\n\n\n/2∞ Nowotaniec, 1844, Eugeniusz Kraiński [d:kraarch12] /",
+"herby": [
+{
+"src": "brochwicz.png",
+"alt": "Brochwicz"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Teofil <b>Tytus</b> Tomasz Trzecieski",
+"tytul": "wł. dóbr Polanka, Miejsce, Siedliszcze i in.\n\npionier przemysłu naftowego\n\nwspółzał. pierwszyej kopalni i rafinerii ropy",
+"daty": "(Bażanówka 1811 - Polanka 1878 [d:trzecarch1] )",
+"herby": [
+{
+"src": "strzemie.png",
+"alt": "Strzemię"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Anna Antonina Zofia Węgleńska",
+"tytul": "",
+"daty": "(Lwów 1821 [d:trzecarch2] - Polanka 1857 [d:trzecarch1] )",
+"herby": [
+{
+"src": "szreniawa.png",
+"alt": "Szreniawa"
+}
+],
+"strona": "P"
+}
+],
+"sluby_pradz": [
+"∞ ok. 1824",
+"∞ 1825 Podbórze, par. Podkamień [d:golaszarch6]",
+"∞ 1840 Wola Sękowa, par. Nowotaniec [d:kraarch2]",
+"∞ 1845 Siedliszcze, par. Pawłów [d:trzecarch]"
+],
+"dziadkowie": [
+{
+"imie": "Walenty <b>Konstanty</b> Brutus Ładomirski",
+"tytul": "dzierż. dóbr Babin i Suchrów,\n\nwł. dóbr Tomaszowce, Markowce i Dzieduszyce Małe",
+"daty": "(Taurów 1832 [d:ladarch8]\n\n- Markowce 1895 [d:ladarch16] [d:ladarch33] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Katarzyna Walentyna Gołaszewska",
+"tytul": "",
+"daty": "(Tarnów-Zamieście 1841 [d:golaszarch7]\n\n- Markowce 1917 [d:ladarch41] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Władysław Marian Walenty Kraiński",
+"tytul": "wł. dóbr Niebocko, Wyszatyce i Jabłonka\n\nposeł do Sejmu Krajowego\n\nczłonek Izby Panów\n\nprezes Tow. Kr. Ziem. we Lwowie",
+"daty": "(Sękowa Wola 1841 [d:kraarch3]\n\n- Niebocko 1926 [d:kraarch9] [d:kraarch5] )",
+"herby": [],
+"strona": "P"
+},
+{
+"imie": "Maria Emilia Zofia Trzecieska",
+"tytul": "",
+"daty": "(Polanka 1853 - Markowce 1932 [d:kraarch11] [d:kraarch8] )",
+"herby": [],
+"strona": "P"
+}
+],
+"sluby_dziadk": [
+"∞ 1862 par. Stanisławów [d:ladarch35]",
+"∞ 1873 Miejsce Piastowe"
+],
+"rodzice": [
+{
+"imie": "Zdzisław Fabian Ładomirski",
+"tytul": "wł. dóbr Markowce",
+"daty": "(Babin 1864 [d:ladarch7] - Poznań 1950 [d:ladarch30] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Anna Maria Kraińska",
+"tytul": "",
+"daty": "(Miejsce Piastowe 1875 - Poznań 1959 [d:ladarch30] )",
+"herby": [],
+"strona": "P"
+}
+],
+"slub_rodz": [
+"∞ 1895 Jabłonka, par. Dydnia [d:ladarch]"
+],
+"potomkowie": {
+"herb": "ladad.png",
+"tekst": "Władysław Maria, Maria Monika, Jadwiga Maria Rafała,\n\nZofia Maria Franciszka, Stanisława Maria,\n\nKonstancja Maria Franciszka, Józef Maria Patrycjusz,\n\nZdzisław Maria, Andrzej Maria,\n\nMaciej <b>Kazimierz</b> Maria, Antoni Maria Józef i Anna\n\n<b>ŁADOMIRSCY</b>",
+"link": "../slownik-geo/geografia.html?filter=c4-c6"
+}
+},
+{
+"id": "fedorowiczowie-krainscy",
+"tytul": "Wywód Przodków - Linia Fedorowiczów i Kraińskich",
+"etykieta": "Fedorowiczowie | Kraińscy",
+"hero": {
+"tytul_html": "Linia Fedorowiczów i Kraińskich",
+"znak": "Tablica Genealogiczna"
+},
+"pradziadkowie": [
+{
+"imie": "Arian Fedorowicz",
+"tytul": "wł. dóbr Biletówka,\nLeżanówka i Klebanówka",
+"daty": "(Hnilice 1818 [d:fedarch] - 1856)",
+"herby": [
+{
+"src": "oginiec.png",
+"alt": "Oginiec"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Albertyna Nahlik",
+"tytul": "",
+"daty": "( - )",
+"herby": [
+{
+"src": "godziemba.png",
+"alt": "Godziemba"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Teofil Pankratiew/v/ff (Феофил Панкратьев)",
+"tytul": "vicegubernator chersoński",
+"daty": "(Irkuck ok. 1796 - Odessa lub Chersoń 1859)",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Celestyna Fonton de l'Etang-la-Ville",
+"tytul": "",
+"daty": "(Buyuk-Dere k/Stambułu 1815 -\nViareggio 1859 [d:pankarch] )",
+"herby": [
+{
+"src": "fonton.png",
+"alt": "Fonton"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Władysław Jerzy Wojciech Kraiński",
+"tytul": "wł. dóbr Hermanowice",
+"daty": "(Hermanowice 1797 [d:kraarch] - Hermanowice 1840)",
+"herby": [
+{
+"src": "jelita.png",
+"alt": "Jelita"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Aniela Wiktor",
+"tytul": "",
+"daty": "(Wola Sękowa 1816 - Hermanowice 1887 [d:kraarch6] )\n\n\n/2∞ Nowotaniec, 1844, Eugeniusz Kraiński [d:kraarch12] /",
+"herby": [
+{
+"src": "brochwicz.png",
+"alt": "Brochwicz"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Teofil <b>Tytus</b> Tomasz Trzecieski",
+"tytul": "wł. dóbr Polanka, Miejsce, Siedliszcze i in.\npionier przemysłu naftowego\nwspółzał. pierwszyej kopalni i rafinerii ropy",
+"daty": "(Bażanówka 1811 - Polanka 1878 [d:trzecarch1] )",
+"herby": [
+{
+"src": "strzemie.png",
+"alt": "Strzemię"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Anna Antonina Zofia Węgleńska",
+"tytul": "",
+"daty": "(Lwów 1821 [d:trzecarch2] - Polanka 1857 [d:trzecarch1] )",
+"herby": [
+{
+"src": "szreniawa.png",
+"alt": "Szreniawa"
+}
+],
+"strona": "P"
+}
+],
+"sluby_pradz": [
+"∞ ok. 1845",
+"∞ 1838 Odessa, praw. sobór kat.",
+"∞ 1840 Wola Sękowa, par. Nowotaniec [d:kraarch2]",
+"∞ 1845 Siedliszcze, par. Pawłów [d:trzecarch]"
+],
+"dziadkowie": [
+{
+"imie": "Tadeusz Adolf Fedorowicz",
+"tytul": "wł. dóbr Klebanówka, Szyły i Kamionki\nposeł do Sejmu Krajowego",
+"daty": "(Biletówka /Bielanówka/ 1849 [d:fedarch2]\n- Klebanówka 1919 [d:fedarch6] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Julia Pankratiew",
+"tytul": "",
+"daty": "(ok. 1850 - Głęboka k/Jarosławia 1941)",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Władysław Marian Walenty Kraiński",
+"tytul": "wł. dóbr Niebocko, Wyszatyce i Jabłonka\nposeł do Sejmu Krajowego\nczłonek Izby Panów\nprezes Tow. Kr. Ziem. we Lwowie",
+"daty": "(Sękowa Wola 1841 [d:kraarch3]\n- Niebocko 1926 [d:kraarch9] [d:kraarch5] )",
+"herby": [],
+"strona": "P"
+},
+{
+"imie": "Maria Emilia Zofia Trzecieska",
+"tytul": "",
+"daty": "(Polanka 1853 - Markowce 1932 [d:kraarch11] [d:kraarch8] )",
+"herby": [],
+"strona": "P"
+}
+],
+"sluby_dziadk": [
+"∞ ok. 1873",
+"∞ 1873 Miejsce Piastowe"
+],
+"rodzice": [
+{
+"imie": "Aleksander Arian Teofil Fedorowicz",
+"tytul": "dzierżawca dóbr Jackowce\nwł. dóbr Klebanówka, Szyły i Kamionki\nzał. spólki handlowo-zbożowej \"Fedbork\" w Tarnopolu\nzałożyciel garbarni \"Pellis\" we Lwowie",
+"daty": "(Klebanówka 1875 [d:fedarch5] - Gościno 1951, poch. Laski [d:fedarch4] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Zofia Maria Walentyna Kraińska",
+"tytul": "",
+"daty": "(Miejsce Piastowe 1876 - Laski 1966 [d:fedarch4] )",
+"herby": [],
+"strona": "P"
+}
+],
+"slub_rodz": [
+"∞ 1902 Wyszatyce"
+],
+"potomkowie": {
+"herb": "oginiecd.png",
+"tekst": "Jerzy Andrzej Maria, Andrzej Antoni Maria,\nWłodzimierz Teofil, Tadeusz Aleksander Maria,\nOlga Maria Zofia, Jan Józef Teofil, Maria,\nAleksander Antoni Maria i Aniela\n<b>Fedorowiczowie-Jackowscy</b>",
+"link": "../slownik-geo/geografia.html?filter=c5-c6"
+}
+},
+{
+"id": "krainscy-wlodkowie",
+"tytul": "Wywód Przodków - Kraińscy i Włodkowie",
+"etykieta": "Kraińscy | Włodkowie",
+"hero": {
+"tytul_html": "Linia Kraińskich i Włodków",
+"znak": "Tablica Genealogiczna VI"
+},
+"pradziadkowie": [
+{
+"imie": "Władysław Jerzy Wojciech Kraiński",
+"tytul": "wł. dóbr Hermanowice",
+"daty": "(Hermanowice 1797 [d:kraarch] - Hermanowice 1840)",
+"herby": [
+{
+"src": "jelita.png",
+"alt": "Jelita"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Aniela Wiktor",
+"tytul": "",
+"daty": "(Wola Sękowa 1816 - Hermanowice 1887 [d:kraarch6] )\n\n\n/2∞ Nowotaniec, 1844, Eugeniusz Kraiński [d:kraarch12] /",
+"herby": [
+{
+"src": "brochwicz.png",
+"alt": "Brochwicz"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Teofil <b>Tytus</b> Tomasz Trzecieski",
+"tytul": "wł. dóbr Polanka, Miejsce, Siedliszcze i in.\n\npionier przemysłu naftowego\n\nwspółzał. pierwszyej kopalni i rafinerii ropy",
+"daty": "(Bażanówka 1811 - Polanka 1878 [d:trzecarch1] )",
+"herby": [
+{
+"src": "strzemie.png",
+"alt": "Strzemię"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Anna Antonina Zofia Węgleńska",
+"tytul": "",
+"daty": "(Lwów 1821 [d:trzecarch2] - Polanka 1857 [d:trzecarch1] )",
+"herby": [
+{
+"src": "szreniawa.png",
+"alt": "Szreniawa"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Roman Włodek",
+"tytul": "wł. dóbr Sygneczów",
+"daty": "(Wieliczka 1818 - Dąbrowica / Podstolice 1879 [d:wlodarch2] )",
+"herby": [
+{
+"src": "sulima.png",
+"alt": "Sulima"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Emilia Amalia Szuyska",
+"tytul": "",
+"daty": "(Zręczyce 1818 - Hietzing / Podstolice 1863 [d:wlodarch6] [d:wlodarch2] )",
+"herby": [
+{
+"src": "pogonru.png",
+"alt": "Pogoń Ruska"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Jan-Ewangelista Götz-Okocimski",
+"tytul": "wł. dóbr i browaru Okocim",
+"daty": "(Langenenslingen 1815 [d:goetzarch5] - Okocim 1893 [d:goetzarch9] [d:goetzarch8] [d:goetzarch1] [d:goetzarch3] )",
+"herby": [
+{
+"src": "goetz.png",
+"alt": "Götz"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Albina Katarzyna Żiszka",
+"tytul": "",
+"daty": "(Praga 1834 [d:goetzarch] - Wiedeń / Okocim 1914 [d:goetzarch7] [d:goetzarch3] )",
+"herby": [],
+"strona": "P"
+}
+],
+"sluby_pradz": [
+"∞ 1840 Wola Sękowa, par. Nowotaniec [d:kraarch2]",
+"∞ 1845 Siedliszcze, par. Pawłów [d:trzecarch]",
+"∞ 1850 Kraków, par. \"Mariacka\" [d:wlodarch]",
+"∞ 1856 Praga, par. św. Mikołaja [d:goetzarch2]"
+],
+"dziadkowie": [
+{
+"imie": "Władysław Marian Walenty Kraiński",
+"tytul": "wł. dóbr Niebocko, Wyszatyce i Jabłonka\n\nposeł do Sejmu Krajowego\n\nczłonek Izby Panów\n\nprezes Tow. Kr. Ziem. we Lwowie",
+"daty": "(Sękowa Wola 1841 [d:kraarch3]\n\n- Niebocko 1926 [d:kraarch9] [d:kraarch5] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Maria Emilia Zofia Trzecieska",
+"tytul": "",
+"daty": "(Polanka 1853 - Markowce 1932 [d:kraarch11] [d:kraarch8] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Zdzisław Roman Artur Włodek",
+"tytul": "wł. dóbr Dąbrowica i Niegowić",
+"daty": "(Kraków 1852 [d:wlodarch7]\n\n- Kraków / Niegowić 1928 [d:wlodarch8] [d:wlodarch4] [d:wlodarch3] )",
+"herby": [],
+"strona": "P"
+},
+{
+"imie": "Albina Teresa Maria Götz-Okocimska",
+"tytul": "",
+"daty": "(Okocim 1860 [d:goetzarch4]\n\n- Kraków / Niegowić 1937 [d:wlodarch5] [d:wlodarch3] )",
+"herby": [],
+"strona": "P"
+}
+],
+"sluby_dziadk": [
+"∞ 1873 Miejsce Piastowe",
+"∞ 1879 Okocim [d:goetzarch10]"
+],
+"rodzice": [
+{
+"imie": "Antoni Maurycy Walenty Kraiński",
+"tytul": "wł. dóbr Niebocko, Wyszatyce i Jabłonka",
+"daty": "(Wyszatyce 1883 - Warszawa / Katowice 1975 [d:kraarch4] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Zofia Bolesława Róża Włodek",
+"tytul": "",
+"daty": "(Dąbrowica 1890 [d:wlodarch1] - Katowice 1961 [d:kraarch4] )",
+"herby": [],
+"strona": "P"
+}
+],
+"slub_rodz": [
+"∞ 1914 Dąbrowica, par. Niegowić [d:kraarch10]"
+],
+"potomkowie": {
+"herb": "jelitad.png",
+"tekst": "Maria, Albina Maria, Stanisław-Kostka Marian Walenty,\n\nKarolina Maria, Antoni Hieronim i Jan Sykstus Maria\n\n<b>z Krainki Kraińscy</b>",
+"link": "../slownik-geo/geografia.html?filter=c6-c8"
+}
+},
+{
+"id": "wiszniewscy-krainscy",
+"tytul": "Wywód Przodków - Wiszniewscy i Kraińscy",
+"etykieta": "Wiszniewscy | Kraińscy",
+"hero": {
+"tytul_html": "Linia Wiszniewskich i Kraińskich",
+"znak": "Tablica Genealogiczna VII"
+},
+"pradziadkowie": [
+{
+"imie": "Jan-Kanty Franciszek-Ksawery Wiszniewski",
+"tytul": "oficer wojsk napoleońskich\n\npisarz i ławnik w Sądzie Pow. w Owruczu\n\nposesor zastawny dóbr Woniajki\n\nwł. dóbr Kamień, Jackowicze i Serkowszczyzna",
+"daty": "(Zarszyn 1793 [d:wiszarch29] - przed 1853)",
+"herby": [
+{
+"src": "ramult.png",
+"alt": "Ramułt odm."
+},
+{
+"src": "ramult1.png",
+"alt": "Ramułt"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Róża Ciechanowska",
+"tytul": "",
+"daty": "(ok. 1812 - po 1869)",
+"herby": [
+{
+"src": "dabrowa.png",
+"alt": "Dąbrowa"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Jan Zakrzewski",
+"tytul": "wł. dóbr Niedzieliska",
+"daty": "(Roztoczki 1805 - ?)",
+"herby": [
+{
+"src": "jastrzebiec.png",
+"alt": "Jastrzębiec"
+},
+{
+"src": "trzaska.png",
+"alt": "Trzaska"
+}
+],
+"strona": "L"
+},
+{
+"imie": "Elżbieta Czerny",
+"tytul": "wł. dóbr Niedzieliska",
+"daty": "(Olchowce/Sanok 1819 - ?)\n\n\n/∞ par. Świrz 1850 Antoni Michalewski/",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Władysław Jerzy Wojciech Kraiński",
+"tytul": "wł. dóbr Hermanowice",
+"daty": "(Hermanowice 1797 [d:kraarch] -\nHermanowice 1840)",
+"herby": [
+{
+"src": "jelita.png",
+"alt": "Jelita"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Aniela Wiktor",
+"tytul": "",
+"daty": "(Wola Sękowa 1816 - Hermanowice 1887 [d:kraarch6] )\n\n\n/2∞ Nowotaniec, 1844, Eugeniusz Kraiński [d:kraarch12] /",
+"herby": [
+{
+"src": "brochwicz.png",
+"alt": "Brochwicz"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Teofil <b>Tytus</b> Tomasz Trzecieski",
+"tytul": "wł. dóbr Polanka, Miejsce, Siedliszcze i in.\n\npionier przemysłu naftowego\n\nwspółzał. pierwszyej kopalni i rafinerii ropy",
+"daty": "(Bażanówka 1811 - Polanka 1878 [d:trzecarch1] )",
+"herby": [
+{
+"src": "strzemie.png",
+"alt": "Strzemię"
+}
+],
+"strona": "P"
+},
+{
+"imie": "Anna Antonina Zofia Węgleńska",
+"tytul": "",
+"daty": "(Lwów 1821 [d:trzecarch2] - Polanka 1857 [d:trzecarch1] )",
+"herby": [
+{
+"src": "szreniawa.png",
+"alt": "Szreniawa"
+}
+],
+"strona": "P"
+}
+],
+"sluby_pradz": [
+"∞ ok. 1829 par. Owrucz",
+"—",
+"∞ 1840 Wola Sękowa, par. Nowotaniec [d:kraarch2]",
+"∞ 1845 Siedliszcze, par. Pawłów [d:trzecarch]"
+],
+"dziadkowie": [
+{
+"imie": "Leonard Wiszniewski",
+"tytul": "powstaniec styczniowy\n\nprzeds. bud. dróg i kolei w Mołdawii\n\nwłaściciel kopalni ropy\n\nposeł do Sejmu Krajowego\n\nmarszałek pow. drohobyckiego",
+"daty": "(Woniajki /Красностав/ 1835 [d:wiszarch28]\n\n- Dąbrowa Tarnowska 1914 [d:wiszarch5] [d:wiszarch4] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Ludmiła Czerny-Zakrzewska",
+"tytul": "",
+"daty": "(Niedzieliska ok. 1848 -\n\nPointe Claire k/Montrealu 1934 [d:wiszarch16] [d:wiszarch25] )",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Władysław Marian Walenty Kraiński",
+"tytul": "wł. dóbr Niebocko, Wyszatyce i Jabłonka\n\nposeł do Sejmu Krajowego\n\nczłonek Izby Panów\n\nprezes Tow. Kr. Ziem. we Lwowie",
+"daty": "(Sękowa Wola 1841 [d:kraarch3]\n\n- Niebocko 1926 [d:kraarch9] [d:kraarch5] )",
+"herby": [],
+"strona": "P"
+},
+{
+"imie": "Maria Emilia Zofia Trzecieska",
+"tytul": "",
+"daty": "(Polanka 1853 - Markowce 1932 [d:kraarch11] [d:kraarch8] )",
+"herby": [],
+"strona": "P"
+}
+],
+"sluby_dziadk": [
+"∞ 1869 Lwów, par. św. Antoniego [d:wiszarch26]",
+"∞ 1873 Miejsce Piastowe"
+],
+"rodzice": [
+{
+"imie": "Maria <b>Ludwik</b> Błażej Wiszniewski",
+"tytul": "wł. dóbr Horyhlady i Ostra",
+"daty": "(Bagienica / Dąbrowa Tarnowska 1879 [d:wiszarch9] -\n\nprawd. Chersoń 1940)",
+"herby": [],
+"strona": "L"
+},
+{
+"imie": "Teresa Maria Walentyna Kraiński",
+"tytul": "wł. dóbr Dźwiniacz Dolny",
+"daty": "(Wyszatyce 1888 - Nowy Sącz 1965 [d:wiszarch33] )",
+"herby": [],
+"strona": "P"
+}
+],
+"slub_rodz": [
+"∞ 1908 Lwów, par. św. Marii Magdaleny [d:wiszarch17]"
+],
+"potomkowie": {
+"herb": "ramultd.png",
+"tekst": "Jan Leonard Maria, Teresa Maria Anna, Anna Maria,\n\nKrystyna Maria, Stanisław Maria, Tadeusz Maria\n\ni Andrzej Maria\n\n<b>Wiszniewscy</b>",
+"link": "../slownik-geo/geografia.html?filter=c7-c6"
+}
+}
+]

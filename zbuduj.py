@@ -192,7 +192,7 @@ def main():
                 .replace('{{TAG}}', 'div' if re.search(r'<main\b', tresc_bez) else 'main'))
             zapisz(os.path.join(WYJSCIE, rel), strona)
             zbudowane += 1
-            if rel != 'szukaj.html':
+            if rel != 'szukaj.html' and not dane.get('bez_indeksu'):
                 d_ = dzial_strony(rel)
                 indeks.append({'tytul': tytul.split(' | ')[0], 'url': rel, 'dzial': dane.get('dzial') or (d_['nazwa'] if d_ else ('Strona główna' if rel == 'index.html' else 'Strona')), 'tekst': tekst_do_indeksu(tresc_bez)[:6000]})
     # pliki kopiowane bez zmian (z poprawką nazw PNG -> JPG)
@@ -231,6 +231,14 @@ def main():
                 linie += [o['malz']['imie']] + [l['t'] for l in o['malz']['opis']]
             linie = [re.sub(r'</?b>', '', x) for x in linie]
             indeks.append({'tytul': linie[0], 'url': 'genealogia/' + strona + '?osoba=' + str(o['id']), 'dzial': dzial, 'tekst': ' · '.join(linie)})
+    # osoby z wywodów przodków
+    dane_wyw = os.path.join(WYJSCIE, 'genealogia', 'wywody-dane.json')
+    if os.path.exists(dane_wyw):
+        for t in json.loads(czytaj(dane_wyw)):
+            for o in t['rodzice'] + t['dziadkowie'] + t['pradziadkowie']:
+                im = re.sub(r'</?b>', '', o['imie'])
+                opis = re.sub(r'\[d:\w+\]|</?b>', '', ' · '.join(x for x in (o['tytul'], o['daty']) if x))
+                indeks.append({'tytul': im, 'url': 'genealogia/wywody-przodkow.html#' + t['id'], 'dzial': 'Wywody przodków · ' + t['etykieta'].replace(' | ', ' i '), 'tekst': re.sub(r'\s+', ' ', opis)})
     zapisz(os.path.join(WYJSCIE, 'szukaj-indeks.json'), json.dumps(indeks, ensure_ascii=False, separators=(',', ':')))
     zapisz(os.path.join(WYJSCIE, '.nojekyll'), '')
     print(f'Zbudowano {zbudowane} stron, {len(indeks)} pozycji w wyszukiwarce.')

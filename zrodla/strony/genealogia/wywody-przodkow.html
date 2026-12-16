@@ -1,0 +1,26 @@
+<!--strona
+{
+ "tytul": "Wywody przodków",
+ "opis": "Wywody przodków klanu Ładomirskich i Kraińskich — siedem tablic genealogicznych, po cztery pokolenia przodków każdej gałęzi, z herbami, datami ślubów i dokumentami z archiwum.",
+ "uklad": "tresc",
+ "hero": {
+  "znak": "Tablice Genealogiczne",
+  "tytul_html": "Wywody <em>przodków</em>",
+  "podtytul": "Siedem tablic genealogicznych — po cztery pokolenia przodków każdej gałęzi klanu"
+ },
+ "skrypty": [
+  "assets/js/wywody.js"
+ ]
+}
+-->
+<div class="wy">
+<div class="wy-zak-ramka" id="wyZakR"><button class="wy-zak-str wy-l" id="wyZakL" type="button" aria-label="Przewiń w lewo">‹</button><nav class="wy-zakladki" id="wyZak" role="tablist" aria-label="Tablice genealogiczne"></nav><button class="wy-zak-str wy-p" id="wyZakP" type="button" aria-label="Przewiń w prawo">›</button></div>
+<div class="wy-naglowek-t" id="wyNag"></div>
+<main class="wy-wykres" id="wyWykres" role="tabpanel" data-dane="wywody-dane.json"><svg class="wy-linie" id="wyLinie" aria-hidden="true"></svg><div class="wy-piramida" id="wyPir"></div></main>
+<div class="wy-nawig"><button id="wyPoprz" type="button">‹ Poprzednia tablica</button><button id="wyNast" type="button">Następna tablica ›</button></div>
+<aside class="wy-karta" id="wyKarta" hidden aria-live="polite"></aside>
+<div class="wy-stopka">
+  <div class="wy-legenda"><span><i></i> po mieczu (ojciec)</span><span><i class="P"></i> po kądzieli (matka)</span><span><span class="wy-wsp">×4</span> osoba występuje w kilku tablicach</span></div>
+  Kliknij osobę, aby zobaczyć pełny opis, dokumenty i tablice, w których także występuje. Przyciski dokumentów otwierają skany w archiwum.
+</div>
+</div>
