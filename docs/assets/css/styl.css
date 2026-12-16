@@ -531,6 +531,7 @@ a.wy-dok:hover{background:var(--gl);border-color:var(--gl);color:#1e1a14}
 .gr-okno{max-width:1240px;margin:22px auto 0;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;align-items:start}
 .gr-mapa-w{position:sticky;top:76px;border-radius:30px;overflow:hidden;border:1px solid var(--pale);box-shadow:0 10px 30px rgba(30,26,20,.08);background:#e9e3d6}
 #grMapa{height:min(74vh,720px);min-height:420px;background:#e9e3d6}
+#grMapa .leaflet-tile-pane{filter:saturate(.55) sepia(.12) brightness(1.02)}
 .gr-okres{position:absolute;left:14px;top:14px;z-index:400;padding:8px 14px;border-radius:16px;background:rgba(255,255,255,.94);box-shadow:0 6px 18px rgba(30,26,20,.12);font-size:12px;color:var(--sep);line-height:1.35}
 .gr-okres b{display:block;font:500 17px/1.1 'Cormorant Garamond',serif;color:var(--ink)}
 .gr-leg{position:absolute;left:14px;bottom:14px;z-index:400;padding:10px 14px;border-radius:16px;background:rgba(255,255,255,.94);box-shadow:0 6px 18px rgba(30,26,20,.12);font-size:12px;color:var(--sep);display:grid;gap:4px}

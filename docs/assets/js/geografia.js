@@ -19,7 +19,7 @@ const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''
 const tlo = r => r.length > 1 ? `linear-gradient(90deg,${RODY[r[0]].k} 50%,${RODY[r[1]].k} 50%)` : RODY[r[0]].k;
 
 const map = L.map('grMapa', {zoomControl:false, scrollWheelZoom:false, zoomSnap:0.25, attributionControl:true, worldCopyJump:true});
-L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>', subdomains:'abcd', maxZoom:18}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom:19}).addTo(map);
 // granice historyczne
 const granice = L.layerGroup([
   L.polygon(GR.galicja, {stroke:true, color:'#6b7f9e', weight:1, fillColor:'#7890aa', fillOpacity:.22, interactive:false}),
