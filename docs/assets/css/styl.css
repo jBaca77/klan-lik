@@ -774,6 +774,26 @@ html body .legacy .bs-gora,html body .legacy .bs-dol{background-color:transparen
 html body .legacy .bs-gora{background:#fff}
 html body .legacy .bs-tabs,html body .legacy .bs-dol{background:transparent;box-shadow:none;border:0;padding-top:0;padding-bottom:0}
 
+/* bs: układ z panelem bocznym */
+html body .legacy .bs-uklad{max-width:1180px;margin:0 auto;padding:0 16px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+html body .legacy .bs-glowna{min-width:0}
+html body .legacy .bs-glowna>*,html body .legacy .bs-glowna .content-container,html body .legacy .bs-glowna .content-wrap,html body .legacy .bs-glowna .media-section{max-width:none;margin-left:0;margin-right:0}
+html body .legacy .bs-glowna .media-section{padding-left:0;padding-right:0}
+html body .legacy .bs-glowna>:first-child{margin-top:0}
+html body .bs-bok{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin;padding:24px;border-radius:26px;background:var(--green-dark);color:#f8f4ee;box-sizing:border-box}
+html body .bs-bok h3{margin:0 0 10px;padding:0;border:0;font:500 12px var(--sans,Jost),sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);background:none}
+html body .bs-bok h3:not(:first-child){margin-top:22px}
+html body .bs-bok ul{list-style:none;margin:0;padding:0}
+html body .bs-bok li{margin:0;padding:0}
+html body .bs-bok li::before{display:none}
+html body .bs-bok a{display:block;padding:7px 0;color:#f8f4ee;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px;line-height:1.35;background:none}
+html body .bs-bok a:hover{color:var(--gold-light)}
+html body .bs-bok a.on{color:var(--gold-light);font-weight:500}
+html body .bs-bok a.on::before{content:"› "}
+html body .legacy .bs-nav-g{margin:0 auto 28px}
+@media(max-width:980px){html body .legacy .bs-uklad{grid-template-columns:1fr}html body .bs-bok{position:static;max-height:none}}
+@media(max-width:700px){html body .legacy .bs-uklad{padding:0 8px}}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}
