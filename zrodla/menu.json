@@ -165,15 +165,17 @@
    "linki": [
     {
      "nazwa": "Pamięć",
-     "url": "pamiec/pamiec.html"
-    },
-    {
-     "nazwa": "Oś czasu pamięci",
-     "url": "pamiec/wspomnienie-zmarlych.html"
-    },
-    {
-     "nazwa": "Miejsca pochówku",
-     "url": "pamiec/miejsca-pochowku.html"
+     "url": "pamiec/pamiec.html",
+     "dzieci": [
+      {
+       "nazwa": "Oś czasu pamięci",
+       "url": "pamiec/wspomnienie-zmarlych.html"
+      },
+      {
+       "nazwa": "Miejsca pochówku",
+       "url": "pamiec/miejsca-pochowku.html"
+      }
+     ]
     }
    ]
   },
