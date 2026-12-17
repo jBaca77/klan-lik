@@ -828,6 +828,15 @@ html body .legacy .tf-mapa .leaflet-marker-icon.tf-pin{margin-left:-11px!importa
 html body .legacy .sketch-placeholder.tf-szkic{background:#1e1a14;padding:10px}
 .tf-lb-pole img{background:#1e1a14}
 
+/* bs: tekst i zdjęcia jedno pod drugim (bez kolumn) */
+html body .legacy .bs-glowna .child-layout{flex-direction:column;gap:22px}
+html body .legacy .bs-glowna .child-text{width:100%}
+html body .legacy .bs-glowna .child-media{max-width:none;width:100%;grid-template-columns:repeat(auto-fill,minmax(200px,240px));justify-content:center}
+html body .legacy .bs-glowna .child-media.single{max-width:none;grid-template-columns:minmax(200px,280px)}
+html body .legacy .bs-glowna .profile-header{grid-template-columns:1fr;gap:30px;text-align:left}
+html body .legacy .bs-glowna .main-photo-frame{max-width:320px;margin:0 auto}
+html body .legacy .bs-glowna .img-float-right,html body .legacy .bs-glowna .img-float-left{float:none;display:block;margin:10px auto 24px;max-width:100%}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}
