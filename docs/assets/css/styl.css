@@ -721,6 +721,59 @@ html{scroll-behavior:smooth}
 .bi-karta:target{box-shadow:0 0 0 6px rgba(200,169,110,.45),0 18px 44px rgba(30,26,20,.13)}
 .bi-stopka a{color:var(--gold)}
 
+/* =========================================================
+   BIOGRAFIE — PODSTRONY (spójne z .bi i .mj)
+   ========================================================= */
+html body .bs-gora{max-width:1180px;margin:-34px auto 0;padding:10px 10px 10px 16px;position:relative;z-index:5;display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-radius:30px;background:#fff;box-shadow:0 16px 40px rgba(30,26,20,.14)}
+html body .bs-os{display:flex;align-items:center;gap:12px;min-width:0;margin-right:auto}
+html body .bs-os img{height:46px;width:auto;flex:none}
+html body .bs-os div{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+html body .bs-rod{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+html body .bs-os b{font:500 22px/1.1 var(--serif);color:var(--ink)}
+html body .bs-lata{font:italic 400 15px var(--serif);color:var(--sepia)}
+html body .bs-tabs{display:flex;gap:6px;flex-wrap:wrap}
+html body .bs-tabs a{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--sepia-pale);background:#fff;text-decoration:none;color:var(--ink);font-size:14px;white-space:nowrap}
+html body .bs-tabs a:hover{background:var(--gold-light);border-color:var(--gold-light)}
+html body .bs-tabs a.on{background:var(--green-dark);border-color:var(--green-dark);color:#f8f4ee}
+html body .bs-dol{max-width:1180px;margin:34px auto 10px;padding:0 16px}
+/* treść: czytelna typografia jak w opisach miejscowości */
+html body .legacy .content-container,html body .legacy .content-wrap{max-width:860px}
+html body .legacy .content-container p,html body .legacy .content-wrap p,html body .legacy .bio-para,html body .legacy .text-content p{font-size:17px;line-height:1.75;text-align:left;color:var(--ink)}
+html body .legacy .section-tag{font:500 12px 'Jost',sans-serif;letter-spacing:.24em;color:var(--gold);margin:6px 0 12px}
+html body .legacy .life-stage{margin-bottom:34px}
+html body .legacy .media-section{max-width:1180px;margin:56px auto 0;padding:0 16px}
+html body .legacy .media-title{font:400 clamp(1.9rem,3.4vw,2.6rem)/1.1 var(--serif);text-align:left;margin:0 0 20px;color:var(--ink)}
+html body .legacy .media-title::before{content:'Materiały';display:block;font:500 12px 'Jost',sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+html body .legacy .photo-grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+html body .legacy .photo-card{padding:0;border-radius:18px;aspect-ratio:4/3;background:var(--sepia-pale);border:0;box-shadow:0 6px 18px rgba(30,26,20,.08)}
+html body .legacy .photo-card img{width:100%;height:100%;object-fit:cover;border-radius:18px;transition:transform .3s}
+html body .legacy .photo-card:hover img{transform:scale(1.05)}
+html body .legacy .pope-quote,html body .legacy .vatican-quote,html body .legacy .note-box,html body .legacy .family-box,html body .legacy .intro-box{border-radius:22px;background:#f8f4ee;border:0;border-left:4px solid var(--gold-light);box-shadow:none}
+html body .legacy .sources-section,html body .legacy .source-box,html body .legacy .source-info{border-radius:26px;background:#fff;border:1px solid var(--sepia-pale);box-shadow:0 8px 30px rgba(30,26,20,.05)}
+html body .legacy .sources-section h3,html body .legacy .source-title{color:var(--gold);font:500 12px 'Jost',sans-serif;letter-spacing:.24em;text-transform:uppercase}
+html body .legacy .sources-list li{color:#3d3628}
+html body .legacy .caption{font-size:13px;color:var(--sepia);font-style:normal}
+html body .legacy .inline-photo img,html body .legacy .img-float-left img,html body .legacy .img-float-right img{border-radius:16px}
+html body .legacy .book-item,html body .legacy .blessing-item,html body .legacy .audio-card,html body .legacy .child-item,html body .legacy .letter-content{border-radius:22px}
+html body .legacy .audio-card{background:#fff;border:1px solid var(--sepia-pale);padding:14px 16px;box-shadow:0 4px 14px rgba(30,26,20,.05)}
+html body .legacy .bs-gora{margin-bottom:28px}
+html body .legacy .bs-dol{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+html body .legacy .bs-dol .mj-btn{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--sepia-pale);background:#fff;color:var(--ink);text-decoration:none;font-size:14px}
+html body .legacy .bs-dol .mj-btn:hover{background:var(--gold-light);border-color:var(--gold-light)}
+html body .legacy .bs-tabs a{padding:0 16px}
+
+@media(max-width:700px){
+  html body .bs-gora{margin:-34px 8px 0;border-radius:24px;padding:10px 12px}
+  html body .bs-tabs{width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -4px;padding:0 4px}
+  html body .bs-tabs::-webkit-scrollbar{display:none}
+  html body .bs-tabs a{height:36px;padding:0 13px;font-size:13px}
+  html body .legacy .content-container p,html body .legacy .content-wrap p,html body .legacy .bio-para,html body .legacy .text-content p{font-size:16px}
+  html body .legacy .photo-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto;gap:8px}
+}
+html body .legacy .bs-gora,html body .legacy .bs-dol{background-color:transparent}
+html body .legacy .bs-gora{background:#fff}
+html body .legacy .bs-tabs,html body .legacy .bs-dol{background:transparent;box-shadow:none;border:0;padding-top:0;padding-bottom:0}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}
