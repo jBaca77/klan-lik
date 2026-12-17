@@ -3,7 +3,11 @@
  "tytul": "ks. Tadeusz Fedorowicz - Życie",
  "opis": "",
  "zrodlo": "slownik-biogr/zycie.html",
- "head": [],
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
+ "skrypty": ["assets/js/mapa-tf.js"],
  "hero": {
   "tytul_html": "ks. Tadeusz Aleksander Maria Fedorowicz",
   "znak": "Rodowód i Służba",
@@ -108,7 +112,8 @@
 <div class="maps-grid">
 <div class="map-card">
 <h4>Mapa Interaktywna</h4>
-<iframe allowfullscreen="" height="300" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2438.411!2d20.84!3d52.28!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTLCsDE2JzQ4LjAiTiAyMMKwNTAnMjQuMCJF!5e0!3m2!1spl!2spl!4v1620000000000" style="border:0;" width="100%"></iframe>
+<div id="tfMapa" class="tf-mapa" role="region" aria-label="Mapa miejsc z życia ks. Tadeusza Fedorowicza"></div>
+<p class="tf-mapa-pod">Kliknij punkt, aby przeczytać, co działo się w tym miejscu.</p>
 </div>
 <div class="map-card">
 <h4>Szkic trasy (Kazachstan)</h4>
