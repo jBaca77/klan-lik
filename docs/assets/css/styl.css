@@ -803,6 +803,20 @@ html body .legacy .tf-mapa-pod{margin-top:10px;font-size:13px;color:var(--sepia)
 .leaflet-container .tf-pop b{display:block;font:500 19px/1.2 "Cormorant Garamond",serif;color:#2c3e2d}
 .leaflet-container .tf-pop i{display:block;margin:2px 0 6px;font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9b7d4a}
 .leaflet-container .tf-pop p{margin:0;font-size:13.5px;line-height:1.5}
+html body .legacy .tf-mapa .leaflet-popup-content-wrapper{padding:0;border-radius:18px}
+html body .legacy .tf-mapa .leaflet-popup-content{margin:16px 20px 16px 20px;width:auto}
+html body .legacy .tf-mapa .leaflet-popup-close-button{top:6px;right:8px;width:24px;height:24px;font:18px/24px Jost,sans-serif;color:#9b7d4a}
+html body .legacy .tf-mapa .tf-pop{padding-right:10px}
+html body .legacy .sketch-placeholder.tf-szkic{height:340px;border:0;border-radius:16px;background:#fbf8f2;cursor:zoom-in;transition:box-shadow .2s}
+html body .legacy .sketch-placeholder.tf-szkic:hover,html body .legacy .sketch-placeholder.tf-szkic:focus-visible{box-shadow:0 0 0 3px #c8a96e;outline:0}
+.tf-lb{position:fixed;inset:0;z-index:3000;background:rgba(20,18,14,.92);display:flex;align-items:center;justify-content:center}
+.tf-lb-pole{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;cursor:grab}
+.tf-lb-pole:active{cursor:grabbing}
+.tf-lb-pole img{max-width:94vw;max-height:86vh;border-radius:14px;background:#fff;transform-origin:center;user-select:none;-webkit-user-drag:none}
+.tf-lb-przyc{position:absolute;top:16px;right:16px;display:flex;gap:8px;z-index:2}
+.tf-lb-przyc button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(200,169,110,.6);background:#2c3e2d;color:#f8f4ee;font:24px/1 Jost,sans-serif;cursor:pointer}
+.tf-lb-przyc button:hover{background:#c8a96e;color:#1e1a14}
+.tf-lb-pod{position:absolute;bottom:14px;left:0;right:0;margin:0;text-align:center;color:rgba(248,244,238,.7);font:13px Jost,sans-serif;pointer-events:none;padding:0 16px}
 
 /* ---- Telefon ---- */
 @media (max-width:700px){
