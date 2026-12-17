@@ -893,6 +893,77 @@ html body .legacy .bs-glowna .img-float-right,html body .legacy .bs-glowna .img-
 .pm-mz{} @media(max-width:560px){.pm-mz{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.pm-mz-f:nth-child(n+11){display:none}.pm-mz-f{transform:none!important}.pm-strona{padding:0 8px}.pm-osoby{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-dz{padding:24px 20px 22px}.pm-znak{font-size:48px}.pm-lead{font-size:19px}.pm-liczby b{font-size:28px}.pm-koniec{padding:24px 20px}}
 @media(prefers-reduced-motion:reduce){.pm-swieca::before{animation:none}.pm-dz,.pm-os{transition:none}}
 
+/* ===== OŚ CZASU PAMIĘCI (op-) ===== */
+.op{max-width:1180px;margin:0 auto;padding:0 16px;color:#1e1a14}
+.op [hidden]{display:none!important}
+.op-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.op-nav-g{margin:26px 0 18px}
+.op-nav-d{margin:36px 0 10px}
+.op .mj-btn{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;border:1px solid #e8ddd0;background:#fff;color:#1e1a14;text-decoration:none;font:inherit;font-size:14px;cursor:pointer}
+.op .mj-btn:hover{background:#c8a96e;border-color:#c8a96e}
+.op-pasek{position:sticky;top:10px;z-index:30;display:flex;align-items:center;gap:10px;padding:7px;border-radius:999px;background:#2c3e2d;box-shadow:0 14px 36px rgba(30,26,20,.2)}
+.op-szuk{flex:0 1 290px;display:flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;background:#fff;cursor:text}
+.op-szuk svg{flex:none;width:18px;height:18px;fill:none;stroke:#9b7d4a;stroke-width:2;stroke-linecap:round}
+.op-szuk input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:15px;color:#1e1a14}
+.op-szuk:focus-within{box-shadow:0 0 0 3px #c8a96e}
+.op-oki-w{position:relative;flex:1;min-width:0;display:flex;align-items:center}
+.op-oki{flex:1;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 0,#000 100%,transparent 100%)}
+.op-oki.op-ciag{cursor:grabbing;user-select:none}
+.op-oki.op-ciag .op-ok{pointer-events:none}
+.op-oki-w.op-l .op-oki{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 48px,#000 100%);mask-image:linear-gradient(90deg,transparent 0,#000 48px,#000 100%)}
+.op-oki-w.op-p .op-oki{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 48px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 48px),transparent 100%)}
+.op-oki-w.op-l.op-p .op-oki{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 48px,#000 calc(100% - 48px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 48px,#000 calc(100% - 48px),transparent 100%)}
+.op-str{flex:none;width:34px;height:34px;margin:0 2px;border:0;border-radius:50%;background:rgba(200,169,110,.18);color:#f8f4ee;font:20px/1 Jost,sans-serif;cursor:pointer;display:none;align-items:center;justify-content:center}
+.op-str:hover{background:#c8a96e;color:#1e1a14}
+.op-oki-w.op-l .op-str-l,.op-oki-w.op-p .op-str-p{display:inline-flex}
+.op-oki::-webkit-scrollbar{display:none}
+.op-ok{flex:none;height:40px;padding:0 15px;border:0;border-radius:999px;background:transparent;color:#f8f4ee;font:inherit;font-size:14px;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
+.op-ok:hover{background:rgba(200,169,110,.2)}
+.op-ok.on{background:#c8a96e;color:#1e1a14}
+.op-ok:focus-visible{outline:2px solid #c8a96e;outline-offset:2px}
+.op-legenda{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:16px 6px 0;font-size:13px;color:#7a6548}
+.op-leg-t{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#9b7d4a}
+.op-leg{display:inline-flex;align-items:center;gap:6px}
+.op-leg i{width:11px;height:11px;border-radius:50%;background:var(--k)}
+.op-tyt{display:flex;align-items:center;gap:16px;margin:30px 0 16px;font:400 34px/1 "Cormorant Garamond",serif;color:#9b7d4a}
+.op-tyt::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(155,125,74,.45),rgba(155,125,74,0))}
+.op-brak{margin:0;padding:22px;border-radius:24px;background:#fff;text-align:center;color:#7a6548}
+.op-siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.op-karta{display:flex;flex-direction:column;border-radius:24px;background:#fff;overflow:hidden;box-shadow:0 6px 20px rgba(30,26,20,.07);transition:transform .25s,box-shadow .25s}
+.op-karta:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(30,26,20,.13)}
+.op-fot{position:relative;display:block;width:100%;aspect-ratio:4/5;padding:0;border:0;background:#e9e2d4;cursor:zoom-in;overflow:hidden}
+.op-fot img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(.75) sepia(.3);transition:filter .4s,transform .6s}
+.op-karta:hover .op-fot img{filter:grayscale(.1) sepia(.1);transform:scale(1.03)}
+.op-lupa{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:rgba(30,26,20,.55);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s}
+.op-lupa svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round}
+.op-fot:hover .op-lupa,.op-fot:focus-visible .op-lupa{opacity:1}
+.op-fot:focus-visible{outline:3px solid #c8a96e;outline-offset:-3px}
+.op-tx{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 14px 16px;border-top:5px solid var(--k);background:linear-gradient(color-mix(in srgb,var(--k) 12%,#fff),#fff 70%);color:#1e1a14;text-decoration:none}
+.op-im{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7a6548}
+.op-tx b{margin-top:3px;font:500 22px/1.15 "Cormorant Garamond",serif;color:#1e1a14}
+.op-tx i{margin-top:6px;font-style:normal;font-size:14px;letter-spacing:.06em;color:#3d3628}
+.op-lin{margin-top:10px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 12px;border-radius:999px;background:color-mix(in srgb,var(--k) 18%,#fff);font-size:12px;color:#3d3628}
+a.op-tx:hover .op-lin,a.op-tx:focus-visible .op-lin{background:var(--k);color:#fff}
+a.op-tx:focus-visible{outline:3px solid #c8a96e;outline-offset:-3px}
+.op-dalej{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.op-dalej .mj-btn:only-child{margin-left:auto}
+.op-koniec{margin-top:40px;padding:26px 30px;border-radius:30px;background:#f1eadb;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.op-koniec div{flex:1;min-width:240px}
+.op-koniec h2{margin:0 0 4px;font:400 28px/1.15 "Cormorant Garamond",serif;color:#1e1a14}
+.op-koniec p{margin:0;font-size:15px;line-height:1.6;color:#3d3628}
+.op-lb{position:fixed;inset:0;z-index:3000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(20,18,14,.9)}
+.op-lb figure{margin:0;display:flex;flex-direction:column;align-items:center;max-height:100%}
+.op-lb-ramka{display:block;height:min(62vh,540px);aspect-ratio:4/5;max-width:86vw;padding:6px;border-radius:24px;background:var(--k,#c8a96e)}
+.op-lb-ramka img{display:block;width:100%;height:100%;object-fit:cover;border-radius:19px}
+.op-lb figcaption{margin-top:16px;text-align:center;color:#f8f4ee}
+.op-lb figcaption b{display:block;font:400 30px/1.15 "Cormorant Garamond",serif}
+.op-lb figcaption i{display:block;margin-top:4px;font-style:normal;letter-spacing:.08em;color:#c8a96e}
+.op-lb-dr{display:inline-flex;align-items:center;height:42px;margin-top:14px;padding:0 20px;border-radius:999px;background:#c8a96e;color:#1e1a14;text-decoration:none;font-size:14px}
+.op-lb-x{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(200,169,110,.6);background:#2c3e2d;color:#f8f4ee;font:24px/1 Jost,sans-serif;cursor:pointer}
+.op-lb-x:hover{background:#c8a96e;color:#1e1a14}
+@media(max-width:760px){.op{padding:0 8px}.op-pasek{flex-direction:column;align-items:stretch;border-radius:26px;gap:6px;top:6px}.op-szuk{flex:none}.op-ok{height:34px;padding:0 13px;font-size:13.5px}.op-siatka{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.op-karta{border-radius:20px}.op-tx{padding:10px 8px 12px}.op-tx b{font-size:18px}.op-im{font-size:10.5px;letter-spacing:.1em}.op-tx i{font-size:12.5px}.op-lin{font-size:11px;padding:3px 8px}.op-lupa{opacity:1;width:30px;height:30px}.op-tyt{font-size:28px}.op-nav{flex-direction:column}.op .mj-btn{justify-content:center}.op-koniec{padding:24px 20px}}
+@media(prefers-reduced-motion:reduce){.op-karta,.op-fot img{transition:none}}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}
