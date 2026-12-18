@@ -3,14 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VI Zjazd: Łopuszyna | Klan Ładomirskich i Kraińskich</title>
-<meta name="description" content="VI Zjazd: Łopuszyna — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
-<meta property="og:title" content="VI Zjazd: Łopuszyna | Klan Ładomirskich i Kraińskich">
-<meta property="og:description" content="VI Zjazd: Łopuszyna — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
+<title>VI Zjazd: Łopuszna | Klan Ładomirskich i Kraińskich</title>
+<meta name="description" content="VI Zjazd: Łopuszna — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
+<meta property="og:title" content="VI Zjazd: Łopuszna | Klan Ładomirskich i Kraińskich">
+<meta property="og:description" content="VI Zjazd: Łopuszna — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#2c3e2d">
-<link rel="stylesheet" href="../assets/css/styl.css?v=120e8d07">
-
+<link rel="stylesheet" href="../assets/css/styl.css?v=c50434d1">
+<link href="../assets/vendor/leaflet/leaflet.css" rel="stylesheet"/>
+<script src="../assets/vendor/leaflet/leaflet.js"></script>
 </head>
 <body class="strona-legacy">
 <a class="pomin" href="#tresc">Przejdź do treści</a>
@@ -22,8 +23,8 @@
       <button type="button" class="menu-btn" data-menu-otworz aria-expanded="false" aria-controls="menuPanel" aria-label="Otwórz menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1e1a14" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span class="napis">Menu</span></button>
     </div>
   </div>
-  <nav class="okruszki" aria-label="Okruszki"><ol><li><a href="../index.html">Strona główna</a></li><li><a href="../zjazdy/zjazdy.html">Zjazdy</a></li><li aria-current="page">VI Zjazd: Łopuszyna</li></ol></nav>
-  <div class="hero-pod"><span class="hero__znak">Archiwum Rodzinne • 1989</span><h1>VI Zjazd: Łopuszyna</h1></div>
+  <nav class="okruszki" aria-label="Okruszki"><ol><li><a href="../index.html">Strona główna</a></li><li><a href="../zjazdy/zjazdy.html">Zjazdy</a></li><li aria-current="page">VI Zjazd: Łopuszna</li></ol></nav>
+  <div class="hero-pod"><span class="hero__znak">Archiwum Rodzinne • 1989</span><h1>VI Zjazd: Łopuszna</h1></div>
 </header>
 
 <main id="tresc" class="legacy">
@@ -77,11 +78,12 @@
 
 <div class="info-panel">
 <div class="info-item"><strong>Data zjazdu</strong> wrzesień roku 1989</div>
-<div class="info-item"><strong>Miejsce</strong> Dom Kultury Wędkarskiej - Łopuszyna</div>
+<div class="info-item"><strong>Miejsce</strong> Dom Kultury Wędkarskiej - Łopuszna</div>
 <div class="info-item"><strong>Organizatorzy</strong> Andrzej i Helena Wiszniewscy</div>
 <div class="info-item"><strong>Uczestnicy</strong> ponad 100 </div>
 </div>
 <span class="hero-caption">Podpisy uczestników VI Zjazdu w Łopusznej</span>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce VI Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Łopuszna - Dom Kultury Wędkarskiej&quot;, &quot;lat&quot;: 49.487462, &quot;lng&quot;: 20.137135}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe 1" class="main-img" loading="lazy" src="../img/zjazdy/zjazdvi/foto_zjazdvi_000.jpg"/>
 <img alt="Zdjęcie grupowe 2" class="main-img" loading="lazy" src="../img/zjazdy/zjazdvi/foto_zjazdvi_0000.jpg"/>
@@ -227,5 +229,6 @@
         if (tEnd - tStart > threshold) changePhoto(-1);
     }, {passive: true});
 </script>
+<script src="../assets/js/mapa-punkty.js?v=284f0849"></script>
 </body>
 </html>

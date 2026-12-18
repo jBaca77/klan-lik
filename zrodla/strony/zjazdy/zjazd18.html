@@ -3,12 +3,18 @@
  "tytul": "XVIII Zjazd: Popowo-Letnisko",
  "opis": "",
  "zrodlo": "zjazdy/zjazd18.html",
- "head": [],
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
  "hero": {
-  "tytul_html": "XVIII Popowo-Letnisko",
+  "tytul_html": "XVIII Zjazd: Popowo-Letnisko",
   "znak": "Archiwum Rodzinne • 2013"
  },
- "ujednolicona": true
+ "ujednolicona": true,
+ "skrypty": [
+  "assets/js/mapa-punkty.js"
+ ]
 }
 -->
 <style>
@@ -63,6 +69,7 @@
 <div class="info-item"><strong>Organizatorzy</strong> Marcin i Anna głowaccy</div>
 <div class="info-item"><strong>Uczestnicy</strong> 161 </div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce XVIII Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Popowo-Letnisko k/Serocka - Ośrodek CARITAS&quot;, &quot;lat&quot;: 52.545157, &quot;lng&quot;: 21.147019}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe" class="main-img" loading="lazy" src="../img/zjazdy/zjazdxviii/foto_zjazdxviii_00.jpg"/>
 </div>
@@ -70,6 +77,7 @@
 <h2 class="section-title">Wspomnienia</h2>
 <div class="memory-card">
 <p>Na zjeździe 18 najfajniejszy był las pełen grzybów na, które chodziłyśmy z Łucją, oraz bawialnia z kilkoma rodzajami huśtawek :)</p>
+<img alt="Rysunek: grzyby" loading="lazy" src="../img/zjazdy/zjazdxviii/grzyby.png" style="max-width:260px;height:auto;margin:10px 0"/>
 <span class="memory-author">— I. P. (23.09.2017)</span>
 </div>
 <div class="memory-card">
@@ -100,7 +108,7 @@
 </div>
 <script>
     const zjazd_folder = 'zjazdxviii';
-    const liczba_zdjec = 31; 
+    const liczba_zdjec = 32; 
     let currentIdx = 1;
 
     const container = document.getElementById('gallery-container');

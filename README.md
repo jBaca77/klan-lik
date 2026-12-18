@@ -71,15 +71,31 @@ Strona będzie pod adresem `https://jbaca77.github.io/klan-lik/`.
 - załatana luka XSS w `archiwum/viewer.html`,
 - poprawiona nota RODO.
 
-## Do uzupełnienia
+## Publikacja na serwerze lik.info.pl
 
-Tych plików nie było w starym repozytorium (prawdopodobnie zostały na starym serwerze):
+Nowa strona jest statyczna (HTML, CSS, JS) — nie potrzebuje PHP ani bazy danych.
 
-- `slownik-biogr/` — zdjęcia i nagrania z biografii ks. Tadeusza Fedorowicza (m.in. 62 nagrania
-  w `audio/tf/`), zdjęcia do biografii Władysława i Jadwigi Kraińskich, zdjęcia i PDF-y w monografiach
-  (`zdjecia/…`, `pdfy/…`),
-- `genealogia/pdfy/drzewo_15_pok_Krainskich.pdf`,
-- `img/zjazdy/zjazdxxi/podpis.png`.
+1. Zbuduj stronę: `python3 zbuduj.py`.
+2. Skopiuj **całą zawartość folderu `docs/`** do głównego katalogu strony na serwerze
+   (razem z ukrytym plikiem `.htaccess`), zastępując stare pliki `.php`, `.txt`, `style.css` itd.
+3. Na serwerze zostaw `pdfy/drzewo_15_pok_Krainskich.pdf` (181 MB) — nie mieści się w repozytorium
+   (GitHub przyjmuje pliki do 100 MB), a strona drzewa Kraińskich odwołuje się do niego pod adresem
+   `https://lik.info.pl/pdfy/drzewo_15_pok_Krainskich.pdf`.
+4. `.htaccess` (dla serwera Apache) ustawia `index.html` jako stronę startową i przekierowuje
+   wszystkie 376 starych adresów `.php` na odpowiednie nowe podstrony (dokumenty archiwum na
+   `archiwum/archiwum.html?doc=…`), a stare adresy plików (`/zdjecia/…`, `/pdfy/…`, `/mapy/…`) — na nowe miejsca.
+   Lista przekierowań jest w `zrodla/pliki/.htaccess`.
 
-Kilka stron używa jeszcze zastępczych obrazków z `via.placeholder.com` (serwis już nie działa) —
-do podmiany na prawdziwe zdjęcia.
+Strona działa z dowolnego katalogu (wszystkie ścieżki są względne), więc ta sama zawartość `docs/`
+działa i na GitHub Pages, i na serwerze.
+
+## Zawartość przeniesiona ze starej strony
+
+- zdjęcia (`docs/img/zdjecia/`), PDF-y (`docs/img/pdfy/`), ikony map (`docs/img/mapy/`),
+  mapa Polanki (`docs/polanka-mapy/`, strona `slownik-geo/polanka.html`),
+- 62 nagrania ks. Tadeusza Fedorowicza (`docs/audio/tadfedor/`, MP3 mono 40 kb/s),
+- mapy z punktami ze starych map Google (zjazdy, Markowce, Horyhlady, Ubinie, Miejsce Piastowe,
+  Konstanty Ładomirski) — skrypt `assets/js/mapa-punkty.js`.
+
+Strona `slownik-biogr/naukiTF.html` pokazuje te same nagrania co stara strona; 17 nagrań,
+które na starej stronie były ukryte, jest na serwerze w `audio/tadfedor/`, ale nie ma ich na liście.

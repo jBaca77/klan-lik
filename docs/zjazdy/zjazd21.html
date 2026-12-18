@@ -9,8 +9,9 @@
 <meta property="og:description" content="XXI Zjazd: Międzybrodzie Żywieckie — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#2c3e2d">
-<link rel="stylesheet" href="../assets/css/styl.css?v=120e8d07">
-
+<link rel="stylesheet" href="../assets/css/styl.css?v=c50434d1">
+<link href="../assets/vendor/leaflet/leaflet.css" rel="stylesheet"/>
+<script src="../assets/vendor/leaflet/leaflet.js"></script>
 </head>
 <body class="strona-legacy">
 <a class="pomin" href="#tresc">Przejdź do treści</a>
@@ -78,6 +79,7 @@
 <div class="info-item"><strong>Miejsce</strong> Ośrodek Wypoczynkowy Relax<br/>Międzybrodzie Żywieckie, ul. Beskidzka 42</div>
 <div class="info-item"><strong>Organizatorzy</strong> Anna i Janusz Wilkowie</div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce XXI Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Międzybrodzie Żywieckie&quot;, &quot;lat&quot;: 49.76816, &quot;lng&quot;: 19.21875}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Uczestnicy XXI Zjazdu w Międzybrodziu Żywieckim" class="main-img" loading="lazy" src="../img/zjazdy/zjazdxxi/foto_zjazdxxi_00.jpg"/>
 </div>
@@ -241,5 +243,6 @@
         if (touchEndX > touchStartX + threshold) changePhoto(-1);
     }, {passive: true});
 </script>
+<script src="../assets/js/mapa-punkty.js?v=284f0849"></script>
 </body>
 </html>

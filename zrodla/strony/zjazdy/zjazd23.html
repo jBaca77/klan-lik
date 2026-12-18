@@ -3,12 +3,18 @@
  "tytul": "XXIII Zjazd: Borowice",
  "opis": "",
  "zrodlo": "zjazdy/zjazd23.html",
- "head": [],
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
  "hero": {
   "tytul_html": "XXIII Zjazd: Borowice",
   "znak": "Archiwum Rodzinne • 2024"
  },
- "ujednolicona": true
+ "ujednolicona": true,
+ "skrypty": [
+  "assets/js/mapa-punkty.js"
+ ]
 }
 -->
 <style>
@@ -63,9 +69,11 @@
 <div class="info-item"><strong>Organizatorzy</strong> Jadwiga, Teresa, Jan i Łukasz Ładomirscy z rodzinami</div>
 <div class="info-item"><strong>Uczestnicy</strong> ok. 160</div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce XXIII Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Borowice - Ośrodek Wczasowo-Kolonijny HOTTUR&quot;, &quot;lat&quot;: 50.787137, &quot;lng&quot;: 15.69511}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Uczestnicy XXIII Zjazdu w Borowicach" class="main-img" loading="lazy" src="../img/zjazdy/zjazdxxiii/foto_zjazdxxiii_00.jpg"/>
 </div>
+<section class="memories-section"><h2 class="section-title">Pamiątki</h2><figure style="margin:0 0 18px;text-align:center"><a href="../img/zjazdy/zjazdxxiii/pocztowka_a.jpg" target="_blank" rel="noopener"><img alt="Pocztówka XXIII Zjazdu — awers" loading="lazy" src="../img/zjazdy/zjazdxxiii/pocztowka_a.jpg" style="max-width:100%;height:auto;border-radius:12px"/></a></figure><figure style="margin:0 0 18px;text-align:center"><a href="../img/zjazdy/zjazdxxiii/znaczek.png" target="_blank" rel="noopener"><img alt="Znaczek XXIII Zjazdu" loading="lazy" src="../img/zjazdy/zjazdxxiii/znaczek.png" style="max-width:100%;height:auto;border-radius:12px"/></a></figure><figure style="margin:0 0 18px;text-align:center"><a href="../img/zjazdy/zjazdxxiii/pocztowka_b.jpg" target="_blank" rel="noopener"><img alt="Pocztówka XXIII Zjazdu — rewers" loading="lazy" src="../img/zjazdy/zjazdxxiii/pocztowka_b.jpg" style="max-width:100%;height:auto;border-radius:12px"/></a></figure></section>
 <div class="gallery-wrapper">
 <h2 class="section-title">FOTOKRONIKA</h2>
 <div class="simple-gallery" id="gallery-container"></div>
@@ -89,7 +97,7 @@
 </div>
 <script>
     const zjazd_folder = 'zjazdxxiii';
-    const liczba_zdjec = 162; 
+    const liczba_zdjec = 93; 
     let currentIdx = 1;
 
     const container = document.getElementById('gallery-container');

@@ -27,6 +27,7 @@
 .legacy .book-cover{width:180px;height:260px;background-color:var(--parchment);border:1px solid rgba(232,221,208,.55);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;border-radius:22px}
 .legacy .book-cover img{width:100%;height:100%;object-fit:cover;border-radius:16px}
 .legacy .book-cover::after{content:"OKŁADKA";font-size:0.6rem;letter-spacing:1px;color:var(--sepia);opacity:0.5}
+.legacy .book-cover:has(img)::after{content:none}
 .legacy .book-content{display:flex;flex-direction:column}
 .legacy .book-title{font-family:"Cormorant Garamond", serif;font-size:1.4rem;font-weight:600;color:var(--ink);margin-bottom:5px;line-height:1.2;text-transform:uppercase}
 .legacy .book-subtitle{font-size:0.9rem;font-weight:500;color:var(--sepia);margin-bottom:15px;border-bottom:1px solid var(--cream);padding-bottom:10px}
@@ -51,11 +52,11 @@
 </header>
 <div class="books-container">
 <div class="book-item">
-<div class="book-cover">
-</div>
+<div class="book-cover"><img alt="Okładka: Na papierze i w sercu" loading="lazy" src="{{ROOT}}img/zdjecia/tadfedor/ok1.jpg"/></div>
 <div class="book-content">
 <h2 class="book-title" id="sekcja-1">Na papierze i w sercu</h2>
 <div class="book-subtitle">Listy Ojca Świętego Jana Pawła II do Ks. Tadeusza Fedorowicza</div>
+<p class="book-excerpt">„Próbują mnie zrozumieć od zewnątrz a mnie można zrozumieć tylko od wewnątrz” – te słowa Ojca Świętego Jana Pawła II zanotował George Weigel w jednej z rozmów, które prowadził z Ojcem Świętym pisząc jego biografię.</p>
 <p class="book-excerpt">Mamy prawo sądzić, że wśród tych, którzy starali się rozumieć Papieża „od wewnątrz”, a przynajmniej, towarzyszyć mu, z delikatnością i dyskrecją, w tym co najgłębsze i najbardziej osobiste, był ks. Tadeusz Fedorowicz (...).</p>
 <p class="book-excerpt">Obaj – Ojciec Święty i ks. Tadeusz – napisali słowa świadczące o łączącej ich przyjaźni, o głębokim porozumieniu w sprawach trudnych i delikatnych, a nawet w tym, co niemal niewyrażalne. (...)</p>
 <p class="book-excerpt">Obaj kapłani spotykali się przelotnie kilka razy, począwszy od roku 1950, ale więź bliskiej znajomości i porozumienia nawiązali dopiero w 1959 r., w następstwie spotkania na Jasnej Górze, w czasie dorocznych rekolekcji dla Episkopatu Polski, które w tamtym roku, na prośbę Ks. Prymasa Wyszyńskiego, poprowadził Ks. Tadeusz. Napisał on w swoim wspomnieniu: <i>„W czasie tych rekolekcji ks. bp Wojtyła poprosił mnie o rozmowę, odbyła się w czasie spaceru w ogrodzie Klasztoru”</i>. Tak zaczęła się bliska znajomość i przyjaźń.</p>
@@ -66,8 +67,7 @@
 </div>
 </div>
 <div class="book-item">
-<div class="book-cover">
-</div>
+<div class="book-cover"><img alt="Okładka: Misericordias Domini In Aeternum Cantabo" loading="lazy" src="{{ROOT}}img/zdjecia/tadfedor/ok2.jpg"/></div>
 <div class="book-content">
 <h2 class="book-title" id="sekcja-2">Misericordias Domini In Aeternum Cantabo</h2>
 <div class="book-subtitle">Zapiski kleryka z lat 1935 - 1936</div>
@@ -80,8 +80,7 @@
 </div>
 </div>
 <div class="book-item">
-<div class="book-cover">
-</div>
+<div class="book-cover"><img alt="Okładka: Listy" loading="lazy" src="{{ROOT}}img/zdjecia/tadfedor/ok3.jpg"/></div>
 <div class="book-content">
 <h2 class="book-title" id="sekcja-3">Listy</h2>
 <div class="book-subtitle">M. Elżbieta Róża Czacka, o. Władysław Korniłowicz, ks. Tadeusz Fedorowicz, ks. Aleksander Fedorowicz</div>
@@ -94,8 +93,7 @@
 </div>
 </div>
 <div class="book-item">
-<div class="book-cover">
-</div>
+<div class="book-cover"><img alt="Okładka: Bez cienia goryczy" loading="lazy" src="{{ROOT}}img/zdjecia/tadfedor/ok4.jpg"/></div>
 <div class="book-content">
 <h2 class="book-title" id="sekcja-4">Bez cienia goryczy</h2>
 <div class="book-subtitle">Szkic o ks. Tadeuszu Fedorowiczu (1907 – 2002)</div>
@@ -109,8 +107,7 @@
 </div>
 </div>
 <div class="book-item">
-<div class="book-cover">
-</div>
+<div class="book-cover"><img alt="Okładka: Drogi Opatrzności" loading="lazy" src="{{ROOT}}img/zdjecia/tadfedor/ok5.jpg"/></div>
 <div class="book-content">
 <h2 class="book-title" id="sekcja-5">Drogi Opatrzności</h2>
 <div class="book-subtitle">Wspomnienia ks. Tadeusza Fedorowicza</div>
@@ -123,8 +120,7 @@
 </div>
 </div>
 <div class="book-item">
-<div class="book-cover">
-</div>
+<div class="book-cover"><img alt="Okładka: Błogosławieństwa" loading="lazy" src="{{ROOT}}img/zdjecia/tadfedor/ok0.jpg"/></div>
 <div class="book-content">
 <h2 class="book-title" id="sekcja-6">Błogosławieństwa</h2>
 <div class="book-subtitle">Dla tych którzy mają trochę zmysłu humoru i szukają mądrości</div>
@@ -135,8 +131,7 @@
 </div>
 </div>
 <div class="book-item">
-<div class="book-cover">
-</div>
+<div class="book-cover"><img alt="Okładka: Pełny Wymiar" loading="lazy" src="{{ROOT}}img/zdjecia/tadfedor/ok.jpg"/></div>
 <div class="book-content">
 <h2 class="book-title" id="sekcja-7">Pełny Wymiar</h2>
 <div class="book-subtitle">Listy przyjaciół: Fedorowiczowie, Swieżawski, Wojtyła</div>

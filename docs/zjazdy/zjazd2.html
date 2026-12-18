@@ -9,8 +9,9 @@
 <meta property="og:description" content="II Zjazd: Szalejów Dolny — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#2c3e2d">
-<link rel="stylesheet" href="../assets/css/styl.css?v=120e8d07">
-
+<link rel="stylesheet" href="../assets/css/styl.css?v=c50434d1">
+<link href="../assets/vendor/leaflet/leaflet.css" rel="stylesheet"/>
+<script src="../assets/vendor/leaflet/leaflet.js"></script>
 </head>
 <body class="strona-legacy">
 <a class="pomin" href="#tresc">Przejdź do treści</a>
@@ -79,6 +80,7 @@
 <div class="info-item"><strong>Organizatorzy</strong> Jerzy i Marta Niewęgłowscy</div>
 <div class="info-item"><strong>Uczestnicy</strong> ... </div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce II Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Szalejów Dolny - Pałac&quot;, &quot;lat&quot;: 50.42708, &quot;lng&quot;: 16.59921}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe" class="main-img" loading="lazy" src="../img/zjazdy/zjazdii/foto_zjazdii_00.jpg"/>
 </div>
@@ -230,5 +232,6 @@
         if (tEnd - tStart > threshold) changePhoto(-1);
     }, {passive: true});
 </script>
+<script src="../assets/js/mapa-punkty.js?v=284f0849"></script>
 </body>
 </html>

@@ -1,14 +1,20 @@
 <!--strona
 {
- "tytul": "VI Zjazd: Łopuszyna",
+ "tytul": "VI Zjazd: Łopuszna",
  "opis": "",
  "zrodlo": "zjazdy/zjazd6.html",
- "head": [],
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
  "hero": {
-  "tytul_html": "VI Zjazd: Łopuszyna",
+  "tytul_html": "VI Zjazd: Łopuszna",
   "znak": "Archiwum Rodzinne • 1989"
  },
- "ujednolicona": true
+ "ujednolicona": true,
+ "skrypty": [
+  "assets/js/mapa-punkty.js"
+ ]
 }
 -->
 <style>
@@ -61,11 +67,12 @@
 
 <div class="info-panel">
 <div class="info-item"><strong>Data zjazdu</strong> wrzesień roku 1989</div>
-<div class="info-item"><strong>Miejsce</strong> Dom Kultury Wędkarskiej - Łopuszyna</div>
+<div class="info-item"><strong>Miejsce</strong> Dom Kultury Wędkarskiej - Łopuszna</div>
 <div class="info-item"><strong>Organizatorzy</strong> Andrzej i Helena Wiszniewscy</div>
 <div class="info-item"><strong>Uczestnicy</strong> ponad 100 </div>
 </div>
 <span class="hero-caption">Podpisy uczestników VI Zjazdu w Łopusznej</span>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce VI Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Łopuszna - Dom Kultury Wędkarskiej&quot;, &quot;lat&quot;: 49.487462, &quot;lng&quot;: 20.137135}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe 1" class="main-img" loading="lazy" src="../img/zjazdy/zjazdvi/foto_zjazdvi_000.jpg"/>
 <img alt="Zdjęcie grupowe 2" class="main-img" loading="lazy" src="../img/zjazdy/zjazdvi/foto_zjazdvi_0000.jpg"/>

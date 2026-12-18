@@ -3,12 +3,18 @@
  "tytul": "XIII Zjazd: Stawiska",
  "opis": "",
  "zrodlo": "zjazdy/zjazd13.html",
- "head": [],
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
  "hero": {
   "tytul_html": "XIII Zjazd: Stawiska",
   "znak": "Archiwum Rodzinne • 2003"
  },
- "ujednolicona": true
+ "ujednolicona": true,
+ "skrypty": [
+  "assets/js/mapa-punkty.js"
+ ]
 }
 -->
 <style>
@@ -58,6 +64,8 @@
 .legacy .lb-arrow{font-size:3.5rem}
 .legacy .article-header{margin:40px auto 30px}
 .legacy .video-btn{width:100%}}
+.legacy .gallery-item{position:relative}
+.legacy .portret-podpis{position:absolute;left:0;right:0;bottom:0;padding:4px 8px;background:rgba(30,26,20,.65);color:#fff;font-size:12px;line-height:1.3;text-align:center;border-radius:0 0 16px 16px}
 </style>
 <article>
 
@@ -67,6 +75,7 @@
 <div class="info-item"><strong>Organizatorzy</strong> Jan i Jerzy Meissnerowie z rodziną</div>
 <div class="info-item"><strong>Uczestnicy</strong> 211 osób</div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce XIII Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Stawiska - Ośrodek GFD&quot;, &quot;lat&quot;: 54.054482, &quot;lng&quot;: 18.008147}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe" class="main-img" loading="lazy" src="../img/zjazdy/zjazdxiii/foto_zjazdxiii_00.jpg"/>
 </div>
@@ -120,7 +129,7 @@
 </div>
 <script>
     const zjazd_folder = 'zjazdxiii';
-    const liczba_zdjec = 211; 
+    const liczba_zdjec = 217; 
     let currentIdx = 1;
 
     const mainContainer = document.getElementById('gallery-main');
@@ -146,10 +155,19 @@
     for (let i = 1; i <= 106; i++) {
         mainContainer.appendChild(createImageElement(i));
     }
+    for (let i = 212; i <= 217; i++) {
+        mainContainer.appendChild(createImageElement(i));
+    }
 
     // Portrety: 107 - 211
+    const portretyImiona = ["Agnieszka Doerffer", "Agnieszka Domańska", "Agnieszka Kopacz", "Agnieszka Ładomirska", "Alina Meissner", "Andrzej Kosmalski", "Andrzej Ładomirski", "Andrzej Ładomirski", "Andrzej Wiszniewski", "Anna Bazela", "Anna Fedorowicz", "Anna Głowacka", "Anna Ładomirska", "Anna Matyjaszek", "Anna Steczko", "Anna Wilk", "Antoni Głowacki", "Antoni Kraiński", "Antoni Ropelewski", "Barbara Kopacz", "Barbara Ropelewska", "Bartosz Wilk", "Blanka Schnitzer", "Daria Domańska", "Dorota Ładomirska", "Dorota Meissner", "Grzegorz Kopacz", "Grzegorz Niewęgłowski", "Hubert Niewęgłowski", "Ida Szczepaniak", "Irena Ładomirska", "Irena Wąsowska", "Jacek Kopacz", "Jadwiga Vonk", "Jan Domański", "Jan Franek Kraiński", "Jan Kucza-Kuczyński", "Jan Ładomirski", "Jan Meissner", "Janusz Bruszewski", "Janusz Wilk", "Jerzy Kopacz", "Jerzy Meissner", "Joanna Ganollini", "Joanna Głowacka", "Joanna Janiszewska", "Jolanta Kopacz", "Józef Schnitzer", "Julia Ropelewska", "Justyna Kopacz", "Justyna Robotycka", "Karol Meissner", "Karolina Kraińska", "Katarzyna Ładomirska", "Katarzyna Meissner", "Katarzyna Postolko", "Kinga Kopacz", "Konrad Matyjaszek", "Krzysztof Ładomirski", "Lech Ładomirski", "Łukasz Kosmalski", "Maciej Janiszewski", "Maciej Ropelewski", "Maciej Wąsowski", "Maciej Wilk", "Magda Matyjaszek", "Magda Niewęgłowska", "Małgorzata Bruszewska", "Małgorzata Doerffer", "Marcin Bruszewski", "Marcin Głowacki", "Marcin Ładomirski", "Marek Matyjaszek", "Marek Szczepaniak", "Maria Meissner", "Maria Piller", "Maria Schnitzer", "Maria Szczepaniak", "Marjorie Letts", "Marta Kopacz", "Marta Niewęgłowska", "Maryla Meissner", "Marysia Doerffer", "Mick Letts", "Paula Ropelewska", "Paweł Meissner", "Paweł Postolko", "Pierangelo Ganollini", "Piotr Ładomirski", "Ryta Szczepaniak", "Stanisława Kozłowska", "Tadeusz Meissner", "Tadeusz Tyszkiewicz", "Teresa Kosmalska", "Teresa Ładomirska", "Tjeerd Vonk", "Tomek Kraiński", "Wacław Steczko", "Wojtek Głowacki", "Wojtek Janiszewski", "Zofia Borkowska", "Zofia Janiszewska", "Zofia Kopacz", "Zofia Ładomirska", "Zofia Ładomirska"];
     for (let i = 107; i <= 211; i++) {
-        portraitContainer.appendChild(createImageElement(i));
+        const el = createImageElement(i);
+        const imie = portretyImiona[i - 107];
+        el.title = imie; el.querySelector('img').alt = imie;
+        const pod = document.createElement('span'); pod.className = 'portret-podpis'; pod.textContent = imie;
+        el.appendChild(pod);
+        portraitContainer.appendChild(el);
     }
 
     function openLightbox(index) {

@@ -3,12 +3,18 @@
  "tytul": "VII Zjazd: Piwniczna Zdrój",
  "opis": "",
  "zrodlo": "zjazdy/zjazd7.html",
- "head": [],
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
  "hero": {
   "tytul_html": "VII Zjazd: Piwniczna Zdrój",
   "znak": "Archiwum Rodzinne • 1991"
  },
- "ujednolicona": true
+ "ujednolicona": true,
+ "skrypty": [
+  "assets/js/mapa-punkty.js"
+ ]
 }
 -->
 <style>
@@ -63,6 +69,7 @@
 <div class="info-item"><strong>Organizatorzy</strong> Maciej i Irena Krobiccy </div>
 <div class="info-item"><strong>Uczestnicy</strong> ... </div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce VII Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Piwniczna Zdrój - DW Beskid&quot;, &quot;lat&quot;: 49.422301, &quot;lng&quot;: 20.72647}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe" class="main-img" loading="lazy" src="../img/zjazdy/zjazdvii/foto_zjazdvii_00.jpg"/>
 </div>
@@ -89,7 +96,7 @@
 </div>
 <script>
     const zjazd_folder = 'zjazdvii';
-    const liczba_zdjec = 52; 
+    const liczba_zdjec = 53; 
     let currentIdx = 1;
 
     const container = document.getElementById('gallery-container');

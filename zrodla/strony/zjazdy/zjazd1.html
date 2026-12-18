@@ -3,12 +3,18 @@
  "tytul": "I Zjazd: Modlin i Buraków",
  "opis": "",
  "zrodlo": "zjazdy/zjazd1.html",
- "head": [],
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
  "hero": {
   "tytul_html": "I Zjazd: Modlin i Buraków",
   "znak": "Archiwum Rodzinne • 1975"
  },
- "ujednolicona": true
+ "ujednolicona": true,
+ "skrypty": [
+  "assets/js/mapa-punkty.js"
+ ]
 }
 -->
 <style>
@@ -61,6 +67,7 @@
 <div class="info-item"><strong>Organizatorzy</strong> Tomasz i Zofia Ładomirscy</div>
 <div class="info-item"><strong>Uczestnicy</strong> ok. 45 osób</div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce I Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;gdzieś w Modlinie&quot;, &quot;lat&quot;: 52.446293, &quot;lng&quot;: 20.692427}, {&quot;n&quot;: &quot;gdzieś w Burakowie&quot;, &quot;lat&quot;: 52.323865, &quot;lng&quot;: 20.919342}]"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe I Zjazdu" class="main-img" loading="lazy" src="../img/zjazdy/zjazdi/foto_zjazdi_00.jpg"/>
 </div>

@@ -3,12 +3,18 @@
  "tytul": "XIX Zjazd: Krynica Morska",
  "opis": "",
  "zrodlo": "zjazdy/zjazd19.html",
- "head": [],
+ "head": [
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
  "hero": {
   "tytul_html": "XIX Zjazd: Krynica Morska",
   "znak": "Archiwum Rodzinne • 2015"
  },
- "ujednolicona": true
+ "ujednolicona": true,
+ "skrypty": [
+  "assets/js/mapa-punkty.js"
+ ]
 }
 -->
 <style>
@@ -60,9 +66,10 @@
 <div class="info-panel">
 <div class="info-item"><strong>Data zjazdu</strong> 18-20 września 2015</div>
 <div class="info-item"><strong>Miejsce</strong> Ośrodek Wypoczynkowo-Szkoleniowy Perkoz - Krynica Morska</div>
-<div class="info-item"><strong>Organizatorzy</strong> Rodziny Doerffer, Fedorowicz i Meissner</div>
+<div class="info-item"><strong>Organizatorzy</strong> Rodziny Doerffer, Fedorowicz i Meissner (Gdańsk, Olsztyn, Wrocław)</div>
 <div class="info-item"><strong>Uczestnicy</strong> 198</div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce XIX Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Krynica Morska&quot;, &quot;lat&quot;: 54.383, &quot;lng&quot;: 19.4325}]" data-zoom="5"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe" class="main-img" loading="lazy" src="../img/zjazdy/zjazdxix/foto_zjazdxix_00.jpg"/>
 </div>
@@ -74,6 +81,7 @@
 </div>
 <div class="memory-card">
 <p>Na zjeździe widzieliśmy liska, który chciał zjeść nam wszystkie kiełbaski :) Była też plaża i super zimne morze, ale i tak w nim pływaliśmy.</p>
+<img alt="Rysunek: lisek" loading="lazy" src="../img/zjazdy/zjazdxix/lisek.png" style="max-width:260px;height:auto;margin:10px 0"/>
 <span class="memory-author">— A. G. (23.09.2017)</span>
 </div>
 <div class="memory-card">
@@ -111,7 +119,7 @@
 </div>
 <script>
     const zjazd_folder = 'zjazdxix';
-    const liczba_zdjec = 172; 
+    const liczba_zdjec = 178; 
     let currentIdx = 1;
 
     const container = document.getElementById('gallery-container');

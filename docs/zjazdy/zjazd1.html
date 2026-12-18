@@ -9,8 +9,9 @@
 <meta property="og:description" content="I Zjazd: Modlin i Buraków — archiwum rodzinne Klanu Ładomirskich i Kraińskich.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#2c3e2d">
-<link rel="stylesheet" href="../assets/css/styl.css?v=120e8d07">
-
+<link rel="stylesheet" href="../assets/css/styl.css?v=c50434d1">
+<link href="../assets/vendor/leaflet/leaflet.css" rel="stylesheet"/>
+<script src="../assets/vendor/leaflet/leaflet.js"></script>
 </head>
 <body class="strona-legacy">
 <a class="pomin" href="#tresc">Przejdź do treści</a>
@@ -77,6 +78,7 @@
 <div class="info-item"><strong>Organizatorzy</strong> Tomasz i Zofia Ładomirscy</div>
 <div class="info-item"><strong>Uczestnicy</strong> ok. 45 osób</div>
 </div>
+<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce I Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;gdzieś w Modlinie&quot;, &quot;lat&quot;: 52.446293, &quot;lng&quot;: 20.692427}, {&quot;n&quot;: &quot;gdzieś w Burakowie&quot;, &quot;lat&quot;: 52.323865, &quot;lng&quot;: 20.919342}]"></div></div>
 <div class="hero-container">
 <img alt="Zdjęcie grupowe I Zjazdu" class="main-img" loading="lazy" src="../img/zjazdy/zjazdi/foto_zjazdi_00.jpg"/>
 </div>
@@ -239,5 +241,6 @@
         if (touchEndX > touchStartX + threshold) changePhoto(-1); // Swipe w prawo
     }, {passive: true});
 </script>
+<script src="../assets/js/mapa-punkty.js?v=284f0849"></script>
 </body>
 </html>
