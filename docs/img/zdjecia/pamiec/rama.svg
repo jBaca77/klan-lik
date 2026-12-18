@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="115mm"
+   height="148mm"
+   viewBox="0 0 115 148"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1 (c68e22c387, 2021-05-23)"
+   sodipodi:docname="rama.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:snap-global="true"
+     inkscape:zoom="1.2445179"
+     inkscape:cx="222.57615"
+     inkscape:cy="129.76913"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="1592"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     width="115mm" />
+  <defs
+     id="defs2">
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient6646">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop6642" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0.6;"
+         offset="0.75"
+         id="stop6714" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop6644" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient5148">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop5144" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0.64705882;"
+         offset="0.75"
+         id="stop5582" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop5146" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5148"
+       id="linearGradient5150"
+       x1="12.26229"
+       y1="83.700043"
+       x2="19.261864"
+       y2="83.700043"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(24.165775,-0.4507732)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6646"
+       id="linearGradient6648"
+       x1="90.427612"
+       y1="12.749699"
+       x2="97.427696"
+       y2="12.749699"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="rotate(90,93.927654,12.749699)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6646"
+       id="linearGradient6862"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="rotate(-90,164.42748,83.249527)"
+       x1="90.427612"
+       y1="12.749699"
+       x2="97.427696"
+       y2="12.749699" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5148"
+       id="linearGradient7219"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="rotate(180,81.844763,83.474916)"
+       x1="12.26229"
+       y1="83.700043"
+       x2="19.261864"
+       y2="83.700043" />
+  </defs>
+  <g
+     inkscape:label="Warstwa 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g7226"
+       transform="translate(-36.427545,-9.249654)">
+      <path
+         id="rect1438"
+         style="fill:url(#linearGradient5150);fill-opacity:1;fill-rule:evenodd;stroke-width:0.149386"
+         d="M 36.428065,9.249654 V 157.24888 l 6.999573,-6.99957 V 16.249744 Z" />
+      <path
+         id="rect1438-1"
+         style="fill:url(#linearGradient7219);fill-opacity:1;fill-rule:evenodd;stroke-width:0.149386"
+         d="M 151.42724,157.2494 V 9.250174 l -6.99957,6.99957 V 150.24931 Z" />
+      <path
+         id="rect1442-3-9"
+         style="fill:url(#linearGradient6648);fill-opacity:1;fill-rule:evenodd;stroke-width:0.165807"
+         d="m 36.427548,9.249654 7.00009,7.00009 H 144.42767 l 7.00009,-7.00009 z" />
+      <path
+         id="rect1442-3-9-5"
+         style="fill:url(#linearGradient6862);fill-opacity:1;fill-rule:evenodd;stroke-width:0.165807"
+         d="m 151.42776,157.2494 -7.00009,-7.00009 H 43.427635 l -7.00009,7.00009 z" />
+    </g>
+  </g>
+</svg>

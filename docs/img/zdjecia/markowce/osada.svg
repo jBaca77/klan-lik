@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="450px" height="450px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 14337 14337"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ 
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:orange;stroke-width:60}
+	.str1 {stroke:orange;stroke-width:40}
+	.str2 {stroke:#0099cc;stroke-width:40}
+    .fil0 {fill:none}
+    .fil1 {fill:#ffffcc}
+    .fnt0 {font-family: 'Cormorant Garamond', serif; font-weight:normal;font-size:400px;}
+   ]]>
+  </style>
+ </defs>
+ 
+ <g id="Warstwa_x0020_1">
+
+  <g  id="_514128480">
+   <circle
+   class="fil0 str0"
+   cx="7169"
+   cy="7169"
+   r="7152"
+   id="circle16"
+   />
+   <g id="g49">
+    <g id="g29">
+     <path
+   d="m 7258.8789,6931.1663 -401.7951,1056.2974 518.7379,197.3258 401.7951,-1056.2973 z"
+   class="fil0 str0"
+   id="path50" />
+     <path
+   d="m 6072.8771,8139.8424 -157.0742,412.8714 2295.8746,873.4188 157.0742,-412.9115 z"
+   class="fil0 str0"
+   id="path51" />
+     <path
+   d="m 6164.3364,9779.449 -577.1691,1517.206 624.4037,237.537 577.1691,-1517.206 z"
+   class="fil0 str0"
+   id="path52" />
+     <path
+   d="m 5139.1409,7619.7401 -292.2366,768.1943 768.5155,292.3569 292.2365,-768.1943 z"
+   class="fil0 str0"
+   id="path53" />
+     <path
+   d="m 8321.8782,5258.0099 -292.2365,768.2345 328.5955,124.9691 292.2366,-768.1944 z"
+   class="fil0 str0"
+   id="path54" />
+     <path
+   d="m 7870.2801,4250.7932 -116.9026,307.2858 1096.2682,417.045 116.8625,-307.2858 z"
+   class="fil0 str0"
+   id="path55" />
+     <path
+   d="m 7065.0044,6055.0186 -150.011,393.9695 1929.997,734.0025 -262.9807,691.0217 364.9946,138.9749 262.9808,-690.9816 150.011,-394.0097 -364.9947,-139.015 z"
+   class="fil0 str0"
+   id="path56" />
+     <path
+   d="m 4358.9873,4564.0184 -272.9734,709.9638 538.0009,204.0278 116.9829,-307.0048 508.986,193.9949 -83.995,220.0001 566.0126,215.9869 245.002,-642.9845 -498.9933,-190.022 -77.0121,201.018 -701.0144,-265.9906 70.0292,-182.999 z"
+   class="fil0 str0"
+   id="path57" />
+     <path
+   d="m 3750.1947,11054.061 -365.2756,960.223 854.9584,325.224 365.2756,-960.223 z"
+   class="fil0 str0"
+   id="path58" />
+     <path
+   d="m 4605.1531,11379.285 -365.2756,960.223 1974.1014,750.978 365.2756,-960.223 z"
+   class="fil0 str0"
+   id="path49" />
+     <path
+   d="m 5594.8324,2434.3679 -146.1183,384.0972 692.627,263.5024 146.1183,-384.0971 z"
+   class="fil0 str0"
+   id="path59" />
+     <path
+   d="m 5711.0929,3775.7183 -146.1183,384.0971 788.7015,300.022 146.1183,-384.0971 z"
+   class="fil0 str0"
+   id="path60" />
+     <path
+   d="m 10561.569,3202.6024 -281.281,739.3801 346.334,131.7512 281.281,-739.3801 z"
+   class="fil0 str0"
+   id="path61" />
+     <path
+   d="m 10800.471,4464.1315 -206.396,542.5358 346.334,131.7512 206.395,-542.5358 z"
+   class="fil0 str0"
+   id="path62" />
+     <path
+   d="m 11715.024,2580.6066 -140.66,369.69 626.29,238.2598 140.66,-369.69 z"
+   class="fil0 str0"
+   id="path63" />
+     <path
+   d="m 12820.001,3562.6208 -382.492,100.7297 170.679,648.0009 382.492,-100.7698 z"
+   class="fil0 str0"
+   id="path64" />
+    </g>
+    <g id="g33">
+     <path
+   class="fil0 str2"
+   d="M8431 12332l35 -112c218,-703 471,-1397 656,-2111 112,-430 256,-842 326,-1283 53,-333 100,-667 139,-1001 22,-184 41,-369 56,-553 12,-149 21,-301 20,-451l-21 -1671 1 -7c32,-286 62,-573 100,-858 38,-291 82,-586 149,-871l344 -1491m227 53l-344 1490c-65,278 -108,566 -145,849 -37,282 -67,564 -99,846l21 1657c1,157 -9,316 -21,472 -15,188 -34,375 -57,562 -39,337 -86,675 -140,1010 -35,222 -87,437 -147,654 -61,217 -127,433 -184,652 -186,717 -439,1414 -659,2121"
+   id="path29"
+   />
+     <path
+   class="fil0 str2"
+   d="M7176 1328l-1 117c-2,422 -8,843 -14,1265 -4,331 -7,662 -1,992 11,552 -158,1095 -432,1571 -88,154 -201,299 -315,435 -127,152 -262,299 -396,446 -123,135 -318,360 -435,501m-106 151l0 0zm-2506 5137l2459 -5082m-227 -83c-43,93 -395,814 -2447,5073m2447 -5073l0 0zm139 -197l0 0m0 0c44,-57 89,-112 134,-166 119,-143 245,-280 370,-418 132,-144 264,-289 389,-439 105,-125 211,-260 292,-402 253,-439 411,-939 401,-1449 -6,-333 -3,-667 1,-1000 6,-421 12,-842 14,-1264l1 -116 -1 116 1 -116"
+   id="path30"
+   />
+     <g id="g32">
+      <line
+   class="fil0 str1"
+   x1="1202"
+   y1="5063"
+   x2="5341"
+   y2="6581"
+   id="line30"
+    />
+      <line
+   class="fil0 str1"
+   x1="1044"
+   y1="5254"
+   x2="5202"
+   y2="6778"
+   id="line31"
+   />
+      <polyline
+   class="fil0 str1"
+   points="5291,6394 5341,6581 5584,6653 5758,6582 "
+   id="polyline31"
+   />
+      <polyline
+   class="fil0 str1"
+   points="5052,6844 5202,6778 5429,6861 5489,7013 "
+   id="polyline32"
+   />
+     </g>
+    </g>
+    <g id="g48">
+     <text
+   x="7246"
+   y="7602"
+   class="fil1 fnt0"
+   id="text33"
+   >g</text>
+     <text
+   x="4378"
+   y="5145"
+   class="fil1 fnt0"
+   id="text34"
+   >a</text>
+     <text
+   x="5953"
+   y="4230"
+   class="fil1 fnt0"
+   id="text35"
+   >b</text>
+     <text
+   x="5797"
+   y="2820"
+   class="fil1 fnt0"
+   id="text36"
+   >c</text>
+     <text
+   x="8289"
+   y="4730"
+   class="fil1 fnt0"
+   id="text37"
+   >d</text>
+     <text
+   x="8260"
+   y="5801"
+   class="fil1 fnt0"
+   id="text38"
+   >e</text>
+     <text
+   x="8258"
+   y="6880"
+   class="fil1 fnt0"
+   id="text39"
+   >f</text>
+     <text
+   x="7067"
+   y="8890"
+   class="fil1 fnt0"
+   id="text40"
+   >h</text>
+     <text
+   x="5347"
+   y="8248"
+   class="fil1 fnt0"
+   id="text41"
+   >i</text>
+     <text
+   x="6173"
+   y="10726"
+   class="fil1 fnt0"
+   id="text42"
+   >j</text>
+     <text
+   x="3966"
+   y="11795"
+   class="fil1 fnt0"
+   id="text43"
+   >l</text>
+     <text
+   x="5332"
+   y="12333"
+   class="fil1 fnt0"
+   id="text44"
+   >k</text>
+     <text
+   x="10795"
+   y="4874"
+   class="fil1 fnt0"
+   id="text45"
+   >n</text>
+     <text
+   x="11882"
+   y="2957"
+   class="fil1 fnt0"
+   id="text46"
+   >o</text>
+     <text
+   x="12634"
+   y="3982"
+   class="fil1 fnt0"
+   id="text47"
+   >p</text>
+     <text
+   x="10430"
+   y="3711"
+   class="fil1 fnt0"
+   id="text48"
+   >m</text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

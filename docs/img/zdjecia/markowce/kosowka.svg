@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="450px" height="450px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 14926 14926"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:orange;stroke-width:60}
+	.str1 {stroke:orange;stroke-width:40}
+	.str2 {stroke:orange;stroke-width:60}
+    .fil0 {fill:none}
+    .fil1 {fill:#ffffcc}
+    .fnt1 {font-family: 'Cormorant Garamond', serif; font-weight:normal;font-size:200px;}
+    .fnt0 {font-family: 'Cormorant Garamond', serif; font-weight:normal;font-size:300px;}
+    .fnt2 {font-family: 'Cormorant Garamond', serif; font-weight:normal;font-size:400px;}
+	.fnt3 {font-family: 'Cormorant Garamond', serif; font-weight:normal;font-size:500px;}
+   ]]>
+  </style>
+ </defs>
+  <g id="_497817712">
+      <rect class="fil0 str0" transform="matrix(-0.326779 0.538156 -0.538156 -0.326779 12522.5 5882.96)" width="1825" height="884"/>
+      <rect class="fil0 str0" transform="matrix(-0.326779 0.538156 -0.538156 -0.326779 11479.6 4797.99)" width="3594" height="1169"/>
+      <rect class="fil0 str0" transform="matrix(-0.326779 0.538156 -0.538156 -0.326779 10530.8 10650.6)" width="1654" height="2353"/>
+      <rect class="fil0 str0" transform="matrix(-0.326779 0.538156 -0.538156 -0.326779 8303.27 9077.41)" width="1426" height="1683"/>
+      <rect class="fil0 str0" transform="matrix(-0.326779 0.538156 -0.538156 -0.326779 9690.61 12293.8)" width="927" height="3965"/>
+      <rect class="fil0 str0" transform="matrix(-0.326779 0.538156 -0.538156 -0.326779 9050.52 13365.3)" width="841" height="2567"/>
+      <polygon class="fil0 str1" points="12215,3475 11912,3973 11429,3680 11731,3181 "/>
+      <polygon class="fil0 str1" points="11453,2550 10761,3689 9468,2904 9235,3288 8640,2927 9514,1488 10082,1832 9832,2243 10634,2730 10935,2235 "/>
+      <polygon class="fil0 str1" points="10425,3758 10546,3559 10235,3370 10114,3570 "/>
+      <polygon class="fil0 str1" points="9046,1834 8808,2225 8996,2340 9234,1948 "/>
+      <polygon class="fil0 str1" points="11731,3181 11429,3680 10945,3386 11248,2887 "/>
+     <line class="fil0 str1" x1="9468" y1="2904" x2="9832" y2= "2243" />
+	 
+    <text x="10308" y="3071"  class="fil1 fnt0">a</text>
+    <text x="9338" y="2429"  class="fil1 fnt0">III</text>
+    <text x="11191" y="3386"  class="fil1 fnt0">IV</text>
+    <text x="11727" y="3679"  class="fil1 fnt0">V</text>
+    <text x="10298" y="3646"  class="fil1 fnt1">I</text>
+    <text x="8989" y="2168"  class="fil1 fnt1">II</text>
+    <text x="11908" y="6304"  class="fil1 fnt0">c</text>
+    <text x="10499" y="5648"  class="fil1 fnt0">b</text>
+    <text x="7539" y="9260"  class="fil1 fnt0">d</text>
+    <text x="9549" y="10785"  class="fil1 fnt0">e</text>
+    <text x="8394" y="11970"  class="fil1 fnt0">f</text>
+    <text x="8144" y="13246"  class="fil1 fnt0">g</text>
+	
+   <text x="1331" y="4200"  class="fil1 fnt3">Zabudowania folwarku Kosówka</text>
+   <text x="1331" y="4740"  class="fil1 fnt2">a</text>
+   <text x="1331" y="5186"  class="fil1 fnt2">I</text>
+   <text x="1331" y="5632"  class="fil1 fnt2">II</text>
+   <text x="1331" y="6078"  class="fil1 fnt2">III</text>
+   <text x="1331" y="6524"  class="fil1 fnt2">IV</text>
+   <text x="1331" y="6970"  class="fil1 fnt2">V</text>
+   <text x="1331" y="7416"  class="fil1 fnt2">b</text>
+   <text x="1331" y="7862"  class="fil1 fnt2">c</text>
+   <text x="1331" y="8308"  class="fil1 fnt2">d</text>
+   <text x="1331" y="8755"  class="fil1 fnt2">e</text>
+   <text x="1331" y="9201"  class="fil1 fnt2">f</text>
+   <text x="1331" y="9647"  class="fil1 fnt2">g</text>
+   
+   <text x="1931" y="4740"  class="fil1 fnt2">dwór - cegła, gont</text>
+   <text x="1931" y="5186"  class="fil1 fnt2">ganek </text>
+   <text x="1931" y="5632"  class="fil1 fnt2">ganek</text>
+   <text x="1931" y="6078"  class="fil1 fnt2">przybudówka </text>
+   <text x="1931" y="6524"  class="fil1 fnt2">dom mieszkalny - drewno, dachówka</text>
+   <text x="1931" y="6970"  class="fil1 fnt2">stajnia - drewno, słoma</text>
+   <text x="1931" y="7416"  class="fil1 fnt2">stajnia - drewno, blacha</text>
+   <text x="1931" y="7862"  class="fil1 fnt2">stajnia - drewno, słoma</text>
+   <text x="1931" y="8308"  class="fil1 fnt2">śpichrz - mur, dachówka</text>
+   <text x="1931" y="8755"  class="fil1 fnt2">stodoła - drewno, słoma</text>
+   <text x="1931" y="9201"  class="fil1 fnt2">stodoła - drewno, słoma</text>
+   <text x="1931" y="9647"  class="fil1 fnt2">stodoła - drewno, słoma</text>
+   
+   <circle class="fil0 str2" cx="7463" cy="7463" r="7446"/>
+  </g>
+</svg>

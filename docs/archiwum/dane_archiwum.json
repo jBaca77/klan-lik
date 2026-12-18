@@ -614,7 +614,7 @@
     },
     "golaszarch9": {
         "title": "Drzewo genealogiczne rodziny Gołaszewskich",
-        "text": "a href=\"https://lik.info.pl/zdjecia/golaszarch/drzewo_golasz.pdf\" target=\"_blank\" rel=\"noopener\"> [dokument]</a>",
+        "text": "a href=\"../img/zdjecia/golaszarch/drzewo_golasz.pdf\" target=\"_blank\" rel=\"noopener\"> [dokument]</a>",
         "images": [
             "../img/archiwum/golaszarch/drzewo_golasz.jpg"
         ],
@@ -2419,8 +2419,8 @@
         "title": "Grobowiec rodziny Szydlarskich",
         "text": "Cmentarz komunalny w Szczawnie-Zdroju<br><br>Krystyna z Szydlarskich Bartmańska<br>(20.07.1923 - 19.05.2012)<br><br>sektor B11, rząd 9, nr 7",
         "images": [
-            "https://lik.info.pl/zdjecia/bartarch/szczawno%201.jpg",
-            "https://lik.info.pl/zdjecia/bartarch/szczawno%202.jpg"
+            "../img/zdjecia/bartarch/szczawno%201.jpg",
+            "../img/zdjecia/bartarch/szczawno%202.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=50.798341,16.241069&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2434,9 +2434,9 @@
         "title": "Mogiła Jerzego Gołębskiego — Polski cmentarz wojenny w Kitab (Uzbekistan)",
         "text": "KITOB<br><br>POLSKI CMENTARZ WOJENNY<br>KITAB<br><br><b>por. Jerzy GOŁĘBSKI</b><br>Armia Polska pod dowództwem gen. Andersa w ZSSR<br>Urodzony 17 lutego 1902 w Marianowie k/Szumlan<br>Po opuszczeniu łagru koło Archangielska<br>zmarł 15 lutego 1942 w czasie transportu oficerów polskich na południe<br><br><i>\n<a href=\"https://commons.wikimedia.org/wiki/Category:Polish_War_Cemetery_in_Kitob\" target=\"_blank\" rel=\"noopener\">Zdjęcia pobrane z serwisu Wikimedia Commons i zmodyfikowane 11.08.2026\n</i><br><br>TU SPOCZYWAJĄ<br>POLACY<br>207 ŻOŁNIERZY<br>ARMII POLSKIEJ<br>NA WSCHODZIE<br>GEN. WŁ. ANDERSA<br>I OSOBY CYWILNE<br>BYLI JEŃCY<br>WIĘŹNIOWIE<br>SOWIECKICH ŁAGRÓW<br>ZMARLI W 1942 R.<br>W DRODZE DO OJCZYZNY",
         "images": [
-            "https://lik.info.pl/zdjecia/golebarch/kitab%203.jpg",
-            "https://lik.info.pl/zdjecia/golebarch/kitab%201.jpg",
-            "https://lik.info.pl/zdjecia/golebarch/kitab%202.jpg"
+            "../img/zdjecia/golebarch/kitab%203.jpg",
+            "../img/zdjecia/golebarch/kitab%201.jpg",
+            "../img/zdjecia/golebarch/kitab%202.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=39.114231,66.862918&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2444,10 +2444,10 @@
         "title": "Grobowiec rodziny Janiszewskich",
         "text": "Cmentarz komunalny przy ul. Panewnickiej w Katowicach<br><br>Ś.P.<br>Karolina<br>z KRAIŃSKICH<br>JANISZEWSKA<br>UR. 26.12.1920<br>ZM. 29.09.2011<br><br><i><a href=\"https://katowice.grobonet.com/grobonet/start.php?id=detale&amp;idg=16829&amp;inni=0&amp;cinki=0\" target=\"_blank\" rel=\"noopener\">/zdjęcia pobrano 06.08.2026 ze strony internetowej Katowickich Cmentarzy Komunalnych</a> i zmodyfikowano/</i><br><br>sektor H2, rząd 8, nr 12",
         "images": [
-            "https://lik.info.pl/zdjecia/janiszarch/katowice%201.jpg",
-            "https://lik.info.pl/zdjecia/janiszarch/katowice%203.jpg",
-            "https://lik.info.pl/zdjecia/janiszarch/katowice%202.jpg",
-            "https://lik.info.pl/zdjecia/janiszarch/katowice%204.jpg"
+            "../img/zdjecia/janiszarch/katowice%201.jpg",
+            "../img/zdjecia/janiszarch/katowice%203.jpg",
+            "../img/zdjecia/janiszarch/katowice%202.jpg",
+            "../img/zdjecia/janiszarch/katowice%204.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=50.224765,18.960899&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2455,9 +2455,9 @@
         "title": "Grobowiec rodziny Kraińskich",
         "text": "Kwatery rzymskokatolickie na Wolskim Cmentarzu Prawosławnym w Warszawie<br>sektor 87, rząd 3, nr 29<br><br>Zofia Joanna<br>z Tworzydłów Kraińska<br>(30.11.1921? - 09.11.1988)<br>Stanisław-Kostka Maria Walenty<br>Kraiński<br>(17.09.1918? - 10.02.2007)<br>Paweł<br>Wójcik<br>(29.06.1937 - 07.09.2023)",
         "images": [
-            "https://lik.info.pl/zdjecia/kraarch/wolski%201.jpg",
-            "https://lik.info.pl/zdjecia/kraarch/wolski%202.jpg",
-            "https://lik.info.pl/zdjecia/kraarch/wolski%203.jpg"
+            "../img/zdjecia/kraarch/wolski%201.jpg",
+            "../img/zdjecia/kraarch/wolski%202.jpg",
+            "../img/zdjecia/kraarch/wolski%203.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=52.231470,20.943520&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2465,11 +2465,11 @@
         "title": "Zespół niemieckich obozów koncentracyjnych Mauthausen-Gusen",
         "text": "Pomnik polskich ofiar KL Mauthausen-Gusen - Mauthausen<br><br>Memoriał - Gusen",
         "images": [
-            "https://lik.info.pl/zdjecia/kraarch/mauthausen.jpg",
-            "https://lik.info.pl/zdjecia/kraarch/gusen%201.jpg",
-            "https://lik.info.pl/zdjecia/kraarch/gusen%202.jpg",
-            "https://lik.info.pl/zdjecia/kraarch/gusen%203.jpg",
-            "https://lik.info.pl/zdjecia/kraarch/gusen%205.jpg"
+            "../img/zdjecia/kraarch/mauthausen.jpg",
+            "../img/zdjecia/kraarch/gusen%201.jpg",
+            "../img/zdjecia/kraarch/gusen%202.jpg",
+            "../img/zdjecia/kraarch/gusen%203.jpg",
+            "../img/zdjecia/kraarch/gusen%205.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=48.258588,14.499654&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2483,9 +2483,9 @@
         "title": "Mogiła Józefa Leonarda Wąsowskiego — Polski Cmentarz Wojenny w Grainville-Langannerie",
         "text": "URVILLE-LANGANNERIE 1939 / 1945<br>de Grainville-Langannerie<br><br>POLSKI CMENTARZ WOJENNY<br>URVILLE-LANGANNERIE 1939 / 1945<br>w Grainville-Langannerie<br><br><b>rtm. Józef Leonard WĄSOWSKI</b><br>10 Pułk Strzelców Konnych<br>1 Dywizja Pancerna gen. Stanisława Maczka<br>Urodzony 15 lutego 1910 w Świtarzowie k/Sokala <a href=\"viewer.html?id=wasarch1\"> [dokument]</a><br>Poległ na Polu Chwały pod Jort w dniu 15 sierpnia 1944 <a href=\"viewer.html?id=wasarch3\"> [dokument]</a><br><br>Metalowy krzyż - lata 1946-1954<br><br>Betonowy krzyż - lipiec 2025<br><br>Uwaga<br>1. W portalu <a href=\"https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=3900922&amp;positionResult=1&amp;arko_default_66fa612acbc0d--filtreGroupes%5Bmode%5D=simple&amp;arko_default_66fa612acbc0d--filtreGroupes%5Bop%5D=AND&amp;arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bop%5D=AND&amp;arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bq%5D%5B0%5D=wasowski&amp;arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa6290387b6%5D%5Bextras%5D%5Bmode%5D=input&amp;arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa629053751%5D%5Bop%5D=AND&amp;arko_default_66fa612acbc0d--filtreGroupes%5Bgroupes%5D%5B0%5D%5Barko_default_66fa629053751%5D%5Bextras%5D%5Bmode%5D=input&amp;arko_default_66fa612acbc0d--from=0&amp;arko_default_66fa612acbc0d--resultSize=25&amp;arko_default_66fa612acbc0d--contenuIds%5B0%5D=6832929&amp;arko_default_66fa612acbc0d--modeRestit=arko_default_66fa643d403bd\" target=\"_blank\" rel=\"noopener\">Mémoire des Hommes</a> Józef Leonard Wąsowski figuruje jako Jerzy Jozef Wasowski.<br>2. Wśród części kolegów i rodziny zapamiętany jako \"Jurek\".<br><br>pole VI, rząd A, mogiła 6",
         "images": [
-            "https://lik.info.pl/zdjecia/wasarch/francja%201.jpg",
-            "https://lik.info.pl/zdjecia/wasarch/francja%202.jpg",
-            "https://lik.info.pl/zdjecia/wasarch/francja%203.jpg"
+            "../img/zdjecia/wasarch/francja%201.jpg",
+            "../img/zdjecia/wasarch/francja%202.jpg",
+            "../img/zdjecia/wasarch/francja%203.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=49.022953,-0.270688&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2493,7 +2493,7 @@
         "title": "Metryka chrztu Józefa Leonarda Wąsowskiego",
         "text": "parafia Drohobycz <i>/w 1928 wyodrębniono par. Borysław/</i><br>księga metrykalna dla miasta Borysław<br>ur. 15 lutego 1910, pałac w Świtarzowie<br>chrz. 10 lipca 1910 w Świtarzowie<br>chrzcił ks. Stanisław Tempiński, proboszcz par. Tartaków<br>chrzestni: ks. Jan Szałayko, proboszcz w Drohobyczu i Ludmiła Wiśniewska, żona Leonarda",
         "images": [
-            "https://lik.info.pl/zdjecia/wasarch/jozef_1910.png"
+            "../img/zdjecia/wasarch/jozef_1910.png"
         ],
         "map_iframe": ""
     },
@@ -2501,7 +2501,7 @@
         "title": "Metryka ślubu Józefa Leonarda Wąsowskiego i Teresy Marii Anny Wiszniewskiej",
         "text": "parafia św. Marii Magdaleny we Lwowie<br>4 lipca 1935r.",
         "images": [
-            "https://lik.info.pl/zdjecia/wasarch/jozef_teresa_1935.png"
+            "../img/zdjecia/wasarch/jozef_teresa_1935.png"
         ],
         "map_iframe": ""
     },
@@ -2509,7 +2509,7 @@
         "title": "Nekrolog Józefa Leonarda Wąsowskiego",
         "text": "",
         "images": [
-            "https://lik.info.pl/zdjecia/wasarch/jozef_1944.png"
+            "../img/zdjecia/wasarch/jozef_1944.png"
         ],
         "map_iframe": ""
     },
@@ -2517,9 +2517,9 @@
         "title": "Mogiła Jana Wiszniewskiego — cmentarz wojenny w Seelze k/Hanoweru",
         "text": "FOR EVERMORE<br><br>HANOVER WAR CEMETERY<br>1939-1945<br><br>Brytyjski cmentarz wojenny w Seelze k/Hanoweru<br><br><b>Jan Leonard Maria WISZNIEWSKI</b><br>Porucznik dywizjonu bombowego 301 im. „Ziemi Pomorskiej”.<br>Ur. 21.11.1908 w Horyklanach, woj. stanisławowskie. Lat 31, poległ 9 sierpnia 1941 roku.<br>W noc z 8 na 9 sierpnia 1941 roku (nalot na Hamburg) poważnie uszkodzony samolot Wellington IC GR-B polskiego Dywizjonu 301, rozbił się kilka kilometrów za holenderską granicą w czasie próby dotarcia do wybrzeży Anglii. Z sześcioosobowej załogi polegli: kpt. Michał Liniewski, por. Stanisław Cioch, por. J.L.M. Wiszniewski oraz plut. Edward Kozłowski. Pozostałych 2 członków załogi dostało się do niewoli.<br><br>Plot 13, Row D, Grave 7",
         "images": [
-            "https://lik.info.pl/zdjecia/wiszarch/hanower%201.jpg",
-            "https://lik.info.pl/zdjecia/wiszarch/hanower%202.jpg",
-            "https://lik.info.pl/zdjecia/wiszarch/hanower%204.jpg"
+            "../img/zdjecia/wiszarch/hanower%201.jpg",
+            "../img/zdjecia/wiszarch/hanower%202.jpg",
+            "../img/zdjecia/wiszarch/hanower%204.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=52.377839,9.651935&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2527,10 +2527,10 @@
         "title": "Grobowiec rodzinny Zasławskich i Wiszniewskich",
         "text": "Cmentarz parafialny w Radzyminie<br><br>Ś.P.<br><br>DR MED.<br>WŁADYSŁAW<br>ZASŁAWSKI<br>1882 - 1949<br><br>CELINA<br>ZASŁAWSKA<br>1888 - 1957<br>Ś.P.<br><br>DR MED.<br>STANISŁAW<br>WISZNIEWSKI<br>1915 - 1965<br><br>LEK. MED.<br>ZOFIA<br>WISZNIEWSKA<br>1918 - 2005<br><br><i><a href=\"https://radzymin.grobonet.com/grobonet/start.php?id=detale&amp;idg=1006082\" target=\"_blank\" rel=\"noopener\">/zdjęcia pobrano 07.08.2026 ze strony internetowej cmentarza parafialnego w Radzyminie</a> i zmodyfikowano/</i><br><br>sektor 8, rząd 1, nr 17",
         "images": [
-            "https://lik.info.pl/zdjecia/wiszarch/radzymin%201.jpg",
-            "https://lik.info.pl/zdjecia/wiszarch/radzymin%202.jpg",
-            "https://lik.info.pl/zdjecia/wiszarch/radzymin%203.jpg",
-            "https://lik.info.pl/zdjecia/wiszarch/radzymin%204.jpg"
+            "../img/zdjecia/wiszarch/radzymin%201.jpg",
+            "../img/zdjecia/wiszarch/radzymin%202.jpg",
+            "../img/zdjecia/wiszarch/radzymin%203.jpg",
+            "../img/zdjecia/wiszarch/radzymin%204.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=52.420159,21.186553&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2538,7 +2538,7 @@
         "title": "Metryka chrztu Zofii Zasławskiej",
         "text": "parafia Radzymin, powiat Wołomin<br>Zofia Zasławska<br>ur. 20 marca 1918 w Radzyminie<br>chrz. 4 czerwca 1919 w Radzyminie<br>ojciec: Józef Władysław Zasławski \"Doktór powiatu Radzymińskiego\", lat 37<br>matka: Celina z Leśkiewiczów, lat 31<br><br>przypis:<br>Zofia Zasławska<br>zawarła związek małżeński<br>ze Stanisławem Marią Wiszniewskim<br>dn. 22 II 1944 w parafii rzym. katol. Radzymin",
         "images": [
-            "https://lik.info.pl/zdjecia/wiszarch/zofia_1919.jpg"
+            "../img/zdjecia/wiszarch/zofia_1919.jpg"
         ],
         "map_iframe": ""
     },
@@ -2546,7 +2546,7 @@
         "title": "Grobowiec rodziny Wiszniewskich",
         "text": "Cmentarz parafii św. Józefa w Zabrzu<br><br>Ś.P.<br><br>HELENA<br>WISZNIEWSKA<br>*30.03.1932 +04.07.2022<br><br>ANDRZEJ MARIA<br>WISZNIEWSKI<br>Z HORYHLAD<br>*03.05.1920 +08.12.2008<br><br>JANINA WIKTOROWA<br>Z WISZNIEWSKICH<br>*8.10.1888 +1.5.1950",
         "images": [
-            "https://lik.info.pl/zdjecia/wiszarch/zabrze%201.jpg"
+            "../img/zdjecia/wiszarch/zabrze%201.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=50.291254,18.771093&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     },
@@ -2554,8 +2554,8 @@
         "title": "Grób Kazimierza Życkiego",
         "text": "na cmentarzu \"National Field of Honour\" w Pointe-Claire k/Montrealu<br><br>Lieut. KAZIMIERZ ZYCKI<br>1900 - 1976<br>POLISH ARMY.. WW II<br><br><a href=\"https://champdhonneurnational.ca/locator/person?id=20585\" target=\"_blank\" rel=\"noopener\">Last Post Fund National Field of Honour</a><br>Rekord bazy danych weteranów<br>Kazimierz Zycki<br>1900-03-01 - 1976-04-23<br>Location: AC - 1066",
         "images": [
-            "https://lik.info.pl/zdjecia/zycarch/nfoh%201.jpg",
-            "https://lik.info.pl/zdjecia/zycarch/nfoh%202.jpg"
+            "../img/zdjecia/zycarch/nfoh%201.jpg",
+            "../img/zdjecia/zycarch/nfoh%202.jpg"
         ],
         "map_iframe": "<iframe src=\"https://maps.google.com/maps?q=45.443166,-73.837437&hl=pl&z=15&output=embed\" width=\"100%\" height=\"350\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>"
     }
