@@ -1,172 +1,59 @@
 <!--strona
 {
  "tytul": "Genealogia",
- "opis": "",
+ "opis": "Genealogia klanu Ładomirskich i Kraińskich: drzewo klanowe, drzewa Ładomirskich i Kraińskich, wywody przodków oraz herby i pieczęcie rodzin spokrewnionych.",
  "zrodlo": "genealogia/genealogia.html",
- "head": [],
+ "uklad": "tresc",
  "hero": {
   "tytul_html": "Genealogia",
   "znak": "Korzenie i Tradycja",
   "podtytul": "„Człowiek bez znajomości swojej historii jest jak drzewo bez korzeni.” — Przysłowie ludowe"
- },
- "ujednolicona": true
+ }
 }
 -->
-<style>
-.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--ink-light:#3d3628;--sepia:#7a6548;--sepia-light:#b09a7e;--sepia-pale:#e8ddd0;--gold:#9b7d4a;--gold-light:#c8a96e;--green-dark:#2c3e2d;--line:rgba(122, 101, 72, 0.2)}
-.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
-.legacy{scroll-behavior:smooth}
-.legacy{font-family:"Jost", sans-serif;font-weight:400;color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-.legacy header{background-color:var(--green-dark);color:var(--cream);text-align:center;padding:120px 24px 100px;position:relative;overflow:hidden}
-.legacy header::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px), repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px);pointer-events:none}
-.legacy .header-ornament{font-family:"Cormorant Garamond", serif;font-size:13px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold-light);margin-bottom:25px;display:block;position:relative;z-index:1}
-.legacy header h1{font-family:"Cormorant Garamond", serif;font-weight:300;font-size:clamp(2.8rem, 7vw, 5.2rem);line-height:1;margin-bottom:15px;position:relative;z-index:1}
-.legacy .header-quote{font-family:"Cormorant Garamond", serif;font-style:italic;font-size:1.2rem;color:rgba(248,244,238,.7);max-width:600px;margin:0 auto;position:relative;z-index:1}
-.legacy nav{background-color:var(--ink);position:sticky;top:0;z-index:1000;box-shadow:0 4px 30px rgba(0,0,0,.4)}
-.legacy .nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
-.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.3rem;letter-spacing:3px;font-weight:400}
-.legacy .menu-btn{background:none;border:none;cursor:pointer;display:flex;flex-direction:column;gap:6px;z-index:1100;padding:5px;border-radius:999px}
-.legacy .menu-btn span{display:block;width:30px;height:1.5px;background:var(--gold-light);transition:0.4s cubic-bezier(0.4, 0, 0.2, 1);border-radius:999px}
-.legacy .drawer{position:fixed;top:0;right:-340px;width:340px;height:100vh;background:var(--ink);z-index:1050;padding:50px 0;transition:0.5s cubic-bezier(0.4, 0, 0.2, 1);box-shadow:-15px 0 40px rgba(0,0,0,0.6);display:flex;flex-direction:column;overflow-y:auto}
-.legacy .drawer::-webkit-scrollbar{width:4px}
-.legacy .drawer::-webkit-scrollbar-thumb{background:var(--sepia);border-radius:10px}
-.legacy .drawer.open{right:0}
-.legacy .drawer-header{padding:0 40px 35px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:25px}
-.legacy .drawer-header span{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-transform:uppercase;letter-spacing:4px;font-size:0.7rem;display:block;margin-bottom:8px;opacity:0.8}
-.legacy .drawer-header h2{font-family:"Cormorant Garamond", serif;color:var(--cream);font-size:1.8rem;font-weight:300;letter-spacing:1px}
-.legacy .drawer-links{list-style:none;padding:0 25px}
-.legacy .drawer-links li{margin-bottom:4px}
-.legacy .drawer-links a{color:rgba(248,244,238, 0.85);text-decoration:none;font-size:0.85rem;text-transform:uppercase;letter-spacing:2px;padding:14px 25px;display:block;transition:all 0.3s;position:relative;border-radius:20px}
-.legacy .drawer-links a::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:0;height:50%;background:var(--gold);transition:0.3s}
-.legacy .drawer-links a:hover{color:var(--gold-light);background:rgba(255,255,255,0.04);padding-left:35px}
-.legacy .drawer-links a:hover::before{width:3px}
-.legacy .drawer-links a.active{color:var(--gold-light) !important;background:rgba(255,255,255,0.1) !important;padding-left:35px;font-weight:500}
-.legacy .drawer-links a.active::before{width:3px !important}
-.legacy .drawer-footer{margin-top:auto;padding:40px;border-top:1px solid rgba(255,255,255,0.05)}
-.legacy .drawer-footer p{font-size:0.6rem;color:var(--sepia-light);letter-spacing:2px;text-transform:uppercase;opacity:0.6}
-.legacy .overlay{position:fixed;inset:0;background:rgba(10, 8, 6, 0.75);backdrop-filter:blur(6px);z-index:1040;opacity:0;pointer-events:none;transition:0.4s}
-.legacy .overlay.active{opacity:1;pointer-events:auto}
-.legacy main{max-width:1100px;margin:0 auto;padding:80px 24px 100px}
-.legacy .s-label{font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:var(--sepia-light);margin-bottom:12px;display:block}
-.legacy .s-title{font-family:"Cormorant Garamond", serif;font-size:clamp(2rem, 5vw, 2.8rem);margin-bottom:10px;color:var(--ink);font-weight:400}
-.legacy .s-line{width:50px;height:1.5px;background:var(--gold);margin-bottom:45px}
-.legacy .gen-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:30px;margin-top:20px}
-.legacy .card-main-link{grid-column:1 / -1;background:linear-gradient(to bottom right, #fff, var(--parchment));border:1px solid rgba(232,221,208,.55);padding:50px;display:flex;flex-direction:column;align-items:center;text-align:center;transition:0.4s cubic-bezier(0.165, 0.84, 0.44, 1);position:relative;cursor:pointer;text-decoration:none;border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
-.legacy .card-main-link::after{content:"";position:absolute;inset:15px;border:1px solid var(--line);pointer-events:none}
-.legacy .card-main-link:hover{transform:translateY(-8px);border-color:var(--gold);background:white;box-shadow:0 15px 40px rgba(0,0,0,0.05)}
-.legacy .card-static{grid-column:1 / -1;background:#fff;border:1px solid rgba(232,221,208,.55);padding:50px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
-.legacy .card-static::after{content:"";position:absolute;inset:15px;border:1px solid var(--line);pointer-events:none}
-.legacy .sub-divider{width:150px;height:1px;background:linear-gradient(90deg, transparent, var(--gold), transparent);margin:25px 0 20px;position:relative}
-.legacy .sub-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;position:relative;z-index:5;max-width:900px}
-.legacy .sub-nav a{font-size:0.65rem;text-transform:uppercase;letter-spacing:2px;color:var(--sepia);text-decoration:none;padding:8px 16px;border:1px solid rgba(232,221,208,.55);background:#fff;transition:0.3s;border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
-.legacy .sub-nav a:hover{color:var(--ink);border-color:var(--gold);transform:translateY(-2px);box-shadow:0 4px 10px rgba(0,0,0,0.05)}
-.legacy .gen-card{background:#fff;border:1px solid rgba(232,221,208,.55);padding:50px 30px;text-align:center;text-decoration:none;transition:0.4s cubic-bezier(0.165, 0.84, 0.44, 1);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:240px;border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
-.legacy .gen-card::after{content:"";position:absolute;inset:12px;border:1px solid var(--line);pointer-events:none}
-.legacy .gen-card:hover{transform:translateY(-8px);border-color:var(--gold);background:white;box-shadow:0 15px 40px rgba(0,0,0,0.05)}
-.legacy h3{font-family:"Cormorant Garamond", serif;font-size:1.8rem;color:var(--ink);font-weight:500;margin-bottom:5px;z-index:1}
-.legacy span.card-desc{font-size:0.75rem;text-transform:uppercase;letter-spacing:2px;color:var(--sepia);z-index:1}
-.legacy .card-ornament{width:30px;height:1px;background:var(--gold);margin-bottom:15px;transition:0.4s}
-.legacy .card-main-link:hover .card-ornament, .legacy .gen-card:hover .card-ornament{width:60px}
-.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:80px 24px;font-size:0.85rem;letter-spacing:1px}
-@media (max-width: 900px) {.legacy .drawer{width:100%;right:-100%}
-.legacy .card-main-link, .legacy .card-static{grid-column:auto;padding:40px 20px}
-.legacy .sub-nav a{width:100%;text-align:center}}
-</style>
-
-<main>
-<section>
-<span class="s-label">Struktura Rodu</span>
-<h2 class="s-title">Eksploruj Linie Rodowe</h2>
-<div class="s-line"></div>
-<div class="gen-grid">
-<a class="card-main-link" href="drzewo-klanowe.html">
-<div class="card-ornament"></div>
-<h3>Drzewo klanowe</h3>
-<span class="card-desc">Pełna linia klanu Ładomirskich i Kraińskich</span>
-</a>
-<div class="card-static">
-<div class="card-ornament"></div>
-<h3>Wywody przodków</h3>
-<span class="card-desc">Dokumentacja historyczna i linie rodu</span>
-<div class="sub-divider"></div>
-<div class="sub-nav">
-<a href="wywody-przodkow.html#domanscy-ladomirscy">Domańscy i Ładomirscy</a>
-<a href="wywody-przodkow.html#golebscy-ladomirscy">Gołębscy i Ładomirscy</a>
-<a href="wywody-przodkow.html#krobiccy-ladomirscy">Krobiccy i Ładomirscy</a>
-<a href="wywody-przodkow.html#ladomirscy-krainscy">Ładomirscy i Kraińscy</a>
-<a href="wywody-przodkow.html#fedorowiczowie-krainscy">Fedorowiczowie i Kraińscy</a>
-<a href="wywody-przodkow.html#krainscy-wlodkowie">Kraińscy i Włodkowie</a>
-<a href="wywody-przodkow.html#wiszniewscy-krainscy">Wiszniewscy i Kraińscy</a>
-</div>
-</div>
-<div class="card-static">
-<div class="card-ornament"></div>
-<h3>Herby i pieczęcie</h3>
-<span class="card-desc">Herby rodzin spokrewnionych</span>
-<div class="sub-divider"></div>
-<div class="sub-nav">
-<a href="fonton.html">Herb Fonton de l'Etang-la-Ville</a>
-<a href="pankratiew.html">Pieczęć i herb Pankratiewów</a>
-</div>
-</div>
-<a class="gen-card" href="drzewo-krainskich.html">
-<div class="card-ornament"></div>
-<h3>Drzewo Kraińskich</h3>
-<span class="card-desc">Linia męska i żeńska</span>
-</a>
-<a class="gen-card" href="drzewo-ladomirskich.html">
-<div class="card-ornament"></div>
-<h3>Drzewo Ładomirskich</h3>
-<span class="card-desc">Historia rodowa</span>
-</a>
-</div>
+<div class="pm-strona ge">
+<section class="pm-wstep">
+  <p class="pm-lead">Drzewa rodowe, wywody przodków oraz herby i pieczęcie rodzin spokrewnionych — wszystko, co wiemy o pochodzeniu klanu Ładomirskich i Kraińskich, zebrane w jednym miejscu.</p>
+  <div class="pm-liczby">
+    <div><b>515</b><span>osób w drzewie klanowym</span></div>
+    <div><b>8</b><span>linii rodu</span></div>
+    <div><b>7</b><span>wywodów przodków</span></div>
+    <div><b>XV</b><span>pokoleń Kraińskich</span></div>
+  </div>
 </section>
-</main>
-<script>
-    const menuBtn = document.getElementById('menuBtn');
-    const drawer = document.getElementById('drawer');
-    const overlay = document.getElementById('overlay');
 
-    function toggleSidebar() {
-        drawer.classList.toggle('open');
-        overlay.classList.toggle('active');
-        
-        const spans = menuBtn.querySelectorAll('span');
-        if(drawer.classList.contains('open')) {
-            spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
-            spans[1].style.opacity = '0';
-            spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
-        } else {
-            spans[0].style.transform = 'none';
-            spans[1].style.opacity = '1';
-            spans[2].style.transform = 'none';
-        }
-    }
+<section class="pm-drzwi" aria-label="Działy genealogii">
+  <a class="pm-dz ge-dz-drzewo" href="drzewo-klanowe.html">
+    <span class="pm-znak" aria-hidden="true">❦</span>
+    <small>Struktura rodu</small>
+    <h2>Drzewo <em>klanowe</em></h2>
+    <p>Pełna linia klanu Ładomirskich i Kraińskich — protoplaści i wszyscy ich potomkowie, w podziale na linie rodu.</p>
+    <div class="ge-linie" aria-hidden="true"><b>Linie rodu w drzewie</b><span class="ge-linia"><i style="background:#9b8f7c"></i>Protoplaści i rodzeństwo</span><span class="ge-linia"><i style="background:#8fa53a"></i>Domańscy i Kopaczowie</span><span class="ge-linia"><i style="background:#5f9a3a"></i>Gołębscy</span><span class="ge-linia"><i style="background:#2f7d4a"></i>Krobiccy</span><span class="ge-linia"><i style="background:#c9a227"></i>Ładomirscy</span><span class="ge-linia"><i style="background:#c98a9a"></i>Fedorowiczowie</span><span class="ge-linia"><i style="background:#c8684f"></i>Kraińscy i Włodkowie</span><span class="ge-linia"><i style="background:#a83a32"></i>Wiszniewscy</span></div>
+    <span class="pm-dalej">Otwórz drzewo ›</span>
+  </a>
+  <div class="pm-dz pm-dz-gr ge-dz-wyw">
+    <span class="pm-znak" aria-hidden="true">⚜</span>
+    <small>Dokumentacja historyczna</small>
+    <h2>Wywody <em>przodków</em></h2>
+    <p>Linie rodu rozpisane pokolenie po pokoleniu, z herbami i odnośnikami do dokumentów w archiwum.</p>
+    <ul class="ge-wyw"><li><a href="wywody-przodkow.html#domanscy-ladomirscy"><span>Domańscy i Ładomirscy</span><b>›</b></a></li><li><a href="wywody-przodkow.html#golebscy-ladomirscy"><span>Gołębscy i Ładomirscy</span><b>›</b></a></li><li><a href="wywody-przodkow.html#krobiccy-ladomirscy"><span>Krobiccy i Ładomirscy</span><b>›</b></a></li><li><a href="wywody-przodkow.html#ladomirscy-krainscy"><span>Ładomirscy i Kraińscy</span><b>›</b></a></li><li><a href="wywody-przodkow.html#fedorowiczowie-krainscy"><span>Fedorowiczowie i Kraińscy</span><b>›</b></a></li><li><a href="wywody-przodkow.html#krainscy-wlodkowie"><span>Kraińscy i Włodkowie</span><b>›</b></a></li><li><a href="wywody-przodkow.html#wiszniewscy-krainscy"><span>Wiszniewscy i Kraińscy</span><b>›</b></a></li></ul>
+    <a class="pm-dalej" href="wywody-przodkow.html">Wszystkie wywody ›</a>
+  </div>
+</section>
 
-    menuBtn.addEventListener('click', toggleSidebar);
-    overlay.addEventListener('click', toggleSidebar);
+<section class="pm-sek">
+  <div class="pm-sek-g"><div><small>Linie męskie i żeńskie</small><h2>Drzewa rodów</h2></div></div>
+  <div class="ge-karty">
+    <a class="ge-karta" href="drzewo-ladomirskich.html"><img src="{{ROOT}}img/genealogia/ladad.png" alt="Herb Łada" loading="lazy"><div><small>Herb Łada</small><h3>Drzewo Ładomirskich</h3><p>Potomkowie Imć Państwa Antoniego i Ewy Zofii ze Sporczyków, prawych małżonków Ładomirskich.</p><span class="pm-link">Otwórz drzewo ›</span></div></a>
+    <a class="ge-karta" href="drzewo-krainskich.html"><img src="{{ROOT}}img/genealogia/jelitad.png" alt="Herb Jelita" loading="lazy"><div><small>Herb Jelita</small><h3>Drzewo Kraińskich</h3><p>Zestawienie XV pokoleń z Krainki Kraińskich h. Jelita — potomkowie po mieczu i kądzieli.</p><span class="pm-link">Otwórz drzewo ›</span></div></a>
+  </div>
+</section>
 
-    // Podświetlanie aktualnej strony w menu (drawer)
-    function highlightCurrentPage() {
-        const currentPath = window.location.pathname;
-        let currentPage = currentPath.split("/").pop();
-        if (currentPage === "" || currentPage === "/") currentPage = "index.html";
-        
-        const links = document.querySelectorAll('#sidebarLinks a');
-        links.forEach(link => {
-            const linkHref = link.getAttribute('href');
-            link.classList.remove('active');
-            
-            // Pomijamy linki typu kotwica (idące np. do sekcji #kontakt)
-            if (!linkHref.startsWith('#')) {
-                // Skrypt teraz poprawnie zidentyfikuje podstronę, nawet gdy jest zagnieżdżona 
-                // i link ma format "../genealogia/genealogia.html" lub po prostu "genealogia.html"
-                if (linkHref.endsWith(currentPage) || (currentPage === "index.html" && linkHref.endsWith("index.html"))) {
-                    link.classList.add('active');
-                }
-            }
-        });
-    }
-    
-    window.addEventListener('DOMContentLoaded', highlightCurrentPage);
-</script>
+<section class="pm-sek">
+  <div class="pm-sek-g"><div><small>Rodziny spokrewnione</small><h2>Herby i pieczęcie</h2></div></div>
+  <div class="ge-karty">
+    <a class="ge-karta ge-karta-herb" href="fonton.html"><img src="{{ROOT}}img/zdjecia/fonton1.png" alt="Herb Fonton de l'Etang-la-Ville" loading="lazy"><div><small>Herb</small><h3>Fonton de l'Etang-la-Ville</h3><span class="pm-link">Zobacz ›</span></div></a>
+    <a class="ge-karta ge-karta-herb" href="pankratiew.html"><img src="{{ROOT}}img/zdjecia/1556654836.jpg" alt="Herb rodu Pankratiewów" loading="lazy"><div><small>Pieczęć i herb</small><h3>Pankratiewowie</h3><span class="pm-link">Zobacz ›</span></div></a>
+  </div>
+</section>
+</div>
