@@ -42,7 +42,41 @@
     var dopasuj = function(){ m.invalidateSize(); m.fitBounds(b); var z = m.getZoom(); m.setMinZoom(z); m.setMaxZoom(z + 3); m.setMaxBounds(b); };
     dopasuj(); window.addEventListener('resize', function(){ var z = m.getZoom(), mn = m.getMinZoom(); m.invalidateSize(); if (z <= mn + .01) dopasuj(); });
     el.addEventListener('wheel', function(e){ e.preventDefault(); }, {passive:false});
+    if (el.dataset.osoby) podpisz(m, el);
   });
+  // podpisane osoby na zdjęciu grupowym: obrysy, dymek z imieniem, wyszukiwarka
+  function podpisz(m, el){
+    var pole = document.getElementById('zdOsoba'), szuk = document.getElementById('zdSzukaj'), dl = document.getElementById('zdOsobyLista');
+    var styl0 = {stroke:false, fillOpacity:0, fillColor:'#c8a96e'};
+    var stylH = {stroke:true, color:'#c8a96e', weight:2.5, opacity:1, dashArray:'', fill:true, fillOpacity:.12};
+    var stylA = {stroke:true, color:'#e8c87a', weight:3.5, opacity:1, dashArray:'6 5', fill:true, fillOpacity:.18};
+    var akt = null, warstwy = [];
+    function wybierz(w, przybliz){
+      if (akt && akt !== w) akt.setStyle(styl0);
+      akt = w; w.setStyle(stylA); w.bringToFront();
+      pole.textContent = w.imie;
+      if (przybliz) m.flyToBounds(w.getBounds(), {padding:[60,60], maxZoom: m.getMinZoom() + 2, duration:.6});
+    }
+    fetch(el.dataset.osoby).then(function(r){ return r.json(); }).then(function(d){
+      var esc = function(t){ return String(t).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+      d.osoby.forEach(function(o){
+        var w = L.polygon(o.p.map(function(poly){ return poly.map(function(ring){ return ring.map(function(pt){ return [d.h + pt[0], pt[1]]; }); }); }), styl0).addTo(m);
+        w.imie = o.n;
+        w.bindTooltip(esc(o.n), {sticky:true, direction:'top', className:'zd-dymek-osoba', offset:[0,-8]});
+        w.on('mouseover', function(){ if (w !== akt) w.setStyle(stylH); });
+        w.on('mouseout', function(){ if (w !== akt) w.setStyle(styl0); });
+        w.on('click', function(){ wybierz(w, false); });
+        warstwy.push(w);
+      });
+      if (dl) dl.innerHTML = warstwy.map(function(w){ return w.imie; }).filter(function(v,i,a){ return a.indexOf(v) === i; }).sort(function(a,b){ return a.localeCompare(b,'pl'); }).map(function(n){ return '<option value="' + esc(n) + '"></option>'; }).join('');
+      if (szuk) szuk.addEventListener('change', function(){
+        var q = szuk.value.trim().toLowerCase(); if (!q) return;
+        var tr = warstwy.filter(function(w){ return w.imie.toLowerCase() === q; });
+        if (!tr.length) tr = warstwy.filter(function(w){ return w.imie.toLowerCase().indexOf(q) > -1; });
+        if (tr.length) { wybierz(tr[0], true); el.scrollIntoView({block:'nearest', behavior:'smooth'}); } else pole.textContent = 'nie znaleziono: ' + szuk.value;
+      });
+    }).catch(function(){ if (pole) pole.textContent = 'nie udało się wczytać podpisów'; });
+  }
   // powiększanie: fotokronika, portrety, pamiątki — każda grupa osobno
   var lb = document.getElementById('zdLb');
   if (!lb) return;
