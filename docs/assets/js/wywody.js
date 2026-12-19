@@ -132,6 +132,7 @@ function pokazTablice(i, bezAnim) {
   K.hidden = true; zaznacz(null);
   if (!bezAnim) { WYK.classList.remove('wy-zmiana'); void WYK.offsetWidth; WYK.classList.add('wy-zmiana'); }
   if (location.hash !== '#'+t.id) try { history.replaceState(null,'','#'+t.id); } catch(e) {}
+  { const sk = document.getElementById('wySkany'); if (sk) { let n = 0; sk.querySelectorAll('figure[data-tablica]').forEach(f => { const ok = f.dataset.tablica === t.id; f.hidden = !ok; if (ok) n++; }); sk.hidden = !n; } }
   requestAnimationFrame(rysujLinie);
 }
 // linie łączące parę z dzieckiem
