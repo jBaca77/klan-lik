@@ -1158,6 +1158,85 @@ a.op-tx:focus-visible{outline:3px solid #c8a96e;outline-offset:-3px}
 @media(max-width:560px){.zj-galeria{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.zj-fot figcaption{flex-direction:column;gap:0}.zj-nr{width:44px;height:44px;font-size:16px}.zj-m b{font-size:19px}.zj-w{gap:10px;padding-right:12px}.zj-jub svg{width:44px;height:44px}.zj-jub small,.zj-jt{display:none}}
 @media(prefers-reduced-motion:reduce){.zj-w,.zj-pin,.zj-fot img{transition:none}}
 
+/* ---- Podstrona zjazdu (zd-) ---- */
+.zd-pasek-r{position:sticky;top:8px;z-index:20;margin:-34px auto 0;display:flex;align-items:center;gap:4px;padding:6px;border-radius:999px;background:#fff;box-shadow:0 16px 40px rgba(30,26,20,.16)}
+.zd-pasek{flex:1;min-width:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;scroll-behavior:auto;overscroll-behavior-x:contain;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 24px),transparent 100%)}
+.zd-pasek.zd-ciag{cursor:grabbing}.zd-pasek.zd-ciag a{pointer-events:none}
+.zd-pasek-s{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid #e8ddd0;background:#fff;color:#2c3e2d;font:400 28px/1 "Cormorant Garamond",serif;cursor:pointer;opacity:.35;transition:opacity .2s,background .2s}
+.zd-moze-l .zd-pasek-l,.zd-moze-p .zd-pasek-p{opacity:1}
+.zd-pasek-s:hover{background:#c8a96e;border-color:#c8a96e;color:#1e1a14}
+.zd-pasek-s:focus-visible{outline:2px solid #c8a96e;outline-offset:2px}
+.zd-pasek::-webkit-scrollbar{display:none}
+.zd-pasek a{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:58px;height:50px;padding:0 10px;border-radius:999px;color:#1e1a14;text-decoration:none;line-height:1.1}
+.zd-pasek b{font:500 17px/1 "Cormorant Garamond",serif}
+.zd-pasek small{font-size:11px;color:#7a6548}
+.zd-pasek a:hover{background:#f1eadb}
+.zd-pasek a[aria-current=page]{background:#2c3e2d;color:#f8f4ee}.zd-pasek a[aria-current=page] small{color:#c8a96e}
+.zd-info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;padding:12px;border-radius:34px;background:#fff;border:1px solid rgba(155,125,74,.16);box-shadow:0 18px 50px rgba(30,26,20,.07)}
+.zd-fakty{padding:22px 20px 16px 22px}
+.zd-fakty>small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9b7d4a}
+.zd-jub{display:inline-block;margin-left:10px;padding:3px 12px;border-radius:999px;background:#fbf3df;border:1px solid #c8a96e;font-size:12px;color:#9b7d4a;vertical-align:1px}
+.zd-fakty dl{margin:14px 0 0}
+.zd-fakty dl>div{padding:14px 0;border-bottom:1px solid #f1eadb}
+.zd-fakty dl>div:last-child{border-bottom:0}
+.zd-fakty dt{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#7a6548;margin-bottom:3px}
+.zd-fakty dd{margin:0;font:500 21px/1.35 "Cormorant Garamond",serif;color:#1e1a14}
+.zd-mapa-r{border-radius:24px;overflow:hidden;min-height:340px}
+.zd-mapa{height:100%;min-height:340px;background:#e8e2d6;z-index:0}
+.zd-mapa .leaflet-tile-pane{filter:saturate(.55) sepia(.12) brightness(1.02)}
+.zd-grupa{margin:28px 0 0;padding:12px;border-radius:34px;background:#fff;border:1px solid rgba(155,125,74,.16)}
+.zd-grupa a{display:block;border-radius:24px;overflow:hidden}
+.zd-grupa img{display:block;width:100%;height:auto;transition:transform .4s}
+.zd-grupa a:hover img{transform:scale(1.02)}
+.zd-grupa figcaption{padding:12px 10px 4px;text-align:center;font-size:14px;color:#7a6548}
+.zd-wsp-siatka{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.zd-wsp{position:relative;margin:0;padding:30px 30px 24px 52px;border-radius:30px;background:#fff;border:1px solid rgba(155,125,74,.16);font:italic 400 20px/1.55 "Cormorant Garamond",serif;color:#3d3628}
+.zd-wsp::before{content:"\201E";position:absolute;left:16px;top:-14px;font:400 64px/1 "Cormorant Garamond",serif;color:#c8a96e;opacity:.55}
+.zd-wsp p{margin:0}
+.zd-wsp footer{margin-top:14px;font:500 12px/1.4 Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9b7d4a}
+.zd-rozwin{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 20px 0 22px;border-radius:999px;border:1px solid #2c3e2d;background:#2c3e2d;color:#f8f4ee;font:inherit;font-size:15px;cursor:pointer;transition:background .2s,color .2s}
+.zd-rozwin b{font-weight:400;font-size:20px;line-height:1;transform:translateY(-3px);transition:transform .25s}
+.zd-rozwin[aria-expanded=true]{background:#fff;color:#2c3e2d}
+.zd-rozwin[aria-expanded=true] b{transform:translateY(3px) rotate(180deg)}
+.zd-rozwin:hover{background:#c8a96e;border-color:#c8a96e;color:#1e1a14}
+.zd-rozwin:focus-visible{outline:2px solid #c8a96e;outline-offset:3px}
+.zd-galeria[hidden]{display:none}
+.zd-galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.zd-kafel{padding:0;border:0;aspect-ratio:1;border-radius:20px;overflow:hidden;background:#ede8df;cursor:zoom-in}
+.zd-kafel img{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.15);transition:transform .35s,filter .35s}
+.zd-kafel:hover img,.zd-kafel:focus-visible img{transform:scale(1.07);filter:none}
+.zd-kafel:focus-visible{outline:3px solid #c8a96e;outline-offset:2px}
+.zd-portret{position:relative}
+.zd-portret span{position:absolute;left:0;right:0;bottom:0;padding:16px 6px 6px;background:linear-gradient(transparent,rgba(30,26,20,.78));color:#fff;font-size:12px;line-height:1.25;text-align:center}
+.zd-pamiatki{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:start}
+.zd-pamiatki figure{margin:0;padding:10px 10px 12px;border-radius:26px;background:#fff;border:1px solid rgba(155,125,74,.16)}
+.zd-pamiatki figure a{display:block;border-radius:18px;overflow:hidden;background:#f6f1e8}
+.zd-pamiatki img{display:block;width:100%;height:auto}
+.zd-pamiatki figcaption{padding:10px 6px 0;font-size:13.5px;color:#7a6548;text-align:center}
+.zd-pam-1{grid-template-columns:minmax(0,560px);justify-content:center}
+.zd-pam-pod{margin:14px 0 0;text-align:center;font:italic 400 19px/1.4 "Cormorant Garamond",serif;color:#7a6548}
+.zd-ucz-k{padding:26px 30px;border-radius:30px;background:#fff;border:1px solid rgba(155,125,74,.16)}
+.zd-ucz-k>p{margin:0 0 14px;color:#7a6548}
+.zd-ucz{columns:3 200px;column-gap:28px;margin:0;padding-left:18px;font-size:15px;line-height:1.7}
+.zd-ucz li{break-inside:avoid}.zd-ucz span{color:#9b7d4a;font-size:13px}
+.zd-film{padding:26px 30px;border-radius:30px;background:#2c3e2d;color:#f8f4ee;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.zd-film p{margin:0;font:400 20px/1.45 "Cormorant Garamond",serif}
+.zd-film>div{display:flex;flex-wrap:wrap;gap:10px}
+.zd-film .mj-btn{background:#c8a96e;border-color:#c8a96e;color:#1e1a14}
+.zd-film .mj-btn:hover{background:#f8f4ee;border-color:#f8f4ee}
+.zd-lb{max-width:none;max-height:none;width:100vw;height:100vh;margin:0;padding:20px;border:0;background:rgba(15,13,10,.96);color:#f8f4ee;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.zd-lb[open]{display:flex}
+.zd-lb::backdrop{background:rgba(15,13,10,.6)}
+.zd-lb img{max-width:min(100%,1200px);max-height:calc(100vh - 140px);object-fit:contain;border-radius:16px;background:#fff;padding:6px;cursor:pointer}
+.zd-lb-st{display:flex;align-items:center;gap:26px;font-size:13px;letter-spacing:.16em;color:#c8a96e}
+.zd-lb button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(200,169,110,.4);background:none;color:#c8a96e;font:400 30px/1 "Cormorant Garamond",serif;cursor:pointer}
+.zd-lb button:hover{background:#c8a96e;color:#1e1a14}
+.zd-lb-x{position:absolute;top:16px;right:16px}
+.zd{padding-bottom:10px}
+@media(max-width:860px){.zd-info{grid-template-columns:1fr}.zd-wsp-siatka{grid-template-columns:1fr}.zd-mapa-r,.zd-mapa{min-height:280px}}
+@media(max-width:560px){.zd-pasek-r{border-radius:24px;margin:-34px 0 0}.zd-pasek-s{width:34px;height:34px;font-size:24px}.zd-fakty{padding:16px 10px 6px}.zd-fakty dd{font-size:19px}.zd-galeria{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.zd-kafel{border-radius:12px}.zd-wsp{padding:26px 20px 20px 42px;font-size:18.5px}}
+@media(prefers-reduced-motion:reduce){.zd-kafel img,.zd-grupa img{transition:none}}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}

@@ -1,209 +1,38 @@
 <!--strona
 {
  "tytul": "XX Zjazd: Boszkowo",
- "opis": "",
+ "opis": "XX Zjazd Rodzinny klanu Ładomirskich i Kraińskich — Boszkowo 2017: miejsce, organizatorzy, wspomnienia uczestników i fotokronika.",
  "zrodlo": "zjazdy/zjazd20.html",
+ "uklad": "tresc",
  "head": [
   "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
   "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
  ],
+ "skrypty": [
+  "assets/js/mapa-punkty.js",
+  "assets/js/zjazd.js"
+ ],
  "hero": {
   "tytul_html": "XX Zjazd: Boszkowo",
-  "znak": "Archiwum Rodzinne • 2017"
- },
- "ujednolicona": true,
- "skrypty": [
-  "assets/js/mapa-punkty.js"
- ]
+  "znak": "XX Zjazd Rodzinny · 2017",
+  "podtytul": "22-24 września 2017"
+ }
 }
 -->
-<style>
-.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--sepia:#7a6548;--gold:#9b7d4a;--gold-light:#c8a96e;--line:rgba(122, 101, 72, 0.2)}
-.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
-.legacy{font-family:"Jost", sans-serif;color:var(--ink);line-height:1.8}
-.legacy nav{background-color:var(--ink);padding:16px 24px;position:sticky;top:0;z-index:1000}
-.legacy .nav-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
-.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.2rem;letter-spacing:2px}
-.legacy .back-link{color:var(--cream);text-decoration:none;font-size:0.8rem;text-transform:uppercase;letter-spacing:1px}
-.legacy .article-header{max-width:900px;margin:60px auto 40px;padding:0 24px;text-align:center}
-.legacy .meta-top{font-size:0.8rem;text-transform:uppercase;letter-spacing:3px;color:var(--sepia);margin-bottom:15px;display:block}
-.legacy h1{font-family:"Cormorant Garamond", serif;font-size:clamp(2.2rem, 5vw, 3.5rem);font-weight:400;line-height:1.2;margin-bottom:10px}
-.legacy .info-panel{max-width:850px;margin:0 auto 50px;padding:30px;background:var(--parchment);border-radius:20px;display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:20px}
-.legacy .info-item{font-size:0.9rem}
-.legacy .info-item strong{display:block;text-transform:uppercase;letter-spacing:1px;color:var(--sepia);font-size:0.75rem}
-.legacy .hero-container{max-width:1100px;margin:0 auto 60px;padding:0 24px}
-.legacy .main-img{width:100%;height:auto;border:1px solid rgba(232,221,208,.55);padding:10px;background:white;box-shadow:0 10px 30px rgba(0,0,0,0.05);border-radius:16px}
-.legacy .memories-section{max-width:800px;margin:60px auto;padding:0 24px}
-.legacy .section-title{font-family:"Cormorant Garamond", serif;font-size:2.2rem;text-align:center;margin-bottom:40px}
-.legacy .memory-card{border-left:3px solid var(--gold);padding:10px 0 10px 30px;margin-bottom:50px;font-style:italic;position:relative}
-.legacy .memory-card::before{content:"“";font-family:"Cormorant Garamond", serif;font-size:5rem;color:var(--gold-light);position:absolute;left:-15px;top:-30px;opacity:0.25}
-.legacy .memory-author{display:block;margin-top:15px;font-style:normal;font-weight:500;text-transform:uppercase;font-size:0.75rem;letter-spacing:1px;color:var(--sepia)}
-.legacy .gallery-wrapper{max-width:1200px;margin:0 auto;padding:0 20px 60px}
-.legacy .simple-gallery{display:grid;grid-template-columns:repeat(auto-fill, minmax(180px, 1fr));grid-auto-rows:180px;gap:12px}
-.legacy .gallery-item{overflow:hidden;cursor:pointer;border-radius:20px;background:var(--ink);border:1px solid var(--line)}
-.legacy .gallery-item img{width:100%;height:100%;object-fit:cover;transition:all 0.5s ease;opacity:0.8;filter:grayscale(30%);border-radius:16px}
-.legacy .gallery-item:hover img{opacity:1;filter:none;transform:scale(1.08)}
-.legacy .zjazdy-pagination{max-width:800px;margin:0 auto 80px;padding:40px 24px;border-top:1px solid var(--line);display:flex;justify-content:center;gap:20px;flex-wrap:wrap;border-radius:999px}
-.legacy .pagination-btn{text-decoration:none;color:var(--sepia);font-size:0.75rem;text-transform:uppercase;letter-spacing:2px;padding:12px 24px;border:1px solid var(--line);transition:0.3s;background:transparent;border-radius:999px}
-.legacy .pagination-btn:hover{border-color:var(--gold);color:var(--gold);background:var(--parchment);border-radius:999px}
-.legacy #lightbox{display:none;position:fixed;z-index:2000;top:0;left:0;width:100%;height:100%;background:rgba(15, 13, 10, 0.98);justify-content:center;align-items:center;user-select:none;padding:20px}
-.legacy .lb-container{display:flex;flex-direction:column;align-items:center;max-width:95%;max-height:95%;position:relative}
-.legacy .lb-close{margin-bottom:15px;color:var(--parchment);font-size:0.9rem;text-transform:uppercase;letter-spacing:3px;cursor:pointer;transition:0.3s;padding:5px 10px;border-radius:999px}
-.legacy #lb-img{max-width:100%;max-height:70vh;border:1px solid rgba(232,221,208,.55);padding:8px;background:white;box-shadow:0 0 40px rgba(0,0,0,0.5);object-fit:contain;border-radius:16px}
-.legacy .lb-controls{margin-top:20px;display:flex;align-items:center;gap:40px}
-.legacy .lb-arrow{background:none;border:none;color:var(--gold-light);font-size:3rem;cursor:pointer;transition:0.3s;font-family:"Cormorant Garamond", serif;line-height:1;border-radius:999px}
-.legacy .lb-counter{color:var(--gold-light);font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;font-family:"Jost", sans-serif}
-.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:60px 24px;font-size:0.8rem;letter-spacing:2px}
-@media (max-width: 600px) {.legacy .simple-gallery{grid-template-columns:repeat(4, 1fr);grid-auto-rows:140px;gap:2px}
-.legacy .lb-controls{gap:60px}
-.legacy .lb-arrow{font-size:3.5rem}
-.legacy .article-header{margin:40px auto 30px}}
-</style>
-<article>
+<div class="pm-strona zd">
+<div class="zd-pasek-r"><button type="button" class="zd-pasek-s zd-pasek-l" aria-label="Przewiń do wcześniejszych zjazdów">‹</button><nav class="zd-pasek" aria-label="Zjazdy rodzinne"><a href="zjazd1.html"><b>I</b><small>1975</small></a><a href="zjazd2.html"><b>II</b><small>1980</small></a><a href="zjazd3.html"><b>III</b><small>1983</small></a><a href="zjazd4.html"><b>IV</b><small>1985</small></a><a href="zjazd5.html"><b>V</b><small>1987</small></a><a href="zjazd6.html"><b>VI</b><small>1989</small></a><a href="zjazd7.html"><b>VII</b><small>1991</small></a><a href="zjazd8.html"><b>VIII</b><small>1993</small></a><a href="zjazd9.html"><b>IX</b><small>1995</small></a><a href="zjazd10.html"><b>X</b><small>1997</small></a><a href="zjazd11.html"><b>XI</b><small>1999</small></a><a href="zjazd12.html"><b>XII</b><small>2001</small></a><a href="zjazd13.html"><b>XIII</b><small>2003</small></a><a href="zjazd14.html"><b>XIV</b><small>2005</small></a><a href="zjazd15.html"><b>XV</b><small>2007</small></a><a href="zjazd16.html"><b>XVI</b><small>2009</small></a><a href="zjazd17.html"><b>XVII</b><small>2011</small></a><a href="zjazd18.html"><b>XVIII</b><small>2013</small></a><a href="zjazd19.html"><b>XIX</b><small>2015</small></a><a href="zjazd20.html" aria-current="page"><b>XX</b><small>2017</small></a><a href="zjazd21.html"><b>XXI</b><small>2019</small></a><a href="zjazd22.html"><b>XXII</b><small>2022</small></a><a href="zjazd23.html"><b>XXIII</b><small>2024</small></a><a href="zjazd24.html"><b>XXIV</b><small>2026</small></a></nav><button type="button" class="zd-pasek-s zd-pasek-p" aria-label="Przewiń do późniejszych zjazdów">›</button></div>
+<nav class="mj-nav" aria-label="Nawigacja po zjazdach" style="margin:22px 0"><a class="mj-btn" href="zjazdy.html">‹ Wstecz do Kroniki Zjazdów</a><a class="mj-btn" href="zjazd21.html">XXI Zjazd · Międzybrodzie Żywieckie 2019 ›</a></nav>
 
-<div class="info-panel">
-<div class="info-item"><strong>Data zjazdu</strong> 22-24 września 2017</div>
-<div class="info-item"><strong>Miejsce</strong> Ośrodek Wypoczynkowy SADYBA I<br/>Boszkowo, ul. Starkowska 26</div>
-<div class="info-item"><strong>Organizatorzy</strong> Maria i Marek Szczepaniakowie</div>
-<div class="info-item"><strong>Uczestnicy</strong> ok. 235 osób</div>
-</div>
-<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce XX Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Boszkowo&quot;, &quot;lat&quot;: 51.9603, &quot;lng&quot;: 16.332}]" data-zoom="5"></div></div>
-<div class="hero-container">
-<img alt="Uczestnicy XX Zjazdu w Boszkowie" class="main-img" loading="lazy" src="../img/zjazdy/zjazdxx/foto_zjazdxx_00.jpg"/>
-</div>
-<section class="memories-section">
-<h2 class="section-title">Zachowane w pamięci</h2>
-<div class="memory-card">
-<p>Lubię się witać z wszystkimi kuzynami. Super było grać w rzut ringo, a nasza drużyna nazywała się PARLILA.<br/>
+<section class="zd-info"><div class="zd-fakty"><small>XX Zjazd Rodzinny · organizacja: Ładomirscy</small><dl><div><dt>Data zjazdu</dt><dd>22-24 września 2017</dd></div><div><dt>Miejsce</dt><dd>Ośrodek Wypoczynkowy SADYBA I<br/>Boszkowo, ul. Starkowska 26</dd></div><div><dt>Organizatorzy</dt><dd>Maria i Marek Szczepaniakowie</dd></div><div><dt>Uczestnicy</dt><dd>ok. 235 osób</dd></div></dl></div><div class="zd-mapa-r"><div class="zd-mapa mapa-punkty" role="region" aria-label="Miejsce zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Boszkowo&quot;, &quot;lat&quot;: 51.9603, &quot;lng&quot;: 16.332}]"></div></div></section>
+<figure class="zd-grupa"><a href="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_00.jpg" target="_blank" rel="noopener"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_00.jpg" alt="Zdjęcie grupowe uczestników XX Zjazdu" loading="lazy"></a><figcaption>Uczestnicy XX Zjazdu · Boszkowo 2017</figcaption></figure>
+<section class="pm-sek"><div class="pm-sek-g"><div><small>Pamięć uczestników</small><h2>Wspomnienia i historie</h2></div></div><div class="zd-wsp-siatka"><blockquote class="zd-wsp"><p>Lubię się witać z wszystkimi kuzynami. Super było grać w rzut ringo, a nasza drużyna nazywała się PARLILA.<br/>
 <img alt="Rysunek: ringo" loading="lazy" src="../img/zjazdy/zjazdxx/ringo.png" style="max-width:260px;height:auto;margin:10px 0;display:block"/>
-            P - Piotr Ładomirski,<br/>A - Asiri Gandini,<br/>R - Rembrand Vonk,<br/>L - Łucja Hilarowicz,<br/>I - Ida Pestka,<br/>L - Leon Pestka,<br/>A - Alessandro Gandini</p>
-<span class="memory-author">— A. G. (23.09.2017)</span>
+            P - Piotr Ładomirski,<br/>A - Asiri Gandini,<br/>R - Rembrand Vonk,<br/>L - Łucja Hilarowicz,<br/>I - Ida Pestka,<br/>L - Leon Pestka,<br/>A - Alessandro Gandini</p><footer>— A. G. (23.09.2017)</footer></blockquote><blockquote class="zd-wsp"><p>Cudowna jest niezłomność w kontynuowaniu tradycji zjazdów – widzę nastolatki – a po paru latach to szczęśliwe mamusie i tatusiowie ze swoimi pociechami i tak bez końca.<br/>
+            I wszyscy tacy kochani i rodzinni!</p><footer>— T. Ż. (23.09.2017)</footer></blockquote><blockquote class="zd-wsp"><p>Byłam nieomal na wszystkich Zjazdach Rodzinnych. Cieszę się, że mam taką miłą i liczną rodzinę.<br/>
+            Trzymajcie się, całuję Was, do natępnego Spotkania, Wrzesień 19.</p><footer>— M. Ł-P. (23.09.2017)</footer></blockquote><blockquote class="zd-wsp"><p>Ciocia Maria Piller kazała nam napisać, że jest super. No i jest. Wiadomka, u Szczepaniaków zawsze dobrze.</p><footer>— G. i A. B. (23.09.2017)</footer></blockquote><blockquote class="zd-wsp"><p>Jestem na zjeździe po raz trzeci i za każdym razem zabieram ze sobą jak najprzyjemniejsze wrażenia i wspomnienia.</p><footer>— M. W. (23.09.2017)</footer></blockquote><blockquote class="zd-wsp"><p>Po raz pierwszy pojechałam na Zjazd Rodzinny w 1985r. Moi Rodzice Zofia i Stanisław Kraińscy zaproponowali nam wyjazd do Trzebieszowic. Mój mąż Paweł i ja z wielką przyjemnością poznawaliśmy kuzynów, o których słyszeliśmy jedynie różne opowieści, ale nigdy Ich nie spotkaliśmy. Dominowali wśród nich rówieśnicy naszych Rodziców! Niestety dziś pokolenie to jest bardzo nieliczne, wielu z nich odeszło na zawsze. Tym bardziej cieszymy się, ze mogliśmy Ich poznać. Wspomnienia pozostaną na zawsze.<br/>
+            Zjazd w Boszkowie, w uroczym zakątku Polski, pokazał jak bardzo wszystko się zmienia. W tegorocznym Zjeździe uczestniczyło mnóstwo młodych kuzynów ze swoimi rodzinami. Miło było patrzeć jak próbują ze sobą nawiązują kontakt ledwo drepczące maluszki, a starsze dzieci świetnie się integrują. Miejmy nadzieję, że za dwadzieścia lat już jako dorośli będą wspominać te pierwsze spotkania na Jubileuszowym Zjeździe w 2017r.</p><footer>— T. K-W. (27.09.2017)</footer></blockquote></div></section>
+<section class="pm-sek zd-foto"><div class="pm-sek-g"><div><small>19 zdjęć</small><h2>Fotokronika</h2></div><button type="button" class="zd-rozwin" aria-expanded="false" aria-controls="zdGaleria"><span class="zd-rozwin-t">Pokaż zdjęcia</span><b aria-hidden="true">⌄</b></button></div><div class="zd-galeria" id="zdGaleria" hidden><button type="button" class="zd-kafel" data-i="0" aria-label="Zdjęcie 1 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_01.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="1" aria-label="Zdjęcie 2 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_02.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="2" aria-label="Zdjęcie 3 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_03.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="3" aria-label="Zdjęcie 4 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_04.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="4" aria-label="Zdjęcie 5 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_05.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="5" aria-label="Zdjęcie 6 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_06.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="6" aria-label="Zdjęcie 7 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_07.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="7" aria-label="Zdjęcie 8 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_08.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="8" aria-label="Zdjęcie 9 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_09.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="9" aria-label="Zdjęcie 10 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_10.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="10" aria-label="Zdjęcie 11 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_11.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="11" aria-label="Zdjęcie 12 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_12.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="12" aria-label="Zdjęcie 13 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_13.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="13" aria-label="Zdjęcie 14 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_14.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="14" aria-label="Zdjęcie 15 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_15.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="15" aria-label="Zdjęcie 16 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_16.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="16" aria-label="Zdjęcie 17 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_17.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="17" aria-label="Zdjęcie 18 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_18.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="18" aria-label="Zdjęcie 19 z 19"><img src="{{ROOT}}img/zjazdy/zjazdxx/foto_zjazdxx_19.jpg" alt="" loading="lazy"></button></div></section>
+<dialog class="zd-lb" id="zdLb" aria-label="Powiększone zdjęcie"><button type="button" class="zd-lb-x" aria-label="Zamknij">×</button><img alt="" id="zdLbImg"><div class="zd-lb-st"><button type="button" class="zd-lb-p" aria-label="Poprzednie zdjęcie">‹</button><span id="zdLbNr"></span><button type="button" class="zd-lb-n" aria-label="Następne zdjęcie">›</button></div></dialog>
+<nav class="mj-nav" aria-label="Nawigacja po zjazdach"><a class="mj-btn" href="zjazd19.html">‹ XIX Zjazd · Krynica Morska 2015</a><a class="mj-btn" href="zjazd21.html">XXI Zjazd · Międzybrodzie Żywieckie 2019 ›</a></nav>
+
 </div>
-<div class="memory-card">
-<p>Cudowna jest niezłomność w kontynuowaniu tradycji zjazdów – widzę nastolatki – a po paru latach to szczęśliwe mamusie i tatusiowie ze swoimi pociechami i tak bez końca.<br/>
-            I wszyscy tacy kochani i rodzinni!</p>
-<span class="memory-author">— T. Ż. (23.09.2017)</span>
-</div>
-<div class="memory-card">
-<p>Byłam nieomal na wszystkich Zjazdach Rodzinnych. Cieszę się, że mam taką miłą i liczną rodzinę.<br/>
-            Trzymajcie się, całuję Was, do natępnego Spotkania, Wrzesień 19.</p>
-<span class="memory-author">— M. Ł-P. (23.09.2017)</span>
-</div>
-<div class="memory-card">
-<p>Ciocia Maria Piller kazała nam napisać, że jest super. No i jest. Wiadomka, u Szczepaniaków zawsze dobrze.</p>
-<span class="memory-author">— G. i A. B. (23.09.2017)</span>
-</div>
-<div class="memory-card">
-<p>Jestem na zjeździe po raz trzeci i za każdym razem zabieram ze sobą jak najprzyjemniejsze wrażenia i wspomnienia.</p>
-<span class="memory-author">— M. W. (23.09.2017)</span>
-</div>
-<div class="memory-card">
-<p>Po raz pierwszy pojechałam na Zjazd Rodzinny w 1985r. Moi Rodzice Zofia i Stanisław Kraińscy zaproponowali nam wyjazd do Trzebieszowic. Mój mąż Paweł i ja z wielką przyjemnością poznawaliśmy kuzynów, o których słyszeliśmy jedynie różne opowieści, ale nigdy Ich nie spotkaliśmy. Dominowali wśród nich rówieśnicy naszych Rodziców! Niestety dziś pokolenie to jest bardzo nieliczne, wielu z nich odeszło na zawsze. Tym bardziej cieszymy się, ze mogliśmy Ich poznać. Wspomnienia pozostaną na zawsze.<br/>
-            Zjazd w Boszkowie, w uroczym zakątku Polski, pokazał jak bardzo wszystko się zmienia. W tegorocznym Zjeździe uczestniczyło mnóstwo młodych kuzynów ze swoimi rodzinami. Miło było patrzeć jak próbują ze sobą nawiązują kontakt ledwo drepczące maluszki, a starsze dzieci świetnie się integrują. Miejmy nadzieję, że za dwadzieścia lat już jako dorośli będą wspominać te pierwsze spotkania na Jubileuszowym Zjeździe w 2017r.</p>
-<span class="memory-author">— T. K-W. (27.09.2017)</span>
-</div>
-</section>
-<div class="gallery-wrapper">
-<h2 class="section-title">Galeria</h2>
-<div class="simple-gallery" id="gallery-container"></div>
-</div>
-<div class="zjazdy-pagination">
-<a class="pagination-btn" href="zjazd19.html">← Poprzedni Zjazd</a>
-<a class="pagination-btn" href="zjazdy.html">Wróć do listy</a>
-<a class="pagination-btn" href="zjazd21.html">Następny Zjazd →</a>
-</div>
-</article>
-<div id="lightbox" onclick="closeLightbox(event)">
-<div class="lb-container" onclick="event.stopPropagation()">
-<span class="lb-close" onclick="closeLightbox(event)">Zamknij (X)</span>
-<img alt="Powiększenie" id="lb-img" loading="lazy" onclick="changePhoto(1)" src=""/>
-<div class="lb-controls">
-<button class="lb-arrow" onclick="changePhoto(-1)">❮</button>
-<div class="lb-counter" id="lb-counter"></div>
-<button class="lb-arrow" onclick="changePhoto(1)">❯</button>
-</div>
-</div>
-</div>
-<script>
-    const zjazd_folder = 'zjazdxx';
-    const liczba_zdjec = 19; 
-    let currentIdx = 1;
-
-    const container = document.getElementById('gallery-container');
-    const lightbox = document.getElementById('lightbox');
-    const lbImg = document.getElementById('lb-img');
-    const lbCounter = document.getElementById('lb-counter');
-
-    // 1. Generowanie galerii
-    for (let i = 1; i <= liczba_zdjec; i++) {
-        const nr = i.toString().padStart(2, '0');
-        const path = `../img/zjazdy/${zjazd_folder}/foto_${zjazd_folder}_${nr}.jpg`;
-        const div = document.createElement('div');
-        div.className = 'gallery-item';
-        const img = document.createElement('img');
-        img.src = path;
-        img.loading = "lazy";
-        img.onerror = function() { this.parentElement.style.display = 'none'; };
-        div.onclick = () => openLightbox(i);
-        div.appendChild(img);
-        container.appendChild(div);
-    }
-
-    // 2. Obsługa Lightboxa
-    function openLightbox(index) {
-        currentIdx = index;
-        updateLB();
-        lightbox.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    function closeLightbox(e) {
-        lightbox.style.display = 'none';
-        document.body.style.overflow = 'auto';
-    }
-
-    function changePhoto(dir) {
-        currentIdx += dir;
-        if (currentIdx > liczba_zdjec) currentIdx = 1;
-        if (currentIdx < 1) currentIdx = liczba_zdjec;
-        updateLB();
-    }
-
-    function updateLB() {
-        const nr = currentIdx.toString().padStart(2, '0');
-        lbImg.src = `../img/zjazdy/${zjazd_folder}/foto_${zjazd_folder}_${nr}.jpg`;
-        lbCounter.innerText = `${currentIdx} / ${liczba_zdjec}`;
-    }
-
-    // 3. Obsługa klawiatury
-    document.addEventListener('keydown', (e) => {
-        if (lightbox.style.display === 'flex') {
-            if (e.key === "ArrowRight") changePhoto(1);
-            if (e.key === "ArrowLeft") changePhoto(-1);
-            if (e.key === "Escape") closeLightbox();
-        }
-    });
-
-    // 4. OBSŁUGA GESTÓW (Multi-Touch)
-    let touchStartX = 0;
-    let isMultiTouch = false;
-
-    lightbox.addEventListener('touchstart', e => {
-        if (e.touches.length > 1) {
-            isMultiTouch = true;
-        } else {
-            isMultiTouch = false;
-            touchStartX = e.changedTouches[0].screenX;
-        }
-    }, {passive: true});
-
-    lightbox.addEventListener('touchend', e => {
-        if (isMultiTouch) return;
-
-        let touchEndX = e.changedTouches[0].screenX;
-        const threshold = 70;
-
-        if (touchEndX < touchStartX - threshold) changePhoto(1);
-        if (touchEndX > touchStartX + threshold) changePhoto(-1);
-    }, {passive: true});
-</script>

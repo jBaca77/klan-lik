@@ -1,174 +1,33 @@
 <!--strona
 {
  "tytul": "XXIII Zjazd: Borowice",
- "opis": "",
+ "opis": "XXIII Zjazd Rodzinny klanu Ładomirskich i Kraińskich — Borowice 2024: miejsce, organizatorzy, wspomnienia uczestników i fotokronika.",
  "zrodlo": "zjazdy/zjazd23.html",
+ "uklad": "tresc",
  "head": [
   "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
   "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
  ],
+ "skrypty": [
+  "assets/js/mapa-punkty.js",
+  "assets/js/zjazd.js"
+ ],
  "hero": {
   "tytul_html": "XXIII Zjazd: Borowice",
-  "znak": "Archiwum Rodzinne • 2024"
- },
- "ujednolicona": true,
- "skrypty": [
-  "assets/js/mapa-punkty.js"
- ]
+  "znak": "XXIII Zjazd Rodzinny · 2024",
+  "podtytul": "30 sierpnia - 01 września 2024"
+ }
 }
 -->
-<style>
-.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--sepia:#7a6548;--gold:#9b7d4a;--gold-light:#c8a96e;--line:rgba(122, 101, 72, 0.2)}
-.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
-.legacy{font-family:"Jost", sans-serif;color:var(--ink);line-height:1.8}
-.legacy nav{background-color:var(--ink);padding:16px 24px;position:sticky;top:0;z-index:1000}
-.legacy .nav-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
-.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.2rem;letter-spacing:2px}
-.legacy .back-link{color:var(--cream);text-decoration:none;font-size:0.8rem;text-transform:uppercase;letter-spacing:1px}
-.legacy .article-header{max-width:900px;margin:60px auto 40px;padding:0 24px;text-align:center}
-.legacy .meta-top{font-size:0.8rem;text-transform:uppercase;letter-spacing:3px;color:var(--sepia);margin-bottom:15px;display:block}
-.legacy h1{font-family:"Cormorant Garamond", serif;font-size:clamp(2.2rem, 5vw, 3.5rem);font-weight:400;line-height:1.2;margin-bottom:10px}
-.legacy .info-panel{max-width:850px;margin:0 auto 50px;padding:30px;background:var(--parchment);border-radius:20px;display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:20px}
-.legacy .info-item{font-size:0.9rem}
-.legacy .info-item strong{display:block;text-transform:uppercase;letter-spacing:1px;color:var(--sepia);font-size:0.75rem}
-.legacy .hero-container{max-width:1100px;margin:0 auto 60px;padding:0 24px}
-.legacy .main-img{width:100%;height:auto;border:1px solid rgba(232,221,208,.55);padding:10px;background:white;box-shadow:0 10px 30px rgba(0,0,0,0.05);border-radius:16px}
-.legacy .memories-section{max-width:800px;margin:60px auto;padding:0 24px}
-.legacy .section-title{font-family:"Cormorant Garamond", serif;font-size:2.2rem;text-align:center;margin-bottom:40px}
-.legacy .memory-card{border-left:3px solid var(--gold);padding:10px 0 10px 30px;margin-bottom:50px;font-style:italic;position:relative}
-.legacy .memory-card::before{content:"“";font-family:"Cormorant Garamond", serif;font-size:5rem;color:var(--gold-light);position:absolute;left:-15px;top:-30px;opacity:0.25}
-.legacy .memory-author{display:block;margin-top:15px;font-style:normal;font-weight:500;text-transform:uppercase;font-size:0.75rem;letter-spacing:1px;color:var(--sepia)}
-.legacy .gallery-wrapper{max-width:1200px;margin:0 auto;padding:0 20px 60px}
-.legacy .simple-gallery{display:grid;grid-template-columns:repeat(auto-fill, minmax(180px, 1fr));grid-auto-rows:180px;gap:8px}
-.legacy .gallery-item{overflow:hidden;cursor:pointer;border-radius:20px;background:var(--ink);border:1px solid var(--line)}
-.legacy .gallery-item img{width:100%;height:100%;object-fit:cover;transition:all 0.5s ease;opacity:0.85;filter:grayscale(20%);border-radius:16px}
-.legacy .gallery-item:hover img{opacity:1;filter:none;transform:scale(1.08)}
-.legacy .zjazdy-pagination{max-width:800px;margin:40px auto 80px;padding:30px 20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;border-radius:999px}
-.legacy .pagination-btn{flex:1 1 calc(50% - 6px);text-decoration:none;color:var(--sepia);font-size:0.75rem;text-transform:uppercase;letter-spacing:1px;padding:16px 10px;border:1px solid var(--line);transition:0.3s;background:var(--parchment);text-align:center;display:flex;align-items:center;justify-content:center;border-radius:999px}
-.legacy .pagination-btn.full-width{flex:1 1 100%;background:transparent;border-style:dashed;border-radius:999px}
-.legacy .pagination-btn:hover{border-color:var(--gold);color:var(--gold);background:white;border-radius:999px}
-@media (max-width: 600px) {.legacy .pagination-btn{padding:20px 10px;font-size:0.7rem;border-radius:999px}}
-.legacy #lightbox{display:none;position:fixed;z-index:2000;top:0;left:0;width:100%;height:100%;background:rgba(15, 13, 10, 0.98);justify-content:center;align-items:center;user-select:none;padding:15px}
-.legacy .lb-container{display:flex;flex-direction:column;align-items:center;max-width:100%;max-height:100%;position:relative}
-.legacy .lb-close{margin-bottom:12px;color:var(--parchment);font-size:0.85rem;text-transform:uppercase;letter-spacing:3px;cursor:pointer;transition:0.3s;opacity:0.7}
-.legacy #lb-img{max-width:100%;max-height:70vh;border:1px solid rgba(232,221,208,.55);padding:6px;background:white;box-shadow:0 0 40px rgba(0,0,0,0.5);object-fit:contain;border-radius:16px}
-.legacy .lb-controls{margin-top:15px;display:flex;align-items:center;gap:40px}
-.legacy .lb-arrow{background:none;border:none;color:var(--gold-light);font-size:3rem;cursor:pointer;transition:0.3s;font-family:"Cormorant Garamond", serif;border-radius:999px}
-.legacy .lb-counter{color:var(--gold-light);font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;font-family:"Jost", sans-serif}
-.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:60px 24px;font-size:0.8rem;letter-spacing:2px}
-@media (max-width: 600px) {.legacy .simple-gallery{grid-template-columns:repeat(4, 1fr);grid-auto-rows:140px;gap:2px}
-.legacy .lb-controls{gap:60px}
-.legacy .lb-arrow{font-size:3.5rem}
-.legacy .article-header{margin:40px auto 30px}}
-</style>
-<article>
+<div class="pm-strona zd">
+<div class="zd-pasek-r"><button type="button" class="zd-pasek-s zd-pasek-l" aria-label="Przewiń do wcześniejszych zjazdów">‹</button><nav class="zd-pasek" aria-label="Zjazdy rodzinne"><a href="zjazd1.html"><b>I</b><small>1975</small></a><a href="zjazd2.html"><b>II</b><small>1980</small></a><a href="zjazd3.html"><b>III</b><small>1983</small></a><a href="zjazd4.html"><b>IV</b><small>1985</small></a><a href="zjazd5.html"><b>V</b><small>1987</small></a><a href="zjazd6.html"><b>VI</b><small>1989</small></a><a href="zjazd7.html"><b>VII</b><small>1991</small></a><a href="zjazd8.html"><b>VIII</b><small>1993</small></a><a href="zjazd9.html"><b>IX</b><small>1995</small></a><a href="zjazd10.html"><b>X</b><small>1997</small></a><a href="zjazd11.html"><b>XI</b><small>1999</small></a><a href="zjazd12.html"><b>XII</b><small>2001</small></a><a href="zjazd13.html"><b>XIII</b><small>2003</small></a><a href="zjazd14.html"><b>XIV</b><small>2005</small></a><a href="zjazd15.html"><b>XV</b><small>2007</small></a><a href="zjazd16.html"><b>XVI</b><small>2009</small></a><a href="zjazd17.html"><b>XVII</b><small>2011</small></a><a href="zjazd18.html"><b>XVIII</b><small>2013</small></a><a href="zjazd19.html"><b>XIX</b><small>2015</small></a><a href="zjazd20.html"><b>XX</b><small>2017</small></a><a href="zjazd21.html"><b>XXI</b><small>2019</small></a><a href="zjazd22.html"><b>XXII</b><small>2022</small></a><a href="zjazd23.html" aria-current="page"><b>XXIII</b><small>2024</small></a><a href="zjazd24.html"><b>XXIV</b><small>2026</small></a></nav><button type="button" class="zd-pasek-s zd-pasek-p" aria-label="Przewiń do późniejszych zjazdów">›</button></div>
+<nav class="mj-nav" aria-label="Nawigacja po zjazdach" style="margin:22px 0"><a class="mj-btn" href="zjazdy.html">‹ Wstecz do Kroniki Zjazdów</a><a class="mj-btn" href="zjazd24.html">XXIV Zjazd · Bocheniec 2026 ›</a></nav>
 
-<div class="info-panel">
-<div class="info-item"><strong>Data zjazdu</strong> 30 sierpnia - 01 września 2024</div>
-<div class="info-item"><strong>Miejsce</strong> Ośrodek Wczasowo-Kolonijny HOTTUR<br/>Borowice 18</div>
-<div class="info-item"><strong>Organizatorzy</strong> Jadwiga, Teresa, Jan i Łukasz Ładomirscy z rodzinami</div>
-<div class="info-item"><strong>Uczestnicy</strong> ok. 160</div>
+<section class="zd-info"><div class="zd-fakty"><small>XXIII Zjazd Rodzinny · organizacja: Ładomirscy</small><span class="zd-jub">50-lecie zjazdów</span><dl><div><dt>Data zjazdu</dt><dd>30 sierpnia - 01 września 2024</dd></div><div><dt>Miejsce</dt><dd>Ośrodek Wczasowo-Kolonijny HOTTUR<br/>Borowice 18</dd></div><div><dt>Organizatorzy</dt><dd>Jadwiga, Teresa, Jan i Łukasz Ładomirscy z rodzinami</dd></div><div><dt>Uczestnicy</dt><dd>ok. 160</dd></div></dl></div><div class="zd-mapa-r"><div class="zd-mapa mapa-punkty" role="region" aria-label="Miejsce zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Borowice - Ośrodek Wczasowo-Kolonijny HOTTUR&quot;, &quot;lat&quot;: 50.787137, &quot;lng&quot;: 15.69511}]"></div></div></section>
+<figure class="zd-grupa"><a href="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_00.jpg" target="_blank" rel="noopener"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_00.jpg" alt="Zdjęcie grupowe uczestników XXIII Zjazdu" loading="lazy"></a><figcaption>Uczestnicy XXIII Zjazdu · Borowice 2024</figcaption></figure>
+<section class="pm-sek"><div class="pm-sek-g"><div><small>Pamiątki zjazdowe</small><h2>Pamiątki</h2></div></div><div class="zd-pamiatki"><figure><a href="{{ROOT}}img/zjazdy/zjazdxxiii/pocztowka_a.jpg" target="_blank" rel="noopener"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/pocztowka_a.jpg" alt="Pocztówka XXIII Zjazdu — awers" loading="lazy"></a><figcaption>Pocztówka XXIII Zjazdu — awers</figcaption></figure><figure><a href="{{ROOT}}img/zjazdy/zjazdxxiii/znaczek.png" target="_blank" rel="noopener"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/znaczek.png" alt="Znaczek XXIII Zjazdu" loading="lazy"></a><figcaption>Znaczek XXIII Zjazdu</figcaption></figure><figure><a href="{{ROOT}}img/zjazdy/zjazdxxiii/pocztowka_b.jpg" target="_blank" rel="noopener"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/pocztowka_b.jpg" alt="Pocztówka XXIII Zjazdu — rewers" loading="lazy"></a><figcaption>Pocztówka XXIII Zjazdu — rewers</figcaption></figure></div></section>
+<section class="pm-sek zd-foto"><div class="pm-sek-g"><div><small>93 zdjęć</small><h2>Fotokronika</h2></div><button type="button" class="zd-rozwin" aria-expanded="false" aria-controls="zdGaleria"><span class="zd-rozwin-t">Pokaż zdjęcia</span><b aria-hidden="true">⌄</b></button></div><div class="zd-galeria" id="zdGaleria" hidden><button type="button" class="zd-kafel" data-i="0" aria-label="Zdjęcie 1 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_01.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="1" aria-label="Zdjęcie 2 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_02.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="2" aria-label="Zdjęcie 3 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_03.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="3" aria-label="Zdjęcie 4 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_04.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="4" aria-label="Zdjęcie 5 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_05.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="5" aria-label="Zdjęcie 6 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_06.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="6" aria-label="Zdjęcie 7 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_07.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="7" aria-label="Zdjęcie 8 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_08.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="8" aria-label="Zdjęcie 9 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_09.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="9" aria-label="Zdjęcie 10 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_10.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="10" aria-label="Zdjęcie 11 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_11.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="11" aria-label="Zdjęcie 12 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_12.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="12" aria-label="Zdjęcie 13 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_13.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="13" aria-label="Zdjęcie 14 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_14.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="14" aria-label="Zdjęcie 15 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_15.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="15" aria-label="Zdjęcie 16 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_16.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="16" aria-label="Zdjęcie 17 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_17.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="17" aria-label="Zdjęcie 18 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_18.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="18" aria-label="Zdjęcie 19 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_19.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="19" aria-label="Zdjęcie 20 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_20.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="20" aria-label="Zdjęcie 21 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_21.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="21" aria-label="Zdjęcie 22 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_22.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="22" aria-label="Zdjęcie 23 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_23.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="23" aria-label="Zdjęcie 24 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_24.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="24" aria-label="Zdjęcie 25 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_25.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="25" aria-label="Zdjęcie 26 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_26.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="26" aria-label="Zdjęcie 27 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_27.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="27" aria-label="Zdjęcie 28 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_28.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="28" aria-label="Zdjęcie 29 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_29.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="29" aria-label="Zdjęcie 30 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_30.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="30" aria-label="Zdjęcie 31 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_31.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="31" aria-label="Zdjęcie 32 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_32.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="32" aria-label="Zdjęcie 33 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_33.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="33" aria-label="Zdjęcie 34 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_34.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="34" aria-label="Zdjęcie 35 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_35.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="35" aria-label="Zdjęcie 36 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_36.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="36" aria-label="Zdjęcie 37 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_37.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="37" aria-label="Zdjęcie 38 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_38.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="38" aria-label="Zdjęcie 39 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_39.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="39" aria-label="Zdjęcie 40 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_40.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="40" aria-label="Zdjęcie 41 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_41.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="41" aria-label="Zdjęcie 42 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_42.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="42" aria-label="Zdjęcie 43 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_43.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="43" aria-label="Zdjęcie 44 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_44.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="44" aria-label="Zdjęcie 45 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_45.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="45" aria-label="Zdjęcie 46 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_46.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="46" aria-label="Zdjęcie 47 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_47.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="47" aria-label="Zdjęcie 48 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_48.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="48" aria-label="Zdjęcie 49 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_49.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="49" aria-label="Zdjęcie 50 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_50.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="50" aria-label="Zdjęcie 51 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_51.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="51" aria-label="Zdjęcie 52 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_52.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="52" aria-label="Zdjęcie 53 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_53.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="53" aria-label="Zdjęcie 54 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_54.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="54" aria-label="Zdjęcie 55 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_55.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="55" aria-label="Zdjęcie 56 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_56.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="56" aria-label="Zdjęcie 57 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_57.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="57" aria-label="Zdjęcie 58 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_58.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="58" aria-label="Zdjęcie 59 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_59.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="59" aria-label="Zdjęcie 60 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_60.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="60" aria-label="Zdjęcie 61 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_61.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="61" aria-label="Zdjęcie 62 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_62.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="62" aria-label="Zdjęcie 63 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_63.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="63" aria-label="Zdjęcie 64 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_64.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="64" aria-label="Zdjęcie 65 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_65.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="65" aria-label="Zdjęcie 66 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_66.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="66" aria-label="Zdjęcie 67 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_67.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="67" aria-label="Zdjęcie 68 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_68.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="68" aria-label="Zdjęcie 69 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_69.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="69" aria-label="Zdjęcie 70 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_70.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="70" aria-label="Zdjęcie 71 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_71.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="71" aria-label="Zdjęcie 72 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_72.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="72" aria-label="Zdjęcie 73 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_73.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="73" aria-label="Zdjęcie 74 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_74.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="74" aria-label="Zdjęcie 75 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_75.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="75" aria-label="Zdjęcie 76 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_76.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="76" aria-label="Zdjęcie 77 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_77.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="77" aria-label="Zdjęcie 78 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_78.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="78" aria-label="Zdjęcie 79 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_79.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="79" aria-label="Zdjęcie 80 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_80.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="80" aria-label="Zdjęcie 81 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_81.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="81" aria-label="Zdjęcie 82 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_82.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="82" aria-label="Zdjęcie 83 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_83.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="83" aria-label="Zdjęcie 84 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_84.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="84" aria-label="Zdjęcie 85 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_85.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="85" aria-label="Zdjęcie 86 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_86.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="86" aria-label="Zdjęcie 87 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_87.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="87" aria-label="Zdjęcie 88 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_88.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="88" aria-label="Zdjęcie 89 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_89.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="89" aria-label="Zdjęcie 90 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_90.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="90" aria-label="Zdjęcie 91 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_91.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="91" aria-label="Zdjęcie 92 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_92.jpg" alt="" loading="lazy"></button><button type="button" class="zd-kafel" data-i="92" aria-label="Zdjęcie 93 z 93"><img src="{{ROOT}}img/zjazdy/zjazdxxiii/foto_zjazdxxiii_93.jpg" alt="" loading="lazy"></button></div></section>
+<dialog class="zd-lb" id="zdLb" aria-label="Powiększone zdjęcie"><button type="button" class="zd-lb-x" aria-label="Zamknij">×</button><img alt="" id="zdLbImg"><div class="zd-lb-st"><button type="button" class="zd-lb-p" aria-label="Poprzednie zdjęcie">‹</button><span id="zdLbNr"></span><button type="button" class="zd-lb-n" aria-label="Następne zdjęcie">›</button></div></dialog>
+<nav class="mj-nav" aria-label="Nawigacja po zjazdach"><a class="mj-btn" href="zjazd22.html">‹ XXII Zjazd · Krzyże 2022</a><a class="mj-btn" href="zjazd24.html">XXIV Zjazd · Bocheniec 2026 ›</a></nav>
+
 </div>
-<div class="info-panel" style="display:block;padding:0;overflow:hidden"><div class="tf-mapa mapa-punkty" style="margin:0" role="region" aria-label="Miejsce XXIII Zjazdu na mapie" data-punkty="[{&quot;n&quot;: &quot;Borowice - Ośrodek Wczasowo-Kolonijny HOTTUR&quot;, &quot;lat&quot;: 50.787137, &quot;lng&quot;: 15.69511}]" data-zoom="5"></div></div>
-<div class="hero-container">
-<img alt="Uczestnicy XXIII Zjazdu w Borowicach" class="main-img" loading="lazy" src="../img/zjazdy/zjazdxxiii/foto_zjazdxxiii_00.jpg"/>
-</div>
-<section class="memories-section"><h2 class="section-title">Pamiątki</h2><figure style="margin:0 0 18px;text-align:center"><a href="../img/zjazdy/zjazdxxiii/pocztowka_a.jpg" target="_blank" rel="noopener"><img alt="Pocztówka XXIII Zjazdu — awers" loading="lazy" src="../img/zjazdy/zjazdxxiii/pocztowka_a.jpg" style="max-width:100%;height:auto;border-radius:12px"/></a></figure><figure style="margin:0 0 18px;text-align:center"><a href="../img/zjazdy/zjazdxxiii/znaczek.png" target="_blank" rel="noopener"><img alt="Znaczek XXIII Zjazdu" loading="lazy" src="../img/zjazdy/zjazdxxiii/znaczek.png" style="max-width:100%;height:auto;border-radius:12px"/></a></figure><figure style="margin:0 0 18px;text-align:center"><a href="../img/zjazdy/zjazdxxiii/pocztowka_b.jpg" target="_blank" rel="noopener"><img alt="Pocztówka XXIII Zjazdu — rewers" loading="lazy" src="../img/zjazdy/zjazdxxiii/pocztowka_b.jpg" style="max-width:100%;height:auto;border-radius:12px"/></a></figure></section>
-<div class="gallery-wrapper">
-<h2 class="section-title">FOTOKRONIKA</h2>
-<div class="simple-gallery" id="gallery-container"></div>
-</div>
-<div class="zjazdy-pagination">
-<a class="pagination-btn" href="zjazd22.html">← Poprzedni</a>
-<a class="pagination-btn" href="zjazd24.html">Następny →</a>
-<a class="pagination-btn full-width" href="zjazdy.html">Powrót do listy zjazdów</a>
-</div>
-</article>
-<div id="lightbox" onclick="closeLightbox(event)">
-<div class="lb-container" onclick="event.stopPropagation()">
-<span class="lb-close" onclick="closeLightbox(event)">Zamknij (X)</span>
-<img alt="Powiększenie" id="lb-img" loading="lazy" onclick="changePhoto(1)" src=""/>
-<div class="lb-controls">
-<button class="lb-arrow" onclick="changePhoto(-1)">❮</button>
-<div class="lb-counter" id="lb-counter"></div>
-<button class="lb-arrow" onclick="changePhoto(1)">❯</button>
-</div>
-</div>
-</div>
-<script>
-    const zjazd_folder = 'zjazdxxiii';
-    const liczba_zdjec = 93; 
-    let currentIdx = 1;
-
-    const container = document.getElementById('gallery-container');
-    const lightbox = document.getElementById('lightbox');
-    const lbImg = document.getElementById('lb-img');
-    const lbCounter = document.getElementById('lb-counter');
-
-    for (let i = 1; i <= liczba_zdjec; i++) {
-        const nr = i.toString().padStart(2, '0');
-        const path = `../img/zjazdy/${zjazd_folder}/foto_${zjazd_folder}_${nr}.jpg`;
-        const div = document.createElement('div');
-        div.className = 'gallery-item';
-        const img = document.createElement('img');
-        img.src = path;
-        img.loading = "lazy";
-        img.onerror = function() { this.parentElement.style.display = 'none'; };
-        div.onclick = () => openLightbox(i);
-        div.appendChild(img);
-        container.appendChild(div);
-    }
-
-    function openLightbox(index) {
-        currentIdx = index;
-        updateLB();
-        lightbox.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    function closeLightbox(e) {
-        lightbox.style.display = 'none';
-        document.body.style.overflow = 'auto';
-    }
-
-    function changePhoto(dir) {
-        currentIdx += dir;
-        if (currentIdx > liczba_zdjec) currentIdx = 1;
-        if (currentIdx < 1) currentIdx = liczba_zdjec;
-        updateLB();
-    }
-
-    function updateLB() {
-        const nr = currentIdx.toString().padStart(2, '0');
-        lbImg.src = `../img/zjazdy/${zjazd_folder}/foto_${zjazd_folder}_${nr}.jpg`;
-        lbCounter.innerText = `${currentIdx} / ${liczba_zdjec}`;
-    }
-
-    document.addEventListener('keydown', (e) => {
-        if (lightbox.style.display === 'flex') {
-            if (e.key === "ArrowRight") changePhoto(1);
-            if (e.key === "ArrowLeft") changePhoto(-1);
-            if (e.key === "Escape") closeLightbox();
-        }
-    });
-
-    let tStart = 0;
-    let isMultiTouch = false;
-
-    lightbox.addEventListener('touchstart', e => {
-        if (e.touches.length > 1) {
-            isMultiTouch = true;
-        } else {
-            isMultiTouch = false;
-            tStart = e.changedTouches[0].screenX;
-        }
-    }, {passive: true});
-
-    lightbox.addEventListener('touchend', e => {
-        if (isMultiTouch) return;
-        let tEnd = e.changedTouches[0].screenX;
-        const threshold = 60;
-        if (tStart - tEnd > threshold) changePhoto(1);
-        if (tEnd - tStart > threshold) changePhoto(-1);
-    }, {passive: true});
-</script>
