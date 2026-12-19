@@ -32,14 +32,30 @@
       if (!otw) rozw.closest('section').scrollIntoView({block:'nearest'});
     });
   });
-  var lb = document.getElementById('zdLb'), kafle = document.querySelectorAll('.zd-kafel');
-  if (!kafle.length || !lb) return;
-  var img = document.getElementById('zdLbImg'), nr = document.getElementById('zdLbNr');
-  var Z = [].map.call(kafle, function(b){ var i = b.querySelector('img'); return {src: i.getAttribute('src'), opis: i.getAttribute('alt') || ''}; }), k = 0;
-  function pokaz(i){ k = (i + Z.length) % Z.length; img.src = Z[k].src; img.alt = Z[k].opis; nr.textContent = (Z[k].opis ? Z[k].opis + ' · ' : '') + (k + 1) + ' / ' + Z.length; }
-  function otworz(i){ pokaz(i); if (lb.showModal) lb.showModal(); else lb.setAttribute('open',''); }
+  // zdjęcie grupowe: przybliżanie i przesuwanie (jak na dawnej stronie)
+  if (window.L) document.querySelectorAll('.zd-zoom[data-src]').forEach(function(el){
+    var w = +el.dataset.w, h = +el.dataset.h, src = el.dataset.src;
+    el.innerHTML = '';
+    var m = L.map(el, {crs: L.CRS.Simple, minZoom: -5, zoomSnap: .25, zoomDelta: .5, wheelPxPerZoomLevel: 120, attributionControl: false, scrollWheelZoom: true, maxBoundsViscosity: 1});
+    var b = [[0,0],[h,w]];
+    L.imageOverlay(src, b, {alt: el.getAttribute('aria-label') || ''}).addTo(m);
+    var dopasuj = function(){ m.invalidateSize(); m.fitBounds(b); var z = m.getZoom(); m.setMinZoom(z); m.setMaxZoom(z + 3); m.setMaxBounds(b); };
+    dopasuj(); window.addEventListener('resize', function(){ var z = m.getZoom(), mn = m.getMinZoom(); m.invalidateSize(); if (z <= mn + .01) dopasuj(); });
+    el.addEventListener('wheel', function(e){ e.preventDefault(); }, {passive:false});
+  });
+  // powiększanie: fotokronika, portrety, pamiątki — każda grupa osobno
+  var lb = document.getElementById('zdLb');
+  if (!lb) return;
+  var img = document.getElementById('zdLbImg'), nr = document.getElementById('zdLbNr'), Z = [], k = 0;
+  function pokaz(i){ k = (i + Z.length) % Z.length; img.src = Z[k].src; img.alt = Z[k].opis; nr.textContent = (Z[k].opis ? Z[k].opis + ' · ' : '') + (k + 1) + ' / ' + Z.length; lb.classList.toggle('zd-lb-1', Z.length < 2); }
   function zamknij(){ if (lb.close) lb.close(); else lb.removeAttribute('open'); }
-  document.addEventListener('click', function(e){ var b = e.target.closest('.zd-kafel'); if (b) otworz(+b.dataset.i); });
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('.zd-kafel,.zd-pok'); if (!b) return;
+    var gr = document.querySelectorAll('[data-grupa="' + b.dataset.grupa + '"]');
+    Z = [].map.call(gr, function(x){ var i = x.querySelector('img'); return {src: i.getAttribute('src'), opis: i.getAttribute('alt') || ''}; });
+    pokaz([].indexOf.call(gr, b));
+    if (lb.showModal) { if (!lb.open) lb.showModal(); } else lb.setAttribute('open','');
+  });
   lb.querySelector('.zd-lb-p').addEventListener('click', function(){ pokaz(k - 1); });
   lb.querySelector('.zd-lb-n').addEventListener('click', function(){ pokaz(k + 1); });
   lb.querySelector('.zd-lb-x').addEventListener('click', zamknij);
