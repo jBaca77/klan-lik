@@ -1,0 +1,26 @@
+<!--strona
+{
+ "tytul": "Herb rodziny Lütke",
+ "opis": "Herb rodziny Lütke według herbarza szlachty pruskiej Siebmachera. Klan Ładomirskich i Kraińskich.",
+ "uklad": "tresc",
+ "dzial": "Genealogia",
+ "hero": {
+  "znak": "Genealogia · Herby",
+  "tytul_html": "Herb rodziny Lütke",
+  "podtytul": "Według herbarza szlachty pruskiej J. Siebmachera"
+ }
+}
+-->
+<div class="mj">
+<nav class="hb-zak" aria-label="Herby i pieczęcie"><a class="hb-zak-a" href="fonton.html"><img src="{{ROOT}}img/zdjecia/fonton1.png" alt="" loading="lazy">Fonton de l'Etang-la-Ville</a><a class="hb-zak-a" href="pankratiew.html"><img src="{{ROOT}}img/zdjecia/1556654836.jpg" alt="" loading="lazy">Pankratiewowie</a><a class="hb-zak-a" href="lutke.html" aria-current="page"><img src="{{ROOT}}img/zdjecia/litke_herb.png" alt="" loading="lazy">Lütke</a></nav>
+<nav class="mj-nav" aria-label="Powrót" style="margin:22px 0"><a class="mj-btn" href="genealogia.html">‹ Wstecz do Genealogii</a></nav>
+<div class="mj-uklad"><article class="mj-tresc">
+<div class="hb-jez" role="group" aria-label="Język opisu"><span>Opis:</span><button type="button" data-jez="org" aria-pressed="true">Oryginał</button><button type="button" data-jez="pl" aria-pressed="false">Po polsku</button></div>
+<figure class="mj-fig"><a href="{{ROOT}}img/zdjecia/litke_herb.png" target="_blank" rel="noopener"><img src="{{ROOT}}img/zdjecia/litke_herb.png" alt="Herb rodziny Lütke" loading="lazy"></a></figure>
+<div data-jez-blok="org"><p>Die Wappen des preussischen Adels.<br>J. Siebmacher`s grosses Wappenbuch. Band 14, Teil 1. Neustadt 1973<br><br><br>"Schild: Auf W. ein naturfarbener Kranich, einen Stein im rechten Fuss haltend.<br>Helm: 7 Fahnen.<br>Decken: R. u. w."</p></div>
+<div data-jez-blok="pl" hidden><p>Herby szlachty pruskiej.<br>Wielki herbarz J. Siebmachera. Tom 14, część 1. Neustadt 1973<br><br><br>„Tarcza: w polu srebrnym żuraw w barwach naturalnych, trzymający kamień w prawej nodze.<br>Klejnot: 7 chorągwi.<br>Labry: czerwone i srebrne.”</p></div>
+<script>document.querySelectorAll('.hb-jez').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const j=b.dataset.jez;document.querySelectorAll('.hb-jez button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.jez===j));document.querySelectorAll('[data-jez-blok]').forEach(x=>{x.hidden=x.dataset.jezBlok!==j});}));</script>
+</article></div>
+
+<nav class="mj-nav" aria-label="Powrót"><a class="mj-btn" href="genealogia.html">‹ Wstecz do Genealogii</a></nav>
+</div>

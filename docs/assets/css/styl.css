@@ -1078,9 +1078,27 @@ a.op-tx:focus-visible{outline:3px solid #c8a96e;outline-offset:-3px}
 .ge-karta h3{margin:4px 0 8px;font:500 28px/1.15 var(--serif);color:var(--green-dark)}
 .ge-karta p{margin:0 0 14px;font-size:15px;line-height:1.6;color:#3d3628}
 .ge{padding-bottom:20px}
-@media(max-width:860px){.ge-karty{grid-template-columns:1fr}}
+.ge-karty-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ge-karty-3 .ge-karta{flex-direction:column;text-align:center}
+@media(max-width:860px){.ge-karty,.ge-karty-3{grid-template-columns:1fr}}
 @media(max-width:560px){.ge-linie{grid-template-columns:1fr}.ge-karta{flex-direction:column;text-align:center;padding:22px 18px}.ge-karta h3{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.ge-karta,.ge-wyw b{transition:none}}
+
+/* ---- Herby: przełącznik języka (hb-) ---- */
+.hb-jez{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 18px}
+.hb-jez span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-right:4px}
+.hb-jez button{height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--sepia-pale);background:#fff;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.hb-jez button[aria-pressed="true"]{background:var(--green-dark);border-color:var(--green-dark);color:#f8f4ee}
+.hb-jez button:hover:not([aria-pressed="true"]){border-color:var(--gold-light)}
+.hb-jez button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+.hb-zak{position:sticky;top:8px;z-index:20;margin:-34px auto 0;display:flex;gap:6px;padding:6px;overflow-x:auto;scrollbar-width:none;border-radius:999px;background:#fff;box-shadow:0 16px 40px rgba(30,26,20,.16)}
+.hb-zak::-webkit-scrollbar{display:none}
+.hb-zak-a{flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:10px;height:48px;padding:0 18px 0 8px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:14.5px;white-space:nowrap}
+.hb-zak-a img{height:36px;width:36px;object-fit:contain;border-radius:8px;background:#fff}
+.hb-zak-a:hover{background:#f1eadb}
+.hb-zak-a[aria-current=page]{background:var(--green-dark);color:#f8f4ee}
+@media(max-width:700px){.hb-zak{border-radius:24px;margin:-34px 0 0}.hb-zak-a{flex:0 0 auto}}
 
 /* ---- Telefon ---- */
 @media (max-width:700px){
