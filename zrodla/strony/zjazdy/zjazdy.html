@@ -3,242 +3,45 @@
  "tytul": "Kronika Zjazdów",
  "opis": "Kronika zjazdów i mapa spotkań klanu Ładomirskich i Kraińskich. Pół wieku tradycji, historii i budowania wspólnoty rodowej.",
  "zrodlo": "zjazdy/zjazdy.html",
+ "uklad": "tresc",
  "head": [
-  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>"
+  "<link href=\"{{ROOT}}assets/vendor/leaflet/leaflet.css\" rel=\"stylesheet\"/>",
+  "<script src=\"{{ROOT}}assets/vendor/leaflet/leaflet.js\"></script>"
+ ],
+ "skrypty": [
+  "assets/js/zjazdy.js"
  ],
  "hero": {
   "tytul_html": "Kronika Zjazdów",
   "znak": "Pół wieku tradycji spotkań",
   "podtytul": "„Spotykamy się nie tylko po to, by wspominać przeszłość, ale by wspólnie budować mosty ku przyszłym pokoleniom.” — Kronika Rodowa L&K"
- },
- "ujednolicona": true
+ }
 }
 -->
-<style>
-.legacy{--cream:#f8f4ee;--parchment:#ede8df;--warm-white:#fdfaf6;--ink:#1e1a14;--ink-light:#3d3628;--sepia:#7a6548;--sepia-light:#b09a7e;--sepia-pale:#e8ddd0;--gold:#9b7d4a;--gold-light:#c8a96e;--green-dark:#2c3e2d;--line:rgba(122, 101, 72, 0.2);--c-ladomirscy:#fcc000;--c-krainscy:#cc0000;--c-domanscy:#2d7a2d}
-.legacy *, .legacy *::before, .legacy *::after{box-sizing:border-box;margin:0;padding:0}
-.legacy{scroll-behavior:smooth}
-.legacy{font-family:"Jost", sans-serif;font-weight:400;color:var(--ink);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-.legacy a:focus-visible, .legacy button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-.legacy header{background-color:var(--green-dark);color:var(--cream);text-align:center;padding:120px 24px 100px;position:relative;overflow:hidden}
-.legacy header::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px), repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(255,255,255,.025) 40px, rgba(255,255,255,.025) 41px);pointer-events:none}
-.legacy .header-ornament{font-family:"Cormorant Garamond", serif;font-size:13px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold-light);margin-bottom:25px;display:block;position:relative;z-index:1}
-.legacy header h1{font-family:"Cormorant Garamond", serif;font-weight:300;font-size:clamp(2.8rem, 7vw, 5.2rem);line-height:1;margin-bottom:20px;position:relative;z-index:1}
-.legacy .header-quote{font-family:"Cormorant Garamond", serif;font-style:italic;font-size:1.2rem;color:rgba(248,244,238,.7);max-width:650px;margin:0 auto;position:relative;z-index:1;line-height:1.5}
-.legacy nav{background-color:var(--ink);position:sticky;top:0;z-index:1000;box-shadow:0 4px 30px rgba(0,0,0,.4)}
-.legacy .nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
-.legacy .nav-logo{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-decoration:none;font-size:1.3rem;letter-spacing:3px;font-weight:400}
-.legacy .menu-btn{background:none;border:none;cursor:pointer;display:flex;flex-direction:column;gap:6px;z-index:1100;padding:5px;border-radius:999px}
-.legacy .menu-btn span{display:block;width:30px;height:1.5px;background:var(--gold-light);transition:0.4s cubic-bezier(0.4, 0, 0.2, 1);border-radius:999px}
-.legacy .drawer{position:fixed;top:0;right:-340px;width:340px;height:100vh;background:var(--ink);z-index:1050;padding:50px 0;transition:0.5s cubic-bezier(0.4, 0, 0.2, 1);box-shadow:-15px 0 40px rgba(0,0,0,0.6);display:flex;flex-direction:column;overflow-y:auto}
-.legacy .drawer::-webkit-scrollbar{width:4px}
-.legacy .drawer::-webkit-scrollbar-thumb{background:var(--sepia);border-radius:10px}
-.legacy .drawer.open{right:0}
-.legacy .drawer-header{padding:0 40px 35px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:25px}
-.legacy .drawer-header span{font-family:"Cormorant Garamond", serif;color:var(--gold-light);text-transform:uppercase;letter-spacing:4px;font-size:0.7rem;display:block;margin-bottom:8px;opacity:0.8}
-.legacy .drawer-header h2{font-family:"Cormorant Garamond", serif;color:var(--cream);font-size:1.8rem;font-weight:300;letter-spacing:1px}
-.legacy .drawer-links{list-style:none;padding:0 25px}
-.legacy .drawer-links li{margin-bottom:4px}
-.legacy .drawer-links a{color:rgba(248,244,238, 0.85);text-decoration:none;font-size:0.85rem;text-transform:uppercase;letter-spacing:2px;padding:14px 25px;display:block;transition:all 0.3s;position:relative;border-radius:20px}
-.legacy .drawer-links a::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:0;height:50%;background:var(--gold);transition:0.3s}
-.legacy .drawer-links a:hover{color:var(--gold-light);background:rgba(255,255,255,0.04);padding-left:35px}
-.legacy .drawer-links a:hover::before{width:3px}
-.legacy .drawer-links a.active{color:var(--gold-light);background:rgba(255,255,255,0.06);padding-left:35px}
-.legacy .drawer-links a.active::before{width:3px}
-.legacy .drawer-footer{margin-top:auto;padding:40px;border-top:1px solid rgba(255,255,255,0.05)}
-.legacy .drawer-footer p{font-size:0.6rem;color:var(--sepia-light);letter-spacing:2px;text-transform:uppercase;opacity:0.6}
-.legacy .overlay{position:fixed;inset:0;background:rgba(10, 8, 6, 0.75);backdrop-filter:blur(6px);z-index:1040;opacity:0;pointer-events:none;transition:0.4s}
-.legacy .overlay.active{opacity:1;pointer-events:auto}
-.legacy main{max-width:1100px;margin:0 auto;padding:80px 24px}
-.legacy .s-label{font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:var(--sepia-light);margin-bottom:12px;display:block;text-align:center}
-.legacy .s-title{font-family:"Cormorant Garamond", serif;font-size:clamp(2rem, 5vw, 2.8rem);margin-bottom:10px;color:var(--ink);text-align:center;font-weight:400}
-.legacy .s-line{width:60px;height:1.5px;background:var(--gold);margin:0 auto 45px}
-.legacy #map{height:550px;width:100%;border:1px solid var(--sepia-pale);margin-bottom:30px;border-radius:20px;filter:sepia(15%) contrast(95%) brightness(98%);box-shadow:0 10px 40px rgba(0,0,0,0.05);z-index:1}
-.legacy .leaflet-interactive{cursor:pointer !important}
-.legacy .map-marker-dot{width:22px;height:22px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,0.25);display:flex;align-items:center;justify-content:center;font-family:"Jost", sans-serif;font-size:9px;font-weight:500;color:#fff;transition:transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s}
-.legacy .leaflet-marker-inner-hover:hover .map-marker-dot{transform:scale(1.15);box-shadow:0 4px 10px rgba(0,0,0,0.35)}
-.legacy .legend{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin-bottom:60px;padding:25px;background:#fff;border:1px solid rgba(232,221,208,.55);border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
-.legacy .leg-item{display:flex;align-items:center;gap:10px;font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;color:var(--sepia);font-weight:500}
-.legacy .dot{width:12px;height:12px;border-radius:50%;border:1px solid rgba(0,0,0,0.1)}
-.legacy .z-grid{display:grid;grid-template-columns:repeat(2, 1fr);gap:15px}
-.legacy .z-row{background:#fff;border:1px solid rgba(232,221,208,.55);padding:16px 24px;display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:inherit;transition:all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);position:relative;overflow:hidden;border-radius:22px;box-shadow:0 8px 30px rgba(30,26,20,.06)}
-.legacy .z-row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--row-color);transition:width 0.3s}
-.legacy .z-row:hover, .legacy .z-row:focus-visible{background-color:#fff;border-color:var(--gold-light);transform:translateX(4px);box-shadow:0 8px 20px rgba(0,0,0,0.04)}
-.legacy .z-row:hover::before, .legacy .z-row:focus-visible::before{width:8px}
-.legacy .badge-lecie{background:var(--gold);color:var(--warm-white);font-family:"Cormorant Garamond", serif;font-size:0.7rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:3px 10px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;box-shadow:0 2px 5px rgba(0,0,0,0.1)}
-.legacy .badge-lecie svg{width:10px;height:10px;fill:currentColor}
-.legacy .z-row-left{display:flex;align-items:center;gap:20px}
-.legacy .z-row-num{font-family:"Cormorant Garamond", serif;font-size:1.5rem;color:var(--ink-light);font-weight:500;min-width:45px}
-.legacy .z-row-title{display:flex;flex-direction:column}
-.legacy .z-row-title strong{font-family:"Cormorant Garamond", serif;font-size:1.3rem;font-weight:500;line-height:1.2;margin-bottom:2px}
-.legacy .z-row-title span{font-size:0.85rem;color:var(--sepia);font-style:italic}
-.legacy .z-row-right{text-align:right}
-.legacy .z-row-year{font-weight:500;font-size:1.1rem;color:var(--ink)}
-.legacy .z-row-clan{font-size:0.65rem;text-transform:uppercase;letter-spacing:2px;font-weight:600;margin-top:2px}
-.legacy footer{background:var(--ink);color:rgba(248,244,238,0.4);text-align:center;padding:80px 24px;font-size:0.85rem;letter-spacing:1px;margin-top:100px}
-@media (max-width: 900px) {.legacy .drawer{width:100%;right:-100%}
-.legacy main{padding:50px 24px}
-.legacy #map{height:400px}
-.legacy .z-grid{grid-template-columns:1fr}}
-@media (max-width: 480px) {.legacy .z-row{padding:14px 12px}
-.legacy .z-row-left{gap:10px}
-.legacy .z-row-num{min-width:30px;font-size:1.2rem}
-.legacy .z-row-title strong{font-size:1.1rem}
-.legacy .badge-lecie{font-size:0.6rem;padding:2px 6px;letter-spacing:1px;border-radius:999px}
-.legacy .badge-lecie svg{width:8px;height:8px}}
-</style>
-
-<main>
-<section aria-labelledby="mapa-tytul">
-<span class="s-label">Historia Rodowa</span>
-<h2 class="s-title" id="mapa-tytul">Mapa i Spis Spotkań</h2>
-<div class="s-line"></div>
-<div aria-label="Interaktywna mapa zjazdów rodowych" id="map"></div>
-<div aria-hidden="true" class="legend">
-<div class="leg-item"><div class="dot" style="background:var(--c-ladomirscy)"></div><span>Ładomirscy</span></div>
-<div class="leg-item"><div class="dot" style="background:var(--c-krainscy)"></div><span>Kraińscy</span></div>
-<div class="leg-item"><div class="dot" style="background:var(--c-domanscy)"></div><span>Domańscy</span></div>
-</div>
-<div class="z-grid" id="z-container" role="list"></div>
+<div class="pm-strona zj">
+<section class="pm-wstep">
+  <p class="pm-lead">Od 1975 roku potomkowie Zdzisława i Anny Ładomirskich oraz ich krewni spotykają się na zjazdach rodzinnych — od III Zjazdu co dwa lata, we wrześniu lub październiku. Każdy zjazd przygotowuje inna gałąź klanu.</p>
+  <div class="pm-liczby">
+    <div><b>24</b><span>zjazdy rodzinne</span></div>
+    <div><b>1975</b><span>pierwszy zjazd, w Modlinie</span></div>
+    <div><b>23</b><span>miejscowości</span></div>
+    <div><b>5</b><span>zjazdów jubileuszowych</span></div>
+  </div>
 </section>
-<section aria-labelledby="zbiorowe-tytul" style="margin-top:60px">
-<span class="s-label">Pół wieku na jednym zdjęciu</span>
-<h2 class="s-title" id="zbiorowe-tytul">Zdjęcia zbiorowe</h2>
-<div class="s-line"></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px">
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/1.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — I Zjazd, Modlin 1975" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/1.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd1.html">I Zjazd</a> · Modlin 1975</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/2.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — II Zjazd, Szalejów Dolny 1980" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/2.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd2.html">II Zjazd</a> · Szalejów Dolny 1980</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/3.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — III Zjazd, Jankowice 1983" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/3.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd3.html">III Zjazd</a> · Jankowice 1983</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/4.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — IV Zjazd, Trzebieszowice 1985" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/4.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd4.html">IV Zjazd</a> · Trzebieszowice 1985</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/5.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — V Zjazd, Trzebieszowice 1987" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/5.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd5.html">V Zjazd</a> · Trzebieszowice 1987</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/8.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — VIII Zjazd, Sorkwity 1993" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/8.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd8.html">VIII Zjazd</a> · Sorkwity 1993</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/9.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — IX Zjazd, Dziwnów 1995" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/9.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd9.html">IX Zjazd</a> · Dziwnów 1995</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/10.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — X Zjazd, Bąblin 1997" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/10.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd10.html">X Zjazd</a> · Bąblin 1997</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/11.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XI Zjazd, Myczkowce 1999" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/11.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd11.html">XI Zjazd</a> · Myczkowce 1999</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/12.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XII Zjazd, Jarnołtówek 2001" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/12.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd12.html">XII Zjazd</a> · Jarnołtówek 2001</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/13.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XIII Zjazd, Stawiska 2003" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/13.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd13.html">XIII Zjazd</a> · Stawiska 2003</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/14.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XIV Zjazd, Wągrowiec 2005" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/14.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd14.html">XIV Zjazd</a> · Wągrowiec 2005</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/15.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XV Zjazd, Bukowina Tatrzańska 2007" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/15.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd15.html">XV Zjazd</a> · Bukowina Tatrzańska 2007</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/16.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XVI Zjazd, Okuninka 2009" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/16.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd16.html">XVI Zjazd</a> · Okuninka 2009</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/17.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XVII Zjazd, Krościenko 2011" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/17.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd17.html">XVII Zjazd</a> · Krościenko 2011</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/18.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XVIII Zjazd, Popowo-Letnisko 2013" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/18.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd18.html">XVIII Zjazd</a> · Popowo-Letnisko 2013</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/19.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XIX Zjazd, Krynica Morska 2015" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/19.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd19.html">XIX Zjazd</a> · Krynica Morska 2015</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/20.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XX Zjazd, Boszkowo 2017" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/20.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd20.html">XX Zjazd</a> · Boszkowo 2017</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/21.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XXI Zjazd, Międzybrodzie Żywieckie 2019" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/21.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd21.html">XXI Zjazd</a> · Międzybrodzie Żywieckie 2019</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/22.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XXII Zjazd, Krzyże 2022" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/22.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd22.html">XXII Zjazd</a> · Krzyże 2022</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/23.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XXIII Zjazd, Borowice 2024" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/23.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd23.html">XXIII Zjazd</a> · Borowice 2024</figcaption></figure>
-<figure style="margin:0"><a href="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/24.jpg" target="_blank" rel="noopener"><img alt="Zdjęcie zbiorowe — XXIV Zjazd, Bocheniec 2026" loading="lazy" src="{{ROOT}}img/zdjecia/Zjazdy%20zbiorowe/24.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block"/></a><figcaption style="font-size:13px;color:var(--sepia,#7a6548);margin-top:6px"><a href="zjazd24.html">XXIV Zjazd</a> · Bocheniec 2026</figcaption></figure>
-</div>
+
+<section class="pm-sek" aria-labelledby="zjMapaTyt">
+  <div class="pm-sek-g"><div><small>Historia rodowa</small><h2 id="zjMapaTyt">Mapa i spis spotkań</h2></div>
+    <div class="zj-filtry" role="group" aria-label="Organizatorzy">
+      <button type="button" data-g="" aria-pressed="true">Wszystkie <span>24</span></button>
+      <button type="button" data-g="Ładomirscy" aria-pressed="false"><i class="zj-k-lad"></i>Ładomirscy <span>12</span></button>
+      <button type="button" data-g="Kraińscy" aria-pressed="false"><i class="zj-k-kr"></i>Kraińscy <span>9</span></button>
+      <button type="button" data-g="Domańscy" aria-pressed="false"><i class="zj-k-dom"></i>Domańscy <span>3</span></button>
+    </div>
+  </div>
+  <div class="zj-uklad">
+    <div class="zj-mapa-r"><div class="zj-mapa" id="zjMapa" role="region" aria-label="Interaktywna mapa zjazdów rodzinnych"></div><p class="zj-uwaga">Kolor kropki oznacza gałąź klanu, która przygotowała zjazd. Kliknij kropkę lub wiersz listy.</p></div>
+    <ol class="zj-lista" id="zjLista" data-zjazdy='[{"n": "I", "p": "Modlin", "d": "1975", "c": [52.443, 20.69], "g": "Ładomirscy", "u": "zjazd1.html"}, {"n": "II", "p": "Szalejów Dolny", "d": "1980", "c": [50.435, 16.578], "g": "Ładomirscy", "u": "zjazd2.html"}, {"n": "III", "p": "Jankowice", "d": "1983", "c": [50.155, 18.423], "g": "Ładomirscy", "u": "zjazd3.html"}, {"n": "IV", "p": "Trzebieszowice", "d": "1985", "c": [50.347, 16.782], "g": "Ładomirscy", "u": "zjazd4.html", "j": "10-lecie"}, {"n": "V", "p": "Trzebieszowice", "d": "1987", "c": [50.347, 16.782], "g": "Ładomirscy", "u": "zjazd5.html"}, {"n": "VI", "p": "Łopuszna", "d": "1989", "c": [49.482, 20.13], "g": "Kraińscy", "u": "zjazd6.html"}, {"n": "VII", "p": "Piwniczna Zdrój", "d": "1991", "c": [49.435, 20.713], "g": "Domańscy", "u": "zjazd7.html"}, {"n": "VIII", "p": "Sorkwity", "d": "1993", "c": [53.839, 21.139], "g": "Kraińscy", "u": "zjazd8.html"}, {"n": "IX", "p": "Dziwnów", "d": "1995", "c": [54.021, 14.736], "g": "Ładomirscy", "u": "zjazd9.html", "j": "20-lecie"}, {"n": "X", "p": "Bąblin", "d": "1997", "c": [52.684, 16.772], "g": "Ładomirscy", "u": "zjazd10.html"}, {"n": "XI", "p": "Myczkowce", "d": "1999", "c": [49.426, 22.408], "g": "Domańscy", "u": "zjazd11.html"}, {"n": "XII", "p": "Jarnołtówek", "d": "2001", "c": [50.288, 17.442], "g": "Ładomirscy", "u": "zjazd12.html"}, {"n": "XIII", "p": "Stawiska", "d": "2003", "c": [54.041, 23.059], "g": "Kraińscy", "u": "zjazd13.html"}, {"n": "XIV", "p": "Wągrowiec", "d": "2005", "c": [52.807, 17.2], "g": "Ładomirscy", "u": "zjazd14.html", "j": "30-lecie"}, {"n": "XV", "p": "Bukowina Tatrzańska", "d": "2007", "c": [49.342, 20.106], "g": "Kraińscy", "u": "zjazd15.html"}, {"n": "XVI", "p": "Okuninka", "d": "2009", "c": [51.488, 23.535], "g": "Domańscy", "u": "zjazd16.html"}, {"n": "XVII", "p": "Krościenko", "d": "2011", "c": [49.439, 20.443], "g": "Kraińscy", "u": "zjazd17.html"}, {"n": "XVIII", "p": "Popowo-Letnisko", "d": "2013", "c": [52.54, 21.13], "g": "Ładomirscy", "u": "zjazd18.html"}, {"n": "XIX", "p": "Krynica Morska", "d": "2015", "c": [54.383, 19.444], "g": "Kraińscy", "u": "zjazd19.html", "j": "40-lecie"}, {"n": "XX", "p": "Boszkowo", "d": "2017", "c": [51.943, 16.324], "g": "Ładomirscy", "u": "zjazd20.html"}, {"n": "XXI", "p": "Międzybrodzie Żywieckie", "d": "2019", "c": [49.774, 19.221], "g": "Kraińscy", "u": "zjazd21.html"}, {"n": "XXII", "p": "Krzyże", "d": "2022", "c": [53.615, 21.579], "g": "Kraińscy", "u": "zjazd22.html"}, {"n": "XXIII", "p": "Borowice", "d": "2024", "c": [50.793, 15.694], "g": "Ładomirscy", "u": "zjazd23.html", "j": "50-lecie"}, {"n": "XXIV", "p": "Bocheniec", "d": "2026", "c": [50.817, 20.268], "g": "Kraińscy", "u": "zjazd24.html"}]'></ol>
+  </div>
 </section>
-</main>
-<script src="{{ROOT}}assets/vendor/leaflet/leaflet.js"></script>
-<script>
-  const zData = [
-    { n: "I", p: "Modlin", d: "1975", c: [52.443, 20.690], g: "Ładomirscy" },
-    { n: "II", p: "Szalejów Dolny", d: "1980", c: [50.435, 16.578], g: "Ładomirscy" },
-    { n: "III", p: "Jankowice", d: "1983", c: [50.155, 18.423], g: "Ładomirscy" },
-    { n: "IV", p: "Trzebieszowice", d: "1985", c: [50.347, 16.782], g: "Ładomirscy" },
-    { n: "V", p: "Trzebieszowice", d: "1987", c: [50.347, 16.782], g: "Ładomirscy" },
-    { n: "VI", p: "Łopuszna", d: "1989", c: [49.482, 20.130], g: "Kraińscy" },
-    { n: "VII", p: "Piwniczna Zdrój", d: "1991", c: [49.435, 20.713], g: "Domańscy" },
-    { n: "VIII", p: "Sorkwity", d: "1993", c: [53.839, 21.139], g: "Kraińscy" },
-    { n: "IX", p: "Dziwnów", d: "1995", c: [54.021, 14.736], g: "Ładomirscy" },
-    { n: "X", p: "Bąblin", d: "1997", c: [52.684, 16.772], g: "Ładomirscy" },
-    { n: "XI", p: "Myczkowce", d: "1999", c: [49.426, 22.408], g: "Domańscy" },
-    { n: "XII", p: "Jarnołtówek", d: "2001", c: [50.288, 17.442], g: "Ładomirscy" },
-    { n: "XIII", p: "Stawiska", d: "2003", c: [54.041, 23.059], g: "Kraińscy" },
-    { n: "XIV", p: "Wągrowiec", d: "2005", c: [52.807, 17.200], g: "Ładomirscy" },
-    { n: "XV", p: "Bukowina Tatrzańska", d: "2007", c: [49.342, 20.106], g: "Kraińscy" },
-    { n: "XVI", p: "Okuninka", d: "2009", c: [51.488, 23.535], g: "Domańscy" },
-    { n: "XVII", p: "Krościenko", d: "2011", c: [49.439, 20.443], g: "Kraińscy" },
-    { n: "XVIII", p: "Popowo-Letnisko", d: "2013", c: [52.540, 21.130], g: "Ładomirscy" },
-    { n: "XIX", p: "Krynica Morska", d: "2015", c: [54.383, 19.444], g: "Kraińscy" },
-    { n: "XX", p: "Boszkowo", d: "2017", c: [51.943, 16.324], g: "Ładomirscy" },
-    { n: "XXI", p: "Międzybrodzie Żywieckie", d: "2019", c: [49.774, 19.221], g: "Kraińscy" },
-    { n: "XXII", p: "Krzyże", d: "2022", c: [53.615, 21.579], g: "Kraińscy" },
-    { n: "XXIII", p: "Borowice", d: "2024", c: [50.793, 15.694], g: "Ładomirscy" },
-    { n: "XXIV", p: "Bocheniec", d: "2026", c: [50.817, 20.268], g: "Kraińscy" }
-  ];
 
-  const mapColors = { "Ładomirscy": "var(--c-ladomirscy)", "Kraińscy": "var(--c-krainscy)", "Domańscy": "var(--c-domanscy)" };
-
-  const map = L.map('map', { scrollWheelZoom: false }).setView([52.1, 19.4], 6);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '&copy; OpenStreetMap contributors'
-  }).addTo(map);
-
-  const container = document.getElementById('z-container');
-  zData.forEach((z, i) => {
-    const color = mapColors[z.g];
-    const targetUrl = `zjazd${i+1}.html`;
-    
-    // Delikatna kropka z rzymskim numerem zjazdu w środku
-    const icon = L.divIcon({
-      className: 'leaflet-marker-inner-hover',
-      html: `<div class="map-marker-dot" style="background:${color};">${z.n}</div>`,
-      iconSize: [22, 22], iconAnchor: [11, 11]
-    });
-
-    const marker = L.marker(z.c, {icon, title: `${z.n} Zjazd Rodzinny`}).addTo(map);
-    
-    // Konfiguracja klasycznego dymku informacyjnego z przyciskiem przejścia
-    marker.bindPopup(`
-      <div style="font-family:'Jost',sans-serif; text-align:center; padding: 6px 4px;">
-        <strong style="font-family:'Cormorant Garamond',serif; font-size:1.25rem; color:var(--ink); font-weight: 500; display:block; margin-bottom: 2px;">${z.n} Zjazd Rodzinny</strong>
-        <span style="color:var(--sepia); display:block; margin-bottom: 12px; font-size:0.9rem; font-style: italic;">${z.p}, ${z.d}</span>
-        <a href="${targetUrl}" style="background:var(--gold); color:var(--warm-white) !important; text-decoration:none; padding:8px 16px; font-size:0.75rem; text-transform:uppercase; letter-spacing:1px; border-radius:2px; display:inline-block; font-weight:500;">Przejdź do strony</a>
-      </div>
-    `, {offset: [0, -5]});
-
-    // Sprawdzenie i generowanie odznak jubileuszowych
-    let badgeHTML = '';
-    if (z.n === 'IV') {
-      badgeHTML = `<div class="badge-lecie"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4h7.6l-6.1 4.5 2.3 7.6-6.2-4.7-6.2 4.7 2.3-7.6-6.1-4.5h7.6z"/></svg>10-lecie</div>`;
-    } else if (z.n === 'IX') {
-      badgeHTML = `<div class="badge-lecie"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4h7.6l-6.1 4.5 2.3 7.6-6.2-4.7-6.2 4.7 2.3-7.6-6.1-4.5h7.6z"/></svg>20-lecie</div>`;
-    } else if (z.n === 'XIV') {
-      badgeHTML = `<div class="badge-lecie"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4h7.6l-6.1 4.5 2.3 7.6-6.2-4.7-6.2 4.7 2.3-7.6-6.1-4.5h7.6z"/></svg>30-lecie</div>`;
-    } else if (z.n === 'XIX') {
-      badgeHTML = `<div class="badge-lecie"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4h7.6l-6.1 4.5 2.3 7.6-6.2-4.7-6.2 4.7 2.3-7.6-6.1-4.5h7.6z"/></svg>40-lecie</div>`;
-    } else if (z.n === 'XXIII') {
-      badgeHTML = `<div class="badge-lecie"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4h7.6l-6.1 4.5 2.3 7.6-6.2-4.7-6.2 4.7 2.3-7.6-6.1-4.5h7.6z"/></svg>50-lecie</div>`;
-    }
-
-    // Kompaktowy panel na liście poniżej mapy z odznaką w środku
-    container.innerHTML += `
-      <a href="${targetUrl}" class="z-row" style="--row-color: ${color}" role="listitem" aria-label="${z.n} Zjazd Rodzinny w ${z.p}">
-        <div class="z-row-left">
-          <div class="z-row-num">${z.n}</div>
-          <div class="z-row-title">
-            <strong>Zjazd Rodzinny</strong>
-            <span>${z.p}</span>
-          </div>
-        </div>
-        ${badgeHTML}
-        <div class="z-row-right">
-          <div class="z-row-year">${z.d}</div>
-          <div class="z-row-clan" style="color: ${color}">${z.g}</div>
-        </div>
-      </a>`;
-  });
-
-  const btn = document.getElementById('menuBtn'), drw = document.getElementById('drawer'), ovr = document.getElementById('overlay');
-  
-  function toggleMenu() {
-    const isOpen = drw.classList.contains('open');
-    if (isOpen) {
-      drw.classList.remove('open'); 
-      ovr.classList.remove('active');
-      btn.setAttribute('aria-expanded', 'false');
-      drw.setAttribute('aria-hidden', 'true');
-    } else {
-      drw.classList.add('open'); 
-      ovr.classList.add('active');
-      btn.setAttribute('aria-expanded', 'true');
-      drw.setAttribute('aria-hidden', 'false');
-    }
-  }
-
-  btn.onclick = toggleMenu;
-  ovr.onclick = toggleMenu;
-</script>
+</div>

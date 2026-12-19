@@ -1100,6 +1100,64 @@ a.op-tx:focus-visible{outline:3px solid #c8a96e;outline-offset:-3px}
 .hb-zak-a[aria-current=page]{background:var(--green-dark);color:#f8f4ee}
 @media(max-width:700px){.hb-zak{border-radius:24px;margin:-34px 0 0}.hb-zak-a{flex:0 0 auto}}
 
+/* ---- Kronika zjazdów (zj-) ---- */
+.zj-filtry{display:flex;flex-wrap:wrap;gap:8px}
+.zj-filtry button{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 8px 0 16px;border-radius:999px;background:#fff;border:1px solid #e8ddd0;color:#1e1a14;font:inherit;font-size:14.5px;cursor:pointer}
+.zj-filtry button span{min-width:26px;height:26px;padding:0 6px;border-radius:999px;background:#f1eadb;color:#2c3e2d;font-size:12.5px;display:inline-flex;align-items:center;justify-content:center}
+.zj-filtry button i{width:10px;height:10px;border-radius:50%}
+.zj-k-lad{background:#c9a227}.zj-k-kr{background:#b5523f}.zj-k-dom{background:#6f9a3a}
+.zj-filtry button:hover{border-color:#c8a96e}
+.zj-filtry button[aria-pressed=true]{background:#2c3e2d;border-color:#2c3e2d;color:#f8f4ee}
+.zj-filtry button[aria-pressed=true] span{background:rgba(255,255,255,.15);color:#f8f4ee}
+.zj-uklad{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:start}
+.zj-mapa-r{position:sticky;top:16px;padding:10px;border-radius:30px;background:#fff;border:1px solid rgba(155,125,74,.16);box-shadow:0 8px 30px rgba(30,26,20,.05)}
+.zj-mapa{height:min(640px,72vh);border-radius:22px;overflow:hidden;background:#e8e2d6;z-index:0}
+.zj-uwaga{margin:10px 8px 2px;font-size:13px;color:#7a6548}
+.zj-pin-w{background:none;border:0}
+.zj-pin{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--k);border:2px solid #fff;box-shadow:0 2px 8px rgba(30,26,20,.35);color:#fff;font:600 10px/1 Jost,sans-serif;letter-spacing:-.02em;transition:transform .2s}
+.zj-akt .zj-pin,.zj-pin-w:hover .zj-pin{transform:scale(1.35);box-shadow:0 0 0 4px rgba(200,169,110,.45),0 4px 12px rgba(30,26,20,.35)}
+.zj-dymek{display:flex;flex-direction:column;gap:2px;font-family:Jost,sans-serif;text-align:center;min-width:170px}
+.zj-dymek small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9b7d4a}
+.zj-dymek b{font:500 21px/1.2 "Cormorant Garamond",serif;color:#1e1a14}
+.zj-dymek span{font-size:13px;color:#7a6548;margin-bottom:8px}
+.zj-dymek a{align-self:center;padding:7px 16px;border-radius:999px;background:#2c3e2d;color:#f8f4ee!important;text-decoration:none;font-size:13px}
+.zj-dymek a:hover{background:#c8a96e;color:#1e1a14!important}
+.zj-lista{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.zj-w{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:10px 16px 10px 10px;border-radius:22px;background:#fff;border:1px solid rgba(155,125,74,.16);text-decoration:none;color:#1e1a14;transition:transform .2s,box-shadow .2s,border-color .2s}
+.zj-w:hover,.zj-w:focus-visible,.zj-w.zj-hl{transform:translateX(3px);border-color:var(--k);box-shadow:0 10px 24px rgba(30,26,20,.08);outline:none}
+.zj-nr{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:#f6f1e8;box-shadow:inset 0 0 0 2px var(--k);font:500 18px/1 "Cormorant Garamond",serif;color:#2c3e2d}
+.zj-m b{display:block;font:500 21px/1.15 "Cormorant Garamond",serif}
+.zj-m small,.zj-r small{font-size:12.5px;color:#7a6548}
+.zj-m em{font-style:normal;color:#9b7d4a;font-weight:500}
+.zj-w:has(.zj-jub){grid-template-columns:auto minmax(0,1fr) auto auto;background:linear-gradient(90deg,#fff 55%,#fbf5e6)}
+.zj-jub{display:flex;flex-direction:column;align-items:center;gap:1px}
+.zj-jub svg{width:56px;height:56px;filter:drop-shadow(0 3px 5px rgba(155,125,74,.35))}
+.zj-jub small{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9b7d4a;font-weight:500}
+.zj-lisc ellipse{fill:#9b7d4a}
+.zj-jub-o{fill:#c8a96e;stroke:#9b7d4a;stroke-width:1.2}
+.zj-jub-r{fill:#fbf3df;stroke:#9b7d4a;stroke-width:.6;stroke-dasharray:1.2 1.2}
+.zj-jub-n{font:600 16px/1 "Cormorant Garamond",serif;fill:#2c3e2d;text-anchor:middle}
+.zj-jub-l{font:600 5.5px/1 Jost,sans-serif;letter-spacing:.12em;fill:#2c3e2d;text-anchor:middle}
+.zj-jub-w{fill:#2c3e2d}
+.zj-dymek .zj-jub{margin:0 auto 4px}
+.zj-pin-jub{box-shadow:0 0 0 3px #c8a96e,0 2px 8px rgba(30,26,20,.35)}
+.zj-r{text-align:right}
+.zj-r b{display:block;font:500 22px/1 "Cormorant Garamond",serif;color:#2c3e2d}
+.zj-r small{color:var(--k);font-weight:500}
+.zj-galeria{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.zj-fot{margin:0;padding:8px 8px 12px;border-radius:24px;background:#fff;border:1px solid rgba(155,125,74,.16)}
+.zj-fot>a{display:block;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#ede8df}
+.zj-fot img{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.12);transition:transform .35s,filter .35s}
+.zj-fot>a:hover img{transform:scale(1.05);filter:none}
+.zj-fot figcaption{display:flex;justify-content:space-between;gap:8px;padding:10px 6px 0;font-size:13.5px;color:#7a6548}
+.zj-fot figcaption a{color:#2c3e2d;text-decoration:none;font-weight:500}
+.zj-fot figcaption a:hover{color:#9b7d4a}
+.zj{padding-bottom:20px}
+@media(max-width:1000px){.zj-galeria{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.zj-uklad{grid-template-columns:1fr}.zj-mapa-r{position:static}.zj-mapa{height:420px}}
+@media(max-width:560px){.zj-galeria{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.zj-fot figcaption{flex-direction:column;gap:0}.zj-nr{width:44px;height:44px;font-size:16px}.zj-m b{font-size:19px}.zj-w{gap:10px;padding-right:12px}.zj-jub svg{width:44px;height:44px}.zj-jub small,.zj-jt{display:none}}
+@media(prefers-reduced-motion:reduce){.zj-w,.zj-pin,.zj-fot img{transition:none}}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}
