@@ -60,7 +60,8 @@
     fetch(el.dataset.osoby).then(function(r){ return r.json(); }).then(function(d){
       var esc = function(t){ return String(t).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
       d.osoby.forEach(function(o){
-        var w = L.polygon(o.p.map(function(poly){ return poly.map(function(ring){ return ring.map(function(pt){ return [d.h + pt[0], pt[1]]; }); }); }), styl0).addTo(m);
+        var w = o.c ? L.circle([d.h + o.c[0], o.c[1]], Object.assign({radius: o.r || 25}, styl0)).addTo(m)
+                    : L.polygon(o.p.map(function(poly){ return poly.map(function(ring){ return ring.map(function(pt){ return [d.h + pt[0], pt[1]]; }); }); }), styl0).addTo(m);
         w.imie = o.n;
         w.bindTooltip(esc(o.n), {sticky:true, direction:'top', className:'zd-dymek-osoba', offset:[0,-8]});
         w.on('mouseover', function(){ if (w !== akt) w.setStyle(stylH); });
