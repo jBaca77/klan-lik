@@ -56,7 +56,9 @@
     // kto jest pod kursorem: najpierw obrys sylwetki, potem najbliższa twarz (pod twarzą liczy się też tułów)
     function ktoTu(ll){
       var pt = [ll.lat, ll.lng], best = null, bd = 1e9;
-      for (var i = 0; i < O.length; i++) { var o = O[i]; if (o.ringi && o.ringi.some(function(r){ return wPoli(pt, r); })) return o; }
+      var traf = null, tp = 1e18;
+      for (var i = 0; i < O.length; i++) { var o = O[i]; if (o.ringi && o.pole < tp && o.ringi.some(function(r){ return wPoli(pt, r); })) { traf = o; tp = o.pole; } }
+      if (traf) return traf;
       O.forEach(function(o){ if (!o.c) return; var dx = (pt[1] - o.c[1]) / o.r, dy = (pt[0] - o.c[0]) / o.r; if (dy < 0) dy /= 3; var d = Math.sqrt(dx*dx + dy*dy); if (d < bd) { bd = d; best = o; } });
       return bd <= 2.2 ? best : null;
     }
@@ -79,7 +81,7 @@
       d.osoby.forEach(function(s){
         var o = {n: s.n};
         if (s.c) { o.c = [d.h + s.c[0], s.c[1]]; o.r = s.r || 25; o.w = L.circle(o.c, Object.assign({radius: o.r}, styl0)).addTo(m); o.srodek = L.latLng(o.c[0] + o.r, o.c[1]); }
-        else { o.ringi = []; var ll = s.p.map(function(poly){ return poly.map(function(ring){ var r = ring.map(function(pt){ return [d.h + pt[0], pt[1]]; }); o.ringi.push(r); return r; }); }); o.w = L.polygon(ll, styl0).addTo(m); var b = o.w.getBounds(); o.srodek = L.latLng(b.getNorth(), b.getCenter().lng); }
+        else { o.ringi = []; var ll = s.p.map(function(poly){ return poly.map(function(ring){ var r = ring.map(function(pt){ return [d.h + pt[0], pt[1]]; }); o.ringi.push(r); return r; }); }); o.w = L.polygon(ll, styl0).addTo(m); var b = o.w.getBounds(); o.pole = o.ringi.reduce(function(a, r){ var p = 0; for (var j = 0, k = r.length - 1; j < r.length; k = j++) p += (r[k][1] + r[j][1]) * (r[k][0] - r[j][0]); return a + Math.abs(p / 2); }, 0); o.srodek = L.latLng(b.getNorth(), b.getCenter().lng); }
         O.push(o);
       });
       if (dl) dl.innerHTML = O.map(function(o){ return o.n; }).filter(function(v,i,a){ return a.indexOf(v) === i; }).sort(function(a,b){ return a.localeCompare(b,'pl'); }).map(function(n){ return '<option value="' + esc(n) + '"></option>'; }).join('');
