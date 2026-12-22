@@ -161,9 +161,11 @@ function status(klasa, tekst){ const s = $('status'); s.className = 'status ' + 
 Promise.all([
   fetch('podpisy-dane.json', {cache: 'no-cache'}).then(r => r.json()),
   fetch('podpisy-ustawienia.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({adres:''})),
-  fetch('../genealogia/drzewo-dane.json').then(r => r.json()).catch(() => ({linie:{}}))
-]).then(([d, u, drz]) => {
-  DANE = d; ADRES = (u && u.adres) || ''; LINIE = Object.values(drz.linie);
+  fetch('../genealogia/drzewo-dane.json').then(r => r.json()).catch(() => ({linie:{}})),
+  // na własnym serwerze zapis leży obok strony; na GitHub Pages PHP nie działa i ta próba nic nie zwróci
+  fetch('podpisy-serwer.php?test=1', {cache: 'no-store'}).then(r => r.json()).then(w => w.ok === true).catch(() => false)
+]).then(([d, u, drz, wlasny]) => {
+  DANE = d; ADRES = (u && u.adres) || (wlasny ? 'podpisy-serwer.php' : ''); LINIE = Object.values(drz.linie);
   $('zjazd').innerHTML = d.zjazdy.map(z => `<option value="${z.nr}">${esc(z.n)} Zjazd · ${esc(z.p)} ${esc(z.d)}${z.osoby ? ' · są już podpisy' : ''}</option>`).join('');
   $('drInne').innerHTML = '<option value="">Wybierz samą gałąź…</option>' + LINIE.filter((l, i) => i).map(l => l.nazwa).concat(INNE).map(n => `<option>${esc(n)}</option>`).join('');
   $('lokalnyOpis').hidden = !!ADRES;

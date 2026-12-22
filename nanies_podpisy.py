@@ -2,9 +2,11 @@
 """
 Przenosi podpisy osób zebrane na stronie narzedzia/podpisy.html na strony zjazdów.
 
-  python3 nanies_podpisy.py            – wszystkie zjazdy, w których są nowe podpisy w chmurze (arkusz Google)
+  python3 nanies_podpisy.py            – wszystkie zjazdy z nowymi podpisami, prosto z serwera
+                                      (jego adres w podpisy-ustawienia.json)
   python3 nanies_podpisy.py 19         – tylko XIX Zjazd
-  python3 nanies_podpisy.py --plik podpisy-zjazd-XIX.json   – z pliku pobranego przyciskiem „Pobierz plik z podpisami”
+  python3 nanies_podpisy.py --plik podpisy-wszystkie.json  – z pliku pobranego z serwera (podpisy-serwer.php?pobierz=1)
+                                                             albo przyciskiem „Pobierz plik z podpisami”
 
 Zapisuje docs/img/zjazdy/…/osoby.json, włącza podpisy na stronie zjazdu i buduje stronę od nowa.
 """
@@ -70,7 +72,9 @@ def main():
     arg = sys.argv[1:]
     dane = json.loads(zbuduj.czytaj(DANE))
     plik = json.loads(zbuduj.czytaj(arg[1])) if len(arg) == 2 and arg[0] == '--plik' else None
-    if not plik:
+    if isinstance(plik, list):  # plik z serwera: lista zmian
+        wszystkie, plik = plik, None
+    elif not plik:
         if len(arg) > 1 or (arg and not arg[0].isdigit()):
             sys.exit(__doc__)
         adres = json.loads(zbuduj.czytaj(USTAWIENIA)).get('adres')

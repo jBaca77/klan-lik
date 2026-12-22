@@ -60,7 +60,15 @@ Potrzebny jest tylko Python 3. Skrypt odświeża też indeks wyszukiwarki (`docs
 Strona robocza: `narzedzia/podpisy.html` (nie ma jej w menu, działa dla każdego, kto ma link; `?zjazd=19` otwiera
 od razu XIX Zjazd). Każdy podpis to imię i nazwisko, miejsce na zdjęciu oraz osoba wskazana na drzewie klanowym (gałąź rodu).
 
-**Włączenie zapisu w chmurze (raz):**
+**Zapis na własnym serwerze** (AWS, serwer domowy, hosting z PHP): nic nie trzeba ustawiać — strona sama wykrywa
+plik `narzedzia/podpisy-serwer.php` leżący obok niej. Serwer z Ubuntu stawia `serwer/instaluj.sh`
+(`sudo bash instaluj.sh podpisy.example.pl`). Zebrane podpisy są w `narzedzia/podpisy-zapis/` na serwerze: nie kasuj
+tego folderu przy wgrywaniu strony. Pobieranie: `podpisy-serwer.php?pobierz=1` (dla `nanies_podpisy.py --plik`)
+albo `podpisy-serwer.php?format=csv` (Excel, z położeniem pinezek).
+
+**Zdjęcia grupowe w wysokiej rozdzielczości:** `python3 podmien_zdjecie.py 19 zdjecie.jpg` — ten sam kadr, pinezki zostają.
+
+**Zapis w arkuszu Google (zamiast własnego serwera):**
 
 1. Utwórz pusty arkusz Google, w nim Rozszerzenia → Apps Script, i wklej cały plik `zrodla/pliki/narzedzia/podpisy-arkusz.gs`.
 2. Wdróż → Nowe wdrożenie → Aplikacja internetowa; Wykonaj jako: Ja; Kto ma dostęp: Każdy. Skopiuj adres kończący się na `/exec`.
