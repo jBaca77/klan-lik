@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Podpisywanie osób na zdjęciach zjazdów — strona robocza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
+<style>
+:root{--zielen:#2c3e2d;--zloto:#c8a96e;--zloto-c:#9b7d4a;--krem:#f8f4ee;--piasek:#f1eadb;--linia:#e8ddd0;--tusz:#1e1a14;--sepia:#7a6548}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--krem);color:var(--tusz);font:16px/1.5 Jost,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--zielen);color:var(--krem);padding:18px 20px 16px}
+header h1{margin:0;font:600 30px/1.1 "Cormorant Garamond",serif}
+header p{margin:6px 0 0;color:#d9ccb2;font-size:14.5px;max-width:900px}
+.pasek{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;padding:14px 20px;background:#fff;border-bottom:1px solid var(--linia)}
+.pasek label{display:flex;flex-direction:column;gap:3px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--zloto-c)}
+select,input[type=text],input[type=search],textarea{font:inherit;font-size:16px;height:42px;padding:0 14px;border-radius:12px;border:1px solid var(--linia);background:#fff;color:var(--tusz)}
+textarea{height:64px;padding:8px 12px;resize:vertical}
+select:focus,input:focus,textarea:focus,button:focus-visible{outline:2px solid var(--zloto);outline-offset:1px}
+#zjazd{min-width:260px}
+.status{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--sepia)}
+.status i{width:10px;height:10px;border-radius:50%;background:#b9a98c;flex:none}
+.status.ok i{background:#4f8a3c}.status.lok i{background:#c8a96e}.status.blad i{background:#b5523f}
+main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:0;height:calc(100vh - 170px);min-height:520px}
+#mapa{background:#e9e2d4;height:100%}
+#mapa.dodaj{cursor:crosshair}
+aside{background:#fff;border-left:1px solid var(--linia);display:flex;flex-direction:column;overflow:hidden}
+.blok{padding:16px 18px;border-bottom:1px solid var(--linia)}
+.blok h2{margin:0 0 6px;font:600 22px/1.2 "Cormorant Garamond",serif;color:var(--zielen)}
+.blok p{margin:0;font-size:14px;color:var(--sepia)}
+.form{display:none;flex-direction:column;gap:10px}
+.form.on{display:flex}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--sepia)}
+.przyciski{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;font-size:15px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--zielen);background:var(--zielen);color:var(--krem);cursor:pointer}
+button.jasny{background:#fff;color:var(--zielen)}
+button.czer{background:#fff;color:#a2402f;border-color:#d9b3a8}
+button:hover{background:var(--zloto);border-color:var(--zloto);color:var(--tusz)}
+button:disabled{opacity:.5;cursor:default}
+.lista{flex:1;overflow:auto;padding:8px 10px 14px}
+.lista-g{display:flex;gap:8px;align-items:center;padding:12px 18px 6px}
+.lista-g input{flex:1;height:38px}
+.lista ol{list-style:none;margin:0;padding:0}
+.lista li button{width:100%;height:auto;min-height:40px;padding:8px 12px;border-radius:12px;border:0;background:none;color:var(--tusz);text-align:left;display:flex;gap:8px;align-items:center}
+.lista li button:hover,.lista li button.akt{background:var(--piasek);color:var(--tusz)}
+.lista li small{margin-left:auto;font-size:12px;color:var(--sepia);white-space:nowrap}
+.kropka{width:22px;height:22px;border-radius:50%;border:3px solid var(--zloto);background:rgba(44,62,45,.35);box-shadow:0 0 0 2px rgba(255,255,255,.85)}
+.kropka.nowa{border-color:#e9d48a;background:rgba(200,169,110,.55)}
+.kropka.akt{border-color:#fff;background:var(--zloto);box-shadow:0 0 0 3px var(--zielen),0 0 0 6px rgba(200,169,110,.6)}
+.leaflet-tooltip.podpis{padding:4px 10px;border-radius:999px;border:0;background:var(--zielen);color:var(--krem);font:500 13px/1.2 Jost,sans-serif;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.leaflet-tooltip.podpis::before{border-top-color:var(--zielen)}
+.uwaga{margin:8px 0 0;padding:10px 12px;border-radius:12px;background:#fbf3df;border:1px solid #ecd9a8;font-size:13.5px;color:#6b5328}
+.zw{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:900px){main{grid-template-columns:1fr;height:auto}#mapa{height:62vh}aside{border-left:0;border-top:1px solid var(--linia)}.lista{max-height:50vh}.status{margin-left:0}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Podpisywanie osób na zdjęciach zjazdów</h1>
+  <p>Strona robocza klanu Ładomirskich i Kraińskich. Wybierz zjazd, wpisz swoje imię, a potem klikaj twarze na zdjęciu grupowym i wpisuj, kto to jest. Istniejące podpisy możesz poprawić: kliknij kropkę albo przeciągnij ją we właściwe miejsce.</p>
+</header>
+
+<div class="pasek">
+  <label>Zjazd<select id="zjazd"></select></label>
+  <label>Twoje imię (kto podpisuje)<input type="text" id="autor" placeholder="np. Marta z Radochowa" maxlength="60" autocomplete="name"></label>
+  <label>Tryb<select id="tryb"><option value="dodaj">Klikanie dodaje osobę</option><option value="patrz">Tylko oglądam</option></select></label>
+  <div class="status" id="status" role="status"><i></i><span>Wczytywanie…</span></div>
+</div>
+
+<main>
+  <div id="mapa" class="dodaj" role="region" aria-label="Zdjęcie grupowe — kliknij twarz, aby dodać podpis"></div>
+  <aside>
+    <div class="blok" id="pomoc">
+      <h2>Jak to działa</h2>
+      <p>1. Kliknij twarz osoby na zdjęciu. 2. Wpisz nazwisko i imię (podpowiedzi pochodzą z drzewa klanowego). 3. Kliknij „Zapisz”. Kółkiem myszy przybliżasz zdjęcie, przeciągając — przesuwasz.</p>
+      <p class="uwaga" id="lokalnyOpis" hidden>Zapis wspólny nie jest jeszcze włączony: podpisy zapisują się tylko w tej przeglądarce. Gdy skończysz, kliknij „Pobierz plik z podpisami” na dole i wyślij plik.</p>
+    </div>
+    <div class="blok form" id="form">
+      <h2 id="formTyt">Nowa osoba</h2>
+      <label>Nazwisko i imię<input type="text" id="nazwa" list="podpowiedzi" maxlength="120" autocomplete="off" placeholder="np. Kowalski Jan"></label>
+      <datalist id="podpowiedzi"></datalist>
+      <label>Uwagi (nieobowiązkowe)<textarea id="uwagi" maxlength="200" placeholder="np. trzyma dziecko na rękach, niepewne"></textarea></label>
+      <div class="przyciski">
+        <button type="button" id="zapisz">Zapisz</button>
+        <button type="button" class="jasny" id="anuluj">Anuluj</button>
+        <button type="button" class="czer" id="usun">Usuń podpis</button>
+      </div>
+      <p id="formInfo"></p>
+    </div>
+    <div class="lista-g">
+      <label class="zw" for="filtr">Szukaj na liście</label>
+      <input type="search" id="filtr" placeholder="Szukaj na liście…">
+      <span id="ile" style="font-size:13px;color:var(--sepia);white-space:nowrap"></span>
+    </div>
+    <div class="lista"><ol id="lista"></ol></div>
+    <div class="blok przyciski" style="border-top:1px solid var(--linia);border-bottom:0">
+      <button type="button" class="jasny" id="wszystkie" aria-pressed="false">Pokaż wszystkie nazwiska</button>
+      <button type="button" class="jasny" id="pobierz">Pobierz plik z podpisami</button>
+    </div>
+  </aside>
+</main>
+
+<script src="../assets/vendor/leaflet/leaflet.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pamiec = {
+  get(k, d){ try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch(e){ return d; } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+};
+let DANE = null, ADRES = '', Z = null, mapa = null, warstwy = null, nakladka = null;
+let osoby = new Map(), wybrana = null, nowyPunkt = null, wszystkie = false;
+
+function status(klasa, tekst){ const s = $('status'); s.className = 'status ' + klasa; s.querySelector('span').textContent = tekst; }
+
+// ---- wczytanie ustawień i listy zjazdów
+Promise.all([
+  fetch('podpisy-dane.json').then(r => r.json()),
+  fetch('podpisy-ustawienia.json').then(r => r.json()).catch(() => ({adres:''}))
+]).then(([d, u]) => {
+  DANE = d; ADRES = (u && u.adres) || '';
+  $('zjazd').innerHTML = d.zjazdy.map(z => `<option value="${z.nr}">${esc(z.n)} Zjazd · ${esc(z.p)} ${esc(z.d)}${z.osoby ? ' · są już podpisy' : ''}</option>`).join('');
+  $('podpowiedzi').innerHTML = d.nazwiska.map(n => `<option value="${esc(n)}"></option>`).join('');
+  $('lokalnyOpis').hidden = !!ADRES;
+  const zap = pamiec.get('podpisy:zjazd', null), q = new URLSearchParams(location.search).get('zjazd');
+  const start = d.zjazdy.find(z => String(z.nr) === (q || String(zap))) || d.zjazdy[0];
+  $('zjazd').value = start.nr; wczytajZjazd(start.nr);
+}).catch(() => status('blad', 'Nie udało się wczytać listy zjazdów'));
+
+$('autor').value = pamiec.get('podpisy:autor', '');
+$('autor').addEventListener('input', () => pamiec.set('podpisy:autor', $('autor').value));
+$('zjazd').addEventListener('change', () => { pamiec.set('podpisy:zjazd', $('zjazd').value); wczytajZjazd(+$('zjazd').value); });
+$('tryb').addEventListener('change', () => $('mapa').classList.toggle('dodaj', $('tryb').value === 'dodaj'));
+
+// ---- zjazd: zdjęcie, podpisy bazowe ze strony, zmiany wspólne
+function srodek(s, h){
+  if (s.c) return {x: s.c[1], y: -s.c[0], r: s.r || 25};
+  let xs = [], ys = []; s.p.forEach(poly => poly[0].forEach(pt => { xs.push(pt[1]); ys.push(-pt[0]); }));
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  return {x: Math.round((x0 + x1) / 2), y: Math.round(y0 + (y1 - y0) * 0.18), r: Math.round(Math.min(40, (x1 - x0) / 3))};
+}
+async function wczytajZjazd(nr){
+  Z = DANE.zjazdy.find(z => z.nr === nr); osoby = new Map(); wybrana = null; zamknijForm();
+  status('', 'Wczytywanie zjazdu…');
+  if (!mapa) {
+    mapa = L.map('mapa', {crs: L.CRS.Simple, minZoom: -5, zoomSnap: .25, zoomDelta: .5, attributionControl: false});
+    warstwy = L.layerGroup().addTo(mapa);
+    mapa.on('click', e => {
+      if ($('tryb').value !== 'dodaj') return;
+      const x = Math.round(e.latlng.lng), y = Math.round(Z.h - e.latlng.lat);
+      if (x < 0 || y < 0 || x > Z.w || y > Z.h) return;
+      zaznacz(null); nowyPunkt = {x, y};
+      rysuj(); otworzForm(null);
+    });
+  }
+  if (nakladka) mapa.removeLayer(nakladka);
+  const b = [[0,0],[Z.h, Z.w]];
+  nakladka = L.imageOverlay(Z.src, b).addTo(mapa);
+  mapa.setMaxBounds(null); mapa.invalidateSize(); mapa.fitBounds(b); mapa.setMinZoom(mapa.getZoom() - .5); mapa.setMaxBounds(L.latLngBounds(b).pad(.15));
+  // podpisy, które są już na stronie zjazdu
+  if (Z.osoby) {
+    try {
+      const d = await fetch(Z.osoby).then(r => r.json());
+      d.osoby.forEach((s, i) => { const c = srodek(s); osoby.set('b' + i, {id: 'b' + i, nazwa: s.n, x: c.x, y: c.y, r: c.r, baza: s, autor: 'strona'}); });
+    } catch(e) {}
+  }
+  // zmiany z tej przeglądarki, które nie trafiły jeszcze do wspólnego zapisu
+  const lok = pamiec.get('podpisy:zmiany:' + nr, []);
+  let wspolne = [];
+  if (ADRES) {
+    try {
+      wspolne = await fetch(ADRES + '?zjazd=' + nr, {redirect: 'follow'}).then(r => r.json());
+      status('ok', 'Zapis wspólny działa · zmian od rodziny: ' + wspolne.length);
+    } catch(e) { status('blad', 'Brak połączenia z zapisem wspólnym — zmiany zostaną w tej przeglądarce'); }
+  } else status('lok', 'Tryb lokalny: podpisy zapisują się w tej przeglądarce');
+  // zmiany sprzed ostatniego przeniesienia podpisów na stronę zjazdu są już w nich zawarte
+  const od = Z.od || '';
+  [...wspolne, ...lok].filter(z => !od || String(z.czas) > od).sort((a, b) => String(a.czas).localeCompare(String(b.czas))).forEach(zastosuj);
+  rysuj();
+}
+function zastosuj(z){
+  if (z.akcja === 'usun') { const o = osoby.get(z.id); if (o) o.usunieta = true; return; }
+  const o = osoby.get(z.id) || {id: z.id};
+  Object.assign(o, {nazwa: z.nazwa || o.nazwa, x: +z.x, y: +z.y, r: +z.r || o.r || 26, autor: z.autor, uwagi: z.uwagi, zmieniona: true, usunieta: false});
+  osoby.set(z.id, o);
+}
+
+// ---- rysowanie kropek i listy
+function rysuj(){
+  warstwy.clearLayers();
+  const widoczne = [...osoby.values()].filter(o => !o.usunieta);
+  widoczne.forEach(o => {
+    const m = L.marker([Z.h - o.y, o.x], {draggable: true, keyboard: true, title: o.nazwa,
+      icon: L.divIcon({className: '', html: `<div class="kropka${o.zmieniona ? ' nowa' : ''}${wybrana === o.id ? ' akt' : ''}"></div>`, iconSize: [22,22], iconAnchor: [11,11]})});
+    m.bindTooltip(esc(o.nazwa), {direction: 'top', offset: [0,-10], className: 'podpis', permanent: wszystkie});
+    m.on('click', ev => { L.DomEvent.stopPropagation(ev); nowyPunkt = null; zaznacz(o.id); otworzForm(o); });
+    m.on('dragend', () => { const p = m.getLatLng(); nowyPunkt = {x: Math.round(p.lng), y: Math.round(Z.h - p.lat)}; zaznacz(o.id); otworzForm(o, true); });
+    m.addTo(warstwy);
+  });
+  if (nowyPunkt && !wybrana) L.marker([Z.h - nowyPunkt.y, nowyPunkt.x], {icon: L.divIcon({className: '', html: '<div class="kropka akt"></div>', iconSize: [22,22], iconAnchor: [11,11]}), interactive: false}).addTo(warstwy);
+  const q = $('filtr').value.trim().toLowerCase();
+  const lista = widoczne.filter(o => !q || o.nazwa.toLowerCase().includes(q)).sort((a, b) => a.nazwa.localeCompare(b.nazwa, 'pl'));
+  $('ile').textContent = widoczne.length + ' podpisanych';
+  $('lista').innerHTML = lista.map(o => `<li><button type="button" data-id="${esc(o.id)}" class="${wybrana === o.id ? 'akt' : ''}">${esc(o.nazwa)}<small>${o.zmieniona ? esc(o.autor || 'nowy') : ''}</small></button></li>`).join('') || '<li style="padding:10px 12px;color:var(--sepia)">Brak podpisów — kliknij twarz na zdjęciu.</li>';
+}
+$('lista').addEventListener('click', e => {
+  const b = e.target.closest('button[data-id]'); if (!b) return;
+  const o = osoby.get(b.dataset.id); nowyPunkt = null; zaznacz(o.id); otworzForm(o);
+  mapa.flyTo([Z.h - o.y, o.x], Math.max(mapa.getZoom(), mapa.getMinZoom() + 2), {duration: .5});
+});
+$('filtr').addEventListener('input', rysuj);
+$('wszystkie').addEventListener('click', () => { wszystkie = !wszystkie; $('wszystkie').setAttribute('aria-pressed', wszystkie); $('wszystkie').textContent = wszystkie ? 'Ukryj nazwiska' : 'Pokaż wszystkie nazwiska'; rysuj(); });
+function zaznacz(id){ wybrana = id; rysuj(); }
+
+// ---- formularz
+function otworzForm(o, przesunieta){
+  $('form').classList.add('on'); $('pomoc').hidden = true;
+  $('formTyt').textContent = o ? (przesunieta ? 'Przesunięto: ' + o.nazwa : 'Popraw podpis') : 'Nowa osoba';
+  $('nazwa').value = o ? o.nazwa : ''; $('uwagi').value = o && o.uwagi ? o.uwagi : '';
+  $('usun').hidden = !o; $('formInfo').textContent = przesunieta ? 'Kliknij „Zapisz”, aby zachować nowe miejsce.' : '';
+  setTimeout(() => $('nazwa').focus(), 30);
+}
+function zamknijForm(){ $('form').classList.remove('on'); $('pomoc').hidden = false; nowyPunkt = null; }
+$('anuluj').addEventListener('click', () => { zamknijForm(); wybrana = null; if (Z) wczytajZjazd(Z.nr); });
+$('nazwa').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('zapisz').click(); } });
+$('zapisz').addEventListener('click', () => {
+  const nazwa = $('nazwa').value.trim().replace(/\s+/g, ' ');
+  if (!nazwa) { $('formInfo').textContent = 'Wpisz nazwisko i imię.'; $('nazwa').focus(); return; }
+  const o = wybrana ? osoby.get(wybrana) : null;
+  const p = nowyPunkt || (o && {x: o.x, y: o.y});
+  if (!p) return;
+  zapiszZmiane({akcja: o ? 'zmien' : 'dodaj', id: o ? o.id : 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), nazwa, x: p.x, y: p.y, r: o ? o.r : 26, uwagi: $('uwagi').value.trim()});
+});
+$('usun').addEventListener('click', () => {
+  const o = wybrana && osoby.get(wybrana); if (!o) return;
+  zapiszZmiane({akcja: 'usun', id: o.id, nazwa: o.nazwa, x: o.x, y: o.y, r: o.r, uwagi: ''});
+});
+
+// ---- zapis: wspólny arkusz, a bez niego (lub bez sieci) ta przeglądarka
+async function zapiszZmiane(z){
+  z.zjazd = Z.nr; z.autor = $('autor').value.trim() || 'bez podpisu'; z.czas = new Date().toISOString();
+  const klucz = 'podpisy:zmiany:' + Z.nr, lok = pamiec.get(klucz, []);
+  zastosuj(z); wybrana = null; zamknijForm(); rysuj();
+  if (ADRES) {
+    try {
+      await fetch(ADRES, {method: 'POST', body: JSON.stringify(z)}).then(r => r.json()).then(w => { if (!w.ok) throw new Error(w.blad); })
+        .catch(async err => { await fetch(ADRES, {method: 'POST', mode: 'no-cors', body: JSON.stringify(z)}); });
+      status('ok', 'Zapisano: ' + z.nazwa); return;
+    } catch(e) { status('blad', 'Nie udało się wysłać — zmiana została w tej przeglądarce'); }
+  } else status('lok', 'Zapisano w tej przeglądarce: ' + z.nazwa);
+  lok.push(z); pamiec.set(klucz, lok);
+}
+
+// ---- plik do wysłania: ten sam układ, co na stronach zjazdów
+$('pobierz').addEventListener('click', () => {
+  if (!Z) return;
+  const lista = [...osoby.values()].filter(o => !o.usunieta).map(o => (o.baza && !o.zmieniona) ? o.baza : {n: o.nazwa, c: [-o.y, o.x], r: o.r || 26, autor: o.autor, uwagi: o.uwagi || undefined});
+  const plik = {zjazd: Z.n, w: Z.w, h: Z.h, osoby: lista, zmiany: pamiec.get('podpisy:zmiany:' + Z.nr, [])};
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(plik, null, 1)], {type: 'application/json'}));
+  a.download = 'podpisy-zjazd-' + Z.n + '.json'; document.body.appendChild(a); a.click(); a.remove();
+});
+}
+</script>
+</body>
+</html>

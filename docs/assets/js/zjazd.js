@@ -44,36 +44,49 @@
     el.addEventListener('wheel', function(e){ e.preventDefault(); }, {passive:false});
     if (el.dataset.osoby) podpisz(m, el);
   });
-  // podpisane osoby na zdjęciu grupowym: obrysy, dymek z imieniem, wyszukiwarka
+  // podpisane osoby na zdjęciu grupowym: trafienie w sylwetkę albo w okolicę twarzy, dymek z imieniem, wyszukiwarka
   function podpisz(m, el){
     var pole = document.getElementById('zdOsoba'), szuk = document.getElementById('zdSzukaj'), dl = document.getElementById('zdOsobyLista');
-    var styl0 = {stroke:false, fillOpacity:0, fillColor:'#c8a96e'};
-    var stylH = {stroke:true, color:'#c8a96e', weight:2.5, opacity:1, dashArray:'', fill:true, fillOpacity:.12};
-    var stylA = {stroke:true, color:'#e8c87a', weight:3.5, opacity:1, dashArray:'6 5', fill:true, fillOpacity:.18};
-    var akt = null, warstwy = [];
-    function wybierz(w, przybliz){
-      if (akt && akt !== w) akt.setStyle(styl0);
-      akt = w; w.setStyle(stylA); w.bringToFront();
-      pole.textContent = w.imie;
-      if (przybliz) m.flyToBounds(w.getBounds(), {padding:[60,60], maxZoom: m.getMinZoom() + 2, duration:.6});
+    var styl0 = {stroke:false, fill:true, fillOpacity:0, interactive:false};
+    var stylH = {stroke:true, color:'#c8a96e', weight:2.5, opacity:1, dashArray:null, fill:true, fillColor:'#c8a96e', fillOpacity:.14};
+    var stylA = {stroke:true, color:'#e8c87a', weight:3.5, opacity:1, dashArray:'6 5', fill:true, fillColor:'#c8a96e', fillOpacity:.2};
+    var O = [], akt = null, nad = null, tip = L.tooltip({direction:'top', className:'zd-dymek-osoba', offset:[0,-6]});
+    var esc = function(t){ return String(t).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+    function wPoli(pt, ring){ var x = pt[1], y = pt[0], w = false; for (var i = 0, k = ring.length - 1; i < ring.length; k = i++) { var yi = ring[i][0], xi = ring[i][1], yk = ring[k][0], xk = ring[k][1]; if (((yi > y) !== (yk > y)) && (x < (xk - xi) * (y - yi) / (yk - yi) + xi)) w = !w; } return w; }
+    // kto jest pod kursorem: najpierw obrys sylwetki, potem najbliższa twarz (pod twarzą liczy się też tułów)
+    function ktoTu(ll){
+      var pt = [ll.lat, ll.lng], best = null, bd = 1e9;
+      for (var i = 0; i < O.length; i++) { var o = O[i]; if (o.ringi && o.ringi.some(function(r){ return wPoli(pt, r); })) return o; }
+      O.forEach(function(o){ if (!o.c) return; var dx = (pt[1] - o.c[1]) / o.r, dy = (pt[0] - o.c[0]) / o.r; if (dy < 0) dy /= 3; var d = Math.sqrt(dx*dx + dy*dy); if (d < bd) { bd = d; best = o; } });
+      return bd <= 2.2 ? best : null;
     }
+    function styl(o){ if (o) o.w.setStyle(o === akt ? stylA : (o === nad ? stylH : styl0)); }
+    function pokaz(o, ll){
+      if (nad === o) { if (o && ll) tip.setLatLng(ll); return; }
+      var stary = nad; nad = o; styl(stary); styl(o);
+      el.style.cursor = o ? 'pointer' : '';
+      if (o) { tip.setContent(esc(o.n)).setLatLng(ll || o.srodek); if (!m.hasLayer(tip)) tip.addTo(m); } else if (m.hasLayer(tip)) m.removeLayer(tip);
+    }
+    function wybierz(o, przybliz){
+      var stary = akt; akt = o; styl(stary); styl(o); o.w.bringToFront();
+      pole.textContent = o.n;
+      if (przybliz) m.flyToBounds(o.w.getBounds(), {padding:[80,80], maxZoom: m.getMinZoom() + 2, duration:.6});
+    }
+    m.on('mousemove', function(e){ pokaz(ktoTu(e.latlng), e.latlng); });
+    m.on('mouseout', function(){ pokaz(null); });
+    m.on('click', function(e){ var o = ktoTu(e.latlng); if (o) { wybierz(o, false); pokaz(o, e.latlng); } });
     fetch(el.dataset.osoby).then(function(r){ return r.json(); }).then(function(d){
-      var esc = function(t){ return String(t).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
-      d.osoby.forEach(function(o){
-        var w = o.c ? L.circle([d.h + o.c[0], o.c[1]], Object.assign({radius: o.r || 25}, styl0)).addTo(m)
-                    : L.polygon(o.p.map(function(poly){ return poly.map(function(ring){ return ring.map(function(pt){ return [d.h + pt[0], pt[1]]; }); }); }), styl0).addTo(m);
-        w.imie = o.n;
-        w.bindTooltip(esc(o.n), {sticky:true, direction:'top', className:'zd-dymek-osoba', offset:[0,-8]});
-        w.on('mouseover', function(){ if (w !== akt) w.setStyle(stylH); });
-        w.on('mouseout', function(){ if (w !== akt) w.setStyle(styl0); });
-        w.on('click', function(){ wybierz(w, false); });
-        warstwy.push(w);
+      d.osoby.forEach(function(s){
+        var o = {n: s.n};
+        if (s.c) { o.c = [d.h + s.c[0], s.c[1]]; o.r = s.r || 25; o.w = L.circle(o.c, Object.assign({radius: o.r}, styl0)).addTo(m); o.srodek = L.latLng(o.c[0] + o.r, o.c[1]); }
+        else { o.ringi = []; var ll = s.p.map(function(poly){ return poly.map(function(ring){ var r = ring.map(function(pt){ return [d.h + pt[0], pt[1]]; }); o.ringi.push(r); return r; }); }); o.w = L.polygon(ll, styl0).addTo(m); var b = o.w.getBounds(); o.srodek = L.latLng(b.getNorth(), b.getCenter().lng); }
+        O.push(o);
       });
-      if (dl) dl.innerHTML = warstwy.map(function(w){ return w.imie; }).filter(function(v,i,a){ return a.indexOf(v) === i; }).sort(function(a,b){ return a.localeCompare(b,'pl'); }).map(function(n){ return '<option value="' + esc(n) + '"></option>'; }).join('');
+      if (dl) dl.innerHTML = O.map(function(o){ return o.n; }).filter(function(v,i,a){ return a.indexOf(v) === i; }).sort(function(a,b){ return a.localeCompare(b,'pl'); }).map(function(n){ return '<option value="' + esc(n) + '"></option>'; }).join('');
       if (szuk) szuk.addEventListener('change', function(){
         var q = szuk.value.trim().toLowerCase(); if (!q) return;
-        var tr = warstwy.filter(function(w){ return w.imie.toLowerCase() === q; });
-        if (!tr.length) tr = warstwy.filter(function(w){ return w.imie.toLowerCase().indexOf(q) > -1; });
+        var tr = O.filter(function(o){ return o.n.toLowerCase() === q; });
+        if (!tr.length) tr = O.filter(function(o){ return o.n.toLowerCase().indexOf(q) > -1; });
         if (tr.length) { wybierz(tr[0], true); el.scrollIntoView({block:'nearest', behavior:'smooth'}); } else pole.textContent = 'nie znaleziono: ' + szuk.value;
       });
     }).catch(function(){ if (pole) pole.textContent = 'nie udało się wczytać podpisów'; });
