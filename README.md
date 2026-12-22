@@ -55,6 +55,22 @@ python3 zbuduj.py
 
 Potrzebny jest tylko Python 3. Skrypt odświeża też indeks wyszukiwarki (`docs/szukaj-indeks.json`).
 
+## Podpisywanie osób na zdjęciach zjazdów
+
+Strona robocza: `narzedzia/podpisy.html` (nie ma jej w menu, działa dla każdego, kto ma link; `?zjazd=19` otwiera
+od razu XIX Zjazd). Każdy podpis to imię i nazwisko, miejsce na zdjęciu oraz osoba wskazana na drzewie klanowym (gałąź rodu).
+
+**Włączenie zapisu w chmurze (raz):**
+
+1. Utwórz pusty arkusz Google, w nim Rozszerzenia → Apps Script, i wklej cały plik `zrodla/pliki/narzedzia/podpisy-arkusz.gs`.
+2. Wdróż → Nowe wdrożenie → Aplikacja internetowa; Wykonaj jako: Ja; Kto ma dostęp: Każdy. Skopiuj adres kończący się na `/exec`.
+3. Wpisz ten adres w `zrodla/pliki/narzedzia/podpisy-ustawienia.json`: `{"adres": "https://script.google.com/…/exec"}`
+   i zbuduj stronę.
+
+**Przeniesienie zebranych podpisów na strony zjazdów:** `python3 nanies_podpisy.py` (wszystkie zjazdy) albo
+`python3 nanies_podpisy.py 19` (jeden). Skrypt pobiera podpisy z chmury, zapisuje `osoby.json` przy zdjęciu,
+włącza podpisy na stronie zjazdu i buduje stronę.
+
 ## Publikacja (GitHub Pages)
 
 Settings → Pages → *Build and deployment*: **Deploy from a branch**, gałąź `main`, folder **`/docs`**.

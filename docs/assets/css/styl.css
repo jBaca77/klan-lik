@@ -1305,3 +1305,14 @@ html body .mapa-punkty{margin:24px 0 8px}
 html body .mapa-lista{margin:12px 0 24px 1.2em;font-size:15px;line-height:1.7}
 html body .mapa-lista a{color:inherit;text-decoration:underline;text-decoration-color:#c8a96e;text-underline-offset:3px}
 html body .mapa-uwaga{font-size:13px;color:#7a6548;font-style:italic}
+
+/* Drzewo klanowe jako okno wyboru osoby (narzedzia/podpisy.html) */
+.dk-wybor .naglowek,.dk-wybor .stopka,.dk-wybor .mj-nav,.dk-wybor .dk-stopka{display:none}
+.dk-wybor .dk-pasek{margin:8px 10px 0}
+.dk-wybor .dk-linie{margin-top:12px}
+.dk-wybor .dk-ramka{margin-bottom:45vh}
+.dk-wyb{display:flex;flex-direction:column;gap:8px;margin:14px 0 4px}
+.dk-wyb button{min-height:44px;padding:8px 18px;border-radius:22px;border:1px solid #2c3e2d;background:#fff;color:#2c3e2d;font:inherit;font-size:15px;line-height:1.25;cursor:pointer}
+.dk-wyb button.dk-wyb-g{background:#2c3e2d;color:#f8f4ee}
+.dk-wyb button:hover{background:#c8a96e;border-color:#c8a96e;color:#1e1a14}
+.dk-os.dk-zaj::after{content:'✓ na zdjęciu';position:absolute;right:6px;top:-8px;padding:1px 8px;border-radius:999px;background:#4f8a3c;color:#fff;font-size:11px}

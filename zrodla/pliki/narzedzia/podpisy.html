@@ -54,14 +54,35 @@ button:disabled{opacity:.5;cursor:default}
 .leaflet-tooltip.podpis{padding:4px 10px;border-radius:999px;border:0;background:var(--zielen);color:var(--krem);font:500 13px/1.2 Jost,sans-serif;box-shadow:0 4px 12px rgba(0,0,0,.25)}
 .leaflet-tooltip.podpis::before{border-top-color:var(--zielen)}
 .uwaga{margin:8px 0 0;padding:10px 12px;border-radius:12px;background:#fbf3df;border:1px solid #ecd9a8;font-size:13.5px;color:#6b5328}
+.dwa{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dwa input{width:100%}
+.galaz{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:14px;background:#fbf3df;border:1px solid #ecd9a8;font-size:14px;line-height:1.35}
+.galaz.ok{background:#eef4e9;border-color:#c4d8b6}
+.galaz b{display:block;font-weight:500;font-size:15px}
+.kr{display:inline-block;flex:none;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.blok p.zapisano{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:#eef4e9;border:1px solid #c4d8b6;color:#2f5423}
+#formInfo:empty{display:none}
+#formInfo.zle{color:#a2402f}
+dialog#drzewo{width:min(1400px,96vw);height:94vh;height:94dvh;max-width:none;max-height:none;padding:0;border:0;border-radius:22px;background:var(--krem);color:var(--tusz);overflow:hidden}
+dialog#drzewo[open]{display:flex;flex-direction:column}
+dialog#drzewo::backdrop{background:rgba(30,26,20,.55)}
+.dr-gora,.dr-dol{display:flex;align-items:center;gap:10px 14px;padding:10px 16px;background:#fff;flex:none}
+.dr-gora{border-bottom:1px solid var(--linia)}.dr-dol{border-top:1px solid var(--linia);flex-wrap:wrap;font-size:14.5px}
+.dr-gora h2{flex:1;margin:0;font:600 22px/1.15 "Cormorant Garamond",serif;color:var(--zielen)}
+.dr-okno{flex:1;position:relative;min-height:0}
+.dr-okno iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#drCzeka{padding:24px;color:var(--sepia)}
 .zw{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media(max-width:900px){main{grid-template-columns:1fr;height:auto}#mapa{height:62vh}aside{border-left:0;border-top:1px solid var(--linia)}.lista{max-height:50vh}.status{margin-left:0}}
+@media(max-width:900px){main{grid-template-columns:1fr;height:auto}#mapa{height:62vh}aside{border-left:0;border-top:1px solid var(--linia)}.lista{max-height:50vh}.status{margin-left:0}
+.form.on{position:fixed;left:0;right:0;bottom:0;z-index:1100;max-height:66vh;overflow:auto;background:#fff;border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgba(30,26,20,.28)}
+#formPrzyciski{position:sticky;bottom:-16px;padding:8px 0;background:#fff}
+dialog#drzewo{width:100vw;height:100vh;height:100dvh;border-radius:0}.dr-gora h2{font-size:19px}.dr-dol select{flex:1;max-width:100%}}
 </style>
 </head>
 <body>
 <header>
   <h1>Podpisywanie osób na zdjęciach zjazdów</h1>
-  <p>Strona robocza klanu Ładomirskich i Kraińskich. Wybierz zjazd, wpisz swoje imię, a potem klikaj twarze na zdjęciu grupowym i wpisuj, kto to jest. Istniejące podpisy możesz poprawić: kliknij kropkę albo przeciągnij ją we właściwe miejsce.</p>
+  <p>Strona robocza klanu Ładomirskich i Kraińskich. Wybierz zjazd, wpisz swoje imię, a potem klikaj twarze na zdjęciu grupowym: swoją, bliskich i każdej osoby, którą rozpoznajesz. Przy każdej wpisz imię i nazwisko i wskaż ją na drzewie klanowym. Istniejące podpisy możesz poprawić: kliknij kropkę albo przeciągnij ją we właściwe miejsce.</p>
 </header>
 
 <div class="pasek">
@@ -76,20 +97,27 @@ button:disabled{opacity:.5;cursor:default}
   <aside>
     <div class="blok" id="pomoc">
       <h2>Jak to działa</h2>
-      <p>1. Kliknij twarz osoby na zdjęciu. 2. Wpisz nazwisko i imię (podpowiedzi pochodzą z drzewa klanowego). 3. Kliknij „Zapisz”. Kółkiem myszy przybliżasz zdjęcie, przeciągając — przesuwasz.</p>
+      <p class="zapisano" id="zapisano" role="status" hidden></p>
+      <p>1. Kliknij twarz osoby na zdjęciu. 2. Wpisz imię i nazwisko. 3. Wskaż tę osobę na drzewie, żeby potwierdzić gałąź rodu. 4. Kliknij „Zapisz” i od razu klikaj następną twarz — możesz podpisać dowolnie wiele osób. Kółkiem myszy przybliżasz zdjęcie, przeciągając — przesuwasz.</p>
       <p class="uwaga" id="lokalnyOpis" hidden>Zapis wspólny nie jest jeszcze włączony: podpisy zapisują się tylko w tej przeglądarce. Gdy skończysz, kliknij „Pobierz plik z podpisami” na dole i wyślij plik.</p>
     </div>
     <div class="blok form" id="form">
       <h2 id="formTyt">Nowa osoba</h2>
-      <label>Nazwisko i imię<input type="text" id="nazwa" list="podpowiedzi" maxlength="120" autocomplete="off" placeholder="np. Kowalski Jan"></label>
-      <datalist id="podpowiedzi"></datalist>
+      <div class="dwa">
+        <label>Imię<input type="text" id="imie" maxlength="50" autocomplete="off" placeholder="np. Jan"></label>
+        <label>Nazwisko<input type="text" id="nazwisko" maxlength="68" autocomplete="off" placeholder="np. Kowalski"></label>
+      </div>
+      <div class="galaz" id="galaz">
+        <div id="galazOpis"></div>
+        <button type="button" class="jasny" id="wskaz">Wskaż na drzewie</button>
+      </div>
       <label>Uwagi (nieobowiązkowe)<textarea id="uwagi" maxlength="200" placeholder="np. trzyma dziecko na rękach, niepewne"></textarea></label>
-      <div class="przyciski">
+      <div class="przyciski" id="formPrzyciski">
         <button type="button" id="zapisz">Zapisz</button>
         <button type="button" class="jasny" id="anuluj">Anuluj</button>
         <button type="button" class="czer" id="usun">Usuń podpis</button>
       </div>
-      <p id="formInfo"></p>
+      <p id="formInfo" role="status"></p>
     </div>
     <div class="lista-g">
       <label class="zw" for="filtr">Szukaj na liście</label>
@@ -104,93 +132,127 @@ button:disabled{opacity:.5;cursor:default}
   </aside>
 </main>
 
+<dialog id="drzewo" aria-label="Wskaż osobę na drzewie klanowym">
+  <div class="dr-gora"><h2 id="drTyt">Wskaż osobę na drzewie</h2><button type="button" class="jasny" id="drZamknij">Zamknij</button></div>
+  <div class="dr-okno"><p id="drCzeka">Wczytywanie drzewa…</p><iframe id="drRamka" title="Drzewo klanowe"></iframe></div>
+  <div class="dr-dol"><label for="drInne">Nie ma tej osoby na drzewie?</label><select id="drInne"></select></div>
+</dialog>
+
 <script src="../assets/vendor/leaflet/leaflet.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
 const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const zapas = {}; // gdy przeglądarka blokuje pamięć (np. tryb prywatny), dane żyją do zamknięcia karty
 const pamiec = {
-  get(k, d){ try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch(e){ return d; } },
-  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+  get(k, d){ if (k in zapas) return JSON.parse(zapas[k]); try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch(e){ return d; } },
+  set(k, v){ const s = JSON.stringify(v); try { localStorage.setItem(k, s); delete zapas[k]; } catch(e){ zapas[k] = s; } }
 };
-let DANE = null, ADRES = '', Z = null, mapa = null, warstwy = null, nakladka = null;
-let osoby = new Map(), wybrana = null, nowyPunkt = null, wszystkie = false;
+let DANE = null, ADRES = '', LINIE = [], Z = null, mapa = null, warstwy = null, nakladka = null;
+let baza = [], wspolne = [], potwierdzone = [], osoby = new Map(), wybrana = null, nowyPunkt = null, drzewko = null, poczatek = null, wszystkie = false;
+const INNE = ['Gość spoza rodziny', 'Nie wiem, z której gałęzi'];
+const los = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const kluczZmian = nr => 'podpisy:zmiany:' + nr;
+const kolor = g => { const l = LINIE.find(x => x.nazwa === g); return l ? l.kolor : '#b9a98c'; };
 
 function status(klasa, tekst){ const s = $('status'); s.className = 'status ' + klasa; s.querySelector('span').textContent = tekst; }
 
-// ---- wczytanie ustawień i listy zjazdów
+// ---- wczytanie ustawień, listy zjazdów i gałęzi rodu
 Promise.all([
-  fetch('podpisy-dane.json').then(r => r.json()),
-  fetch('podpisy-ustawienia.json').then(r => r.json()).catch(() => ({adres:''}))
-]).then(([d, u]) => {
-  DANE = d; ADRES = (u && u.adres) || '';
+  fetch('podpisy-dane.json', {cache: 'no-cache'}).then(r => r.json()),
+  fetch('podpisy-ustawienia.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({adres:''})),
+  fetch('../genealogia/drzewo-dane.json').then(r => r.json()).catch(() => ({linie:{}}))
+]).then(([d, u, drz]) => {
+  DANE = d; ADRES = (u && u.adres) || ''; LINIE = Object.values(drz.linie);
   $('zjazd').innerHTML = d.zjazdy.map(z => `<option value="${z.nr}">${esc(z.n)} Zjazd · ${esc(z.p)} ${esc(z.d)}${z.osoby ? ' · są już podpisy' : ''}</option>`).join('');
-  $('podpowiedzi').innerHTML = d.nazwiska.map(n => `<option value="${esc(n)}"></option>`).join('');
+  $('drInne').innerHTML = '<option value="">Wybierz samą gałąź…</option>' + LINIE.filter((l, i) => i).map(l => l.nazwa).concat(INNE).map(n => `<option>${esc(n)}</option>`).join('');
   $('lokalnyOpis').hidden = !!ADRES;
+  // zmiany zapisane w starszej wersji strony nie mają numeru zmiany
+  d.zjazdy.forEach(z => { const k = pamiec.get(kluczZmian(z.nr), []); if (k.some(x => !x.zm)) { k.forEach(x => { x.zm = x.zm || los('z'); }); pamiec.set(kluczZmian(z.nr), k); } });
   const zap = pamiec.get('podpisy:zjazd', null), q = new URLSearchParams(location.search).get('zjazd');
   const start = d.zjazdy.find(z => String(z.nr) === (q || String(zap))) || d.zjazdy[0];
-  $('zjazd').value = start.nr; wczytajZjazd(start.nr);
+  $('zjazd').value = start.nr; wczytajZjazd(start.nr).then(wyslij);
 }).catch(() => status('blad', 'Nie udało się wczytać listy zjazdów'));
 
 $('autor').value = pamiec.get('podpisy:autor', '');
 $('autor').addEventListener('input', () => pamiec.set('podpisy:autor', $('autor').value));
-$('zjazd').addEventListener('change', () => { pamiec.set('podpisy:zjazd', $('zjazd').value); wczytajZjazd(+$('zjazd').value); });
+$('zjazd').addEventListener('change', () => {
+  const nr = +$('zjazd').value; pamiec.set('podpisy:zjazd', nr);
+  history.replaceState(null, '', '?zjazd=' + nr); // skopiowany adres otwiera to samo zdjęcie
+  wczytajZjazd(nr);
+});
 $('tryb').addEventListener('change', () => $('mapa').classList.toggle('dodaj', $('tryb').value === 'dodaj'));
 
 // ---- zjazd: zdjęcie, podpisy bazowe ze strony, zmiany wspólne
-function srodek(s, h){
+function srodek(s){
   if (s.c) return {x: s.c[1], y: -s.c[0], r: s.r || 25};
   let xs = [], ys = []; s.p.forEach(poly => poly[0].forEach(pt => { xs.push(pt[1]); ys.push(-pt[0]); }));
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
   return {x: Math.round((x0 + x1) / 2), y: Math.round(y0 + (y1 - y0) * 0.18), r: Math.round(Math.min(40, (x1 - x0) / 3))};
 }
 async function wczytajZjazd(nr){
-  Z = DANE.zjazdy.find(z => z.nr === nr); osoby = new Map(); wybrana = null; zamknijForm();
+  const T = Z = DANE.zjazdy.find(z => z.nr === nr);
+  baza = []; wspolne = []; potwierdzone = []; osoby = new Map(); wybrana = null; $('zapisano').hidden = true; zamknijForm();
   status('', 'Wczytywanie zjazdu…');
   if (!mapa) {
     mapa = L.map('mapa', {crs: L.CRS.Simple, minZoom: -5, zoomSnap: .25, zoomDelta: .5, attributionControl: false});
     warstwy = L.layerGroup().addTo(mapa);
-    mapa.on('click', e => {
-      if ($('tryb').value !== 'dodaj') return;
-      const x = Math.round(e.latlng.lng), y = Math.round(Z.h - e.latlng.lat);
-      if (x < 0 || y < 0 || x > Z.w || y > Z.h) return;
-      zaznacz(null); nowyPunkt = {x, y};
-      rysuj(); otworzForm(null);
-    });
+    mapa.on('click', klikZdjecie);
   }
   if (nakladka) mapa.removeLayer(nakladka);
   const b = [[0,0],[Z.h, Z.w]];
   nakladka = L.imageOverlay(Z.src, b).addTo(mapa);
-  mapa.setMaxBounds(null); mapa.invalidateSize(); mapa.fitBounds(b); mapa.setMinZoom(mapa.getZoom() - .5); mapa.setMaxBounds(L.latLngBounds(b).pad(.15));
+  mapa.setMaxBounds(null); mapa.setMinZoom(-5); mapa.invalidateSize(); mapa.fitBounds(b, {animate: false}); mapa.setMinZoom(mapa.getZoom() - .5); mapa.setMaxBounds(L.latLngBounds(b).pad(.15));
+  rysuj();
   // podpisy, które są już na stronie zjazdu
-  if (Z.osoby) {
-    try {
-      const d = await fetch(Z.osoby).then(r => r.json());
-      d.osoby.forEach((s, i) => { const c = srodek(s); osoby.set('b' + i, {id: 'b' + i, nazwa: s.n, x: c.x, y: c.y, r: c.r, baza: s, autor: 'strona'}); });
-    } catch(e) {}
+  if (T.osoby) {
+    const d = await fetch(T.osoby, {cache: 'no-cache'}).then(r => r.json()).catch(() => null);
+    if (T !== Z) return;
+    if (d) baza = d.osoby; else { status('blad', 'Nie udało się wczytać podpisów tego zjazdu — odśwież stronę'); return; }
   }
-  // zmiany z tej przeglądarki, które nie trafiły jeszcze do wspólnego zapisu
-  const lok = pamiec.get('podpisy:zmiany:' + nr, []);
-  let wspolne = [];
-  if (ADRES) {
-    try {
-      wspolne = await fetch(ADRES + '?zjazd=' + nr, {redirect: 'follow'}).then(r => r.json());
-      status('ok', 'Zapis wspólny działa · zmian od rodziny: ' + wspolne.length);
-    } catch(e) { status('blad', 'Brak połączenia z zapisem wspólnym — zmiany zostaną w tej przeglądarce'); }
-  } else status('lok', 'Tryb lokalny: podpisy zapisują się w tej przeglądarce');
-  // zmiany sprzed ostatniego przeniesienia podpisów na stronę zjazdu są już w nich zawarte
-  const od = Z.od || '';
-  [...wspolne, ...lok].filter(z => !od || String(z.czas) > od).sort((a, b) => String(a.czas).localeCompare(String(b.czas))).forEach(zastosuj);
+  przelicz();
+  await pobierzWspolne();
+}
+async function pobierzWspolne(){
+  const T = Z;
+  if (!ADRES) { status('lok', 'Tryb lokalny: podpisy zapisują się w tej przeglądarce'); return; }
+  try {
+    const w = await fetch(ADRES + '?zjazd=' + T.nr, {redirect: 'follow', cache: 'no-store'}).then(r => r.json());
+    if (T !== Z) return;
+    if (!Array.isArray(w)) throw new Error('zła odpowiedź');
+    wspolne = w; const s = new Set(w.map(x => x.zm)); potwierdzone = potwierdzone.filter(x => !s.has(x.zm));
+    if (ileCzeka()) stanKolejki(); else status('ok', 'Zapis w chmurze działa · zmian od rodziny: ' + (wspolne.length + potwierdzone.length));
+    przelicz();
+  } catch(e) { if (T === Z) status('blad', 'Brak połączenia z chmurą — podpisy czekają w tej przeglądarce i wyślą się same'); }
+}
+// stan osób = podpisy ze strony + zmiany z chmury + zmiany z tej przeglądarki, które jeszcze czekają na wysłanie
+function przelicz(){
+  osoby = new Map();
+  baza.forEach((s, i) => { const c = srodek(s), id = s.id || 'b' + i; osoby.set(id, {id, nazwa: s.n, x: c.x, y: c.y, r: c.r, baza: s, bx: c.x, by: c.y, autor: 'strona', galaz: s.galaz || '', drzewo: s.drzewo == null ? '' : String(s.drzewo), kto: s.kto || '', drzewoNazwa: s.drzewoNazwa || ''}); });
+  const od = Z.od || ''; // zmiany sprzed ostatniego przeniesienia podpisów na stronę zjazdu są już w nich zawarte
+  wspolne.filter(z => !od || String(z.czas) > od).sort((a, b) => String(a.czas).localeCompare(String(b.czas))).concat(potwierdzone, pamiec.get(kluczZmian(Z.nr), [])).forEach(zastosuj);
+  if (wybrana && !osoby.has(wybrana)) wybrana = null;
   rysuj();
 }
 function zastosuj(z){
   if (z.akcja === 'usun') { const o = osoby.get(z.id); if (o) o.usunieta = true; return; }
   const o = osoby.get(z.id) || {id: z.id};
   Object.assign(o, {nazwa: z.nazwa || o.nazwa, x: +z.x, y: +z.y, r: +z.r || o.r || 26, autor: z.autor, uwagi: z.uwagi, zmieniona: true, usunieta: false});
+  if (z.galaz) Object.assign(o, {galaz: z.galaz, drzewo: z.drzewo == null ? '' : String(z.drzewo), kto: z.kto || '', drzewoNazwa: z.drzewoNazwa || ''});
   osoby.set(z.id, o);
 }
 
 // ---- rysowanie kropek i listy
+function klikZdjecie(e){
+  if ($('tryb').value !== 'dodaj') return;
+  const x = Math.round(e.latlng.lng), y = Math.round(Z.h - e.latlng.lat);
+  if (x < 0 || y < 0 || x > Z.w || y > Z.h) return;
+  // w trakcie wpisywania nowej osoby kliknięcie tylko przesuwa jej kropkę — wpisane dane nie giną
+  const trwa = $('form').classList.contains('on') && !wybrana && ($('imie').value.trim() || $('nazwisko').value.trim() || drzewko);
+  nowyPunkt = {x, y};
+  if (trwa) { rysuj(); info('Kropka przesunięta. Najpierw zapisz tę osobę, potem kliknij następną.'); return; }
+  zaznacz(null); otworzForm(null);
+}
 function rysuj(){
   warstwy.clearLayers();
   const widoczne = [...osoby.values()].filter(o => !o.usunieta);
@@ -199,14 +261,14 @@ function rysuj(){
       icon: L.divIcon({className: '', html: `<div class="kropka${o.zmieniona ? ' nowa' : ''}${wybrana === o.id ? ' akt' : ''}"></div>`, iconSize: [22,22], iconAnchor: [11,11]})});
     m.bindTooltip(esc(o.nazwa), {direction: 'top', offset: [0,-10], className: 'podpis', permanent: wszystkie});
     m.on('click', ev => { L.DomEvent.stopPropagation(ev); nowyPunkt = null; zaznacz(o.id); otworzForm(o); });
-    m.on('dragend', () => { const p = m.getLatLng(); nowyPunkt = {x: Math.round(p.lng), y: Math.round(Z.h - p.lat)}; zaznacz(o.id); otworzForm(o, true); });
+    m.on('dragend', () => { const p = m.getLatLng(); nowyPunkt = {x: Math.round(p.lng), y: Math.round(Z.h - p.lat)}; wybrana = o.id; otworzForm(o, true); });
     m.addTo(warstwy);
   });
   if (nowyPunkt && !wybrana) L.marker([Z.h - nowyPunkt.y, nowyPunkt.x], {icon: L.divIcon({className: '', html: '<div class="kropka akt"></div>', iconSize: [22,22], iconAnchor: [11,11]}), interactive: false}).addTo(warstwy);
   const q = $('filtr').value.trim().toLowerCase();
   const lista = widoczne.filter(o => !q || o.nazwa.toLowerCase().includes(q)).sort((a, b) => a.nazwa.localeCompare(b.nazwa, 'pl'));
-  $('ile').textContent = widoczne.length + ' podpisanych';
-  $('lista').innerHTML = lista.map(o => `<li><button type="button" data-id="${esc(o.id)}" class="${wybrana === o.id ? 'akt' : ''}">${esc(o.nazwa)}<small>${o.zmieniona ? esc(o.autor || 'nowy') : ''}</small></button></li>`).join('') || '<li style="padding:10px 12px;color:var(--sepia)">Brak podpisów — kliknij twarz na zdjęciu.</li>';
+  $('ile').textContent = 'Podpisy: ' + widoczne.length;
+  $('lista').innerHTML = lista.map(o => `<li><button type="button" data-id="${esc(o.id)}" class="${wybrana === o.id ? 'akt' : ''}"><span>${o.galaz ? `<i class="kr" style="background:${kolor(o.galaz)}" title="${esc(o.galaz)}"></i>` : ''}${esc(o.nazwa)}</span><small>${o.zmieniona ? esc(o.autor || 'nowy') : ''}</small></button></li>`).join('') || '<li style="padding:10px 12px;color:var(--sepia)">Brak podpisów — kliknij twarz na zdjęciu.</li>';
 }
 $('lista').addEventListener('click', e => {
   const b = e.target.closest('button[data-id]'); if (!b) return;
@@ -218,49 +280,137 @@ $('wszystkie').addEventListener('click', () => { wszystkie = !wszystkie; $('wszy
 function zaznacz(id){ wybrana = id; rysuj(); }
 
 // ---- formularz
+const zlacz = (i, n) => (Z.imiePierwsze ? [i, n] : [n, i]).map(s => s.trim().replace(/\s+/g, ' ')).filter(Boolean).join(' ');
+function rozdziel(nazwa){
+  const s = nazwa.split(' ');
+  if (s.length < 2) return ['', nazwa];
+  if (Z.imiePierwsze) return [s.slice(0, -1).join(' '), s[s.length - 1]];
+  const ile = /^vel$/i.test(s[1]) && s.length > 3 ? 3 : 1;
+  return [s.slice(ile).join(' '), s.slice(0, ile).join(' ')];
+}
+function info(t, zle){ $('formInfo').textContent = t || ''; $('formInfo').classList.toggle('zle', !!zle); }
 function otworzForm(o, przesunieta){
   $('form').classList.add('on'); $('pomoc').hidden = true;
   $('formTyt').textContent = o ? (przesunieta ? 'Przesunięto: ' + o.nazwa : 'Popraw podpis') : 'Nowa osoba';
-  $('nazwa').value = o ? o.nazwa : ''; $('uwagi').value = o && o.uwagi ? o.uwagi : '';
-  $('usun').hidden = !o; $('formInfo').textContent = przesunieta ? 'Kliknij „Zapisz”, aby zachować nowe miejsce.' : '';
-  setTimeout(() => $('nazwa').focus(), 30);
+  const [im, na] = o ? rozdziel(o.nazwa) : ['', ''];
+  poczatek = {im, na}; $('imie').value = im; $('nazwisko').value = na; $('uwagi').value = o && o.uwagi ? o.uwagi : '';
+  drzewko = o && o.galaz ? {galaz: o.galaz, drzewo: o.drzewo, kto: o.kto, drzewoNazwa: o.drzewoNazwa} : null;
+  pokazGalaz();
+  $('usun').hidden = !o; info(przesunieta ? 'Kliknij „Zapisz”, aby zachować nowe miejsce.' : '');
+  if (matchMedia('(max-width:900px)').matches) {
+    $('mapa').scrollIntoView({block: 'start'});
+    const p = nowyPunkt || o; mapa.panInside([Z.h - p.y, p.x], {paddingTopLeft: [40, 40], paddingBottomRight: [40, Math.max(40, $('form').offsetHeight - (innerHeight - $('mapa').offsetHeight) + 40)]});
+  } else $('imie').focus();
 }
-function zamknijForm(){ $('form').classList.remove('on'); $('pomoc').hidden = false; nowyPunkt = null; }
-$('anuluj').addEventListener('click', () => { zamknijForm(); wybrana = null; if (Z) wczytajZjazd(Z.nr); });
-$('nazwa').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('zapisz').click(); } });
+function pokazGalaz(){
+  const g = drzewko; $('galaz').classList.toggle('ok', !!g);
+  if (!g) $('galazOpis').innerHTML = '<b>Z której gałęzi jest ta osoba?</b>Wskaż ją na drzewie klanowym.';
+  else {
+    const kim = g.drzewo === '' ? 'bez wskazania osoby na drzewie' : g.kto === 'rodzina' ? 'rodzina osoby z drzewa: ' + g.drzewoNazwa : (g.kto === 'malzonek' ? 'małżonek na drzewie: ' : 'na drzewie: ') + g.drzewoNazwa;
+    $('galazOpis').innerHTML = `<b><i class="kr" style="background:${kolor(g.galaz)}"></i>${esc(g.galaz)}</b>${esc(kim)}`;
+  }
+  $('wskaz').textContent = g ? 'Zmień wybór na drzewie' : 'Wskaż na drzewie';
+}
+function zamknijForm(){ $('form').classList.remove('on'); $('pomoc').hidden = false; nowyPunkt = null; drzewko = null; }
+$('anuluj').addEventListener('click', () => { zamknijForm(); zaznacz(null); });
+$('imie').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('nazwisko').focus(); } });
+$('nazwisko').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); (drzewko || wybrana ? $('zapisz') : $('wskaz')).click(); } });
 $('zapisz').addEventListener('click', () => {
-  const nazwa = $('nazwa').value.trim().replace(/\s+/g, ' ');
-  if (!nazwa) { $('formInfo').textContent = 'Wpisz nazwisko i imię.'; $('nazwa').focus(); return; }
-  const o = wybrana ? osoby.get(wybrana) : null;
+  const o = wybrana ? osoby.get(wybrana) : null, im = $('imie').value, na = $('nazwisko').value;
+  // nietknięty podpis zostaje dokładnie taki, jaki był (kolejność imienia i nazwiska)
+  const nazwa = o && im === poczatek.im && na === poczatek.na ? o.nazwa : zlacz(im, na);
+  if (!o && !im.trim()) { info('Wpisz imię.', true); $('imie').focus(); return; }
+  if (!o && !na.trim()) { info('Wpisz nazwisko.', true); $('nazwisko').focus(); return; }
+  if (!nazwa) { info('Wpisz imię i nazwisko.', true); $('imie').focus(); return; }
+  if (!o && !drzewko) { info('Wskaż tę osobę na drzewie, żeby potwierdzić gałąź.', true); $('wskaz').focus(); return; }
   const p = nowyPunkt || (o && {x: o.x, y: o.y});
   if (!p) return;
-  zapiszZmiane({akcja: o ? 'zmien' : 'dodaj', id: o ? o.id : 'n' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), nazwa, x: p.x, y: p.y, r: o ? o.r : 26, uwagi: $('uwagi').value.trim()});
+  zapiszZmiane(Object.assign({akcja: o ? 'zmien' : 'dodaj', id: o ? o.id : los('n'), nazwa, x: p.x, y: p.y, r: o ? o.r : 26, uwagi: $('uwagi').value.trim()}, drzewko));
 });
 $('usun').addEventListener('click', () => {
   const o = wybrana && osoby.get(wybrana); if (!o) return;
+  if (!confirm('Usunąć podpis „' + o.nazwa + '”?')) return;
   zapiszZmiane({akcja: 'usun', id: o.id, nazwa: o.nazwa, x: o.x, y: o.y, r: o.r, uwagi: ''});
 });
 
-// ---- zapis: wspólny arkusz, a bez niego (lub bez sieci) ta przeglądarka
-async function zapiszZmiane(z){
-  z.zjazd = Z.nr; z.autor = $('autor').value.trim() || 'bez podpisu'; z.czas = new Date().toISOString();
-  const klucz = 'podpisy:zmiany:' + Z.nr, lok = pamiec.get(klucz, []);
-  zastosuj(z); wybrana = null; zamknijForm(); rysuj();
-  if (ADRES) {
-    try {
-      await fetch(ADRES, {method: 'POST', body: JSON.stringify(z)}).then(r => r.json()).then(w => { if (!w.ok) throw new Error(w.blad); })
-        .catch(async err => { await fetch(ADRES, {method: 'POST', mode: 'no-cors', body: JSON.stringify(z)}); });
-      status('ok', 'Zapisano: ' + z.nazwa); return;
-    } catch(e) { status('blad', 'Nie udało się wysłać — zmiana została w tej przeglądarce'); }
-  } else status('lok', 'Zapisano w tej przeglądarce: ' + z.nazwa);
-  lok.push(z); pamiec.set(klucz, lok);
+// ---- wskazywanie osoby na drzewie: prawdziwe drzewo klanowe w oknie
+let drGotowe = false;
+function szukajNaDrzewie(){
+  const zajete = [...osoby.values()].filter(o => !o.usunieta && o.id !== wybrana && o.kto === 'osoba' && o.drzewo !== '').map(o => o.drzewo);
+  $('drRamka').contentWindow.postMessage({typ: 'drzewo-szukaj', tekst: ($('imie').value + ' ' + $('nazwisko').value).trim(), osoba: drzewko && drzewko.drzewo !== '' ? +drzewko.drzewo : null, zajete}, location.origin);
 }
+$('wskaz').addEventListener('click', () => {
+  const n = ($('imie').value + ' ' + $('nazwisko').value).trim();
+  $('drTyt').textContent = n ? 'Wskaż na drzewie: ' + n : 'Wskaż osobę na drzewie';
+  $('drInne').value = ''; $('drzewo').showModal();
+  if (drGotowe) szukajNaDrzewie(); else if (!$('drRamka').getAttribute('src')) $('drRamka').src = '../genealogia/drzewo-klanowe.html?wybierz=1';
+});
+addEventListener('message', e => {
+  if (e.origin !== location.origin || e.source !== $('drRamka').contentWindow || !e.data) return;
+  if (e.data.typ === 'drzewo-gotowe') { drGotowe = true; $('drCzeka').hidden = true; if ($('drzewo').open) szukajNaDrzewie(); }
+  if (e.data.typ === 'drzewo-wybor' && $('drzewo').open) {
+    const w = e.data; wybranoGalaz({galaz: w.galaz, drzewo: String(w.id), kto: w.kto, drzewoNazwa: w.nazwa});
+    // puste pola uzupełniamy z drzewa; panie po mężu nie mają tam nazwiska, więc zostaje do wpisania
+    if (w.kto !== 'rodzina' && !$('imie').value.trim() && !$('nazwisko').value.trim()) {
+      const s = w.nazwa.replace(/\(.*?\)/g, '').trim().split(/\s+/), maNazwisko = s.length > 1 && /(sk[ia]|ck[ia]|dzk[ia]|icz|-.+)$/.test(s[s.length - 1]);
+      $('imie').value = maNazwisko ? s.slice(0, -1).join(' ') : s.join(' '); $('nazwisko').value = maNazwisko ? s[s.length - 1] : '';
+      if (!maNazwisko) info('Sprawdź imię i wpisz nazwisko.');
+    }
+  }
+});
+function wybranoGalaz(g){ drzewko = g; $('drzewo').close(); info(''); pokazGalaz(); $('zapisz').focus(); }
+$('drInne').addEventListener('change', () => { if ($('drInne').value) wybranoGalaz({galaz: $('drInne').value, drzewo: '', kto: '', drzewoNazwa: ''}); });
+$('drZamknij').addEventListener('click', () => $('drzewo').close());
 
-// ---- plik do wysłania: ten sam układ, co na stronach zjazdów
+// ---- zapis: każda zmiana trafia najpierw do kolejki w tej przeglądarce, a z niej od razu do chmury (arkusz Google).
+// Z kolejki znika dopiero po potwierdzeniu zapisu, więc brak sieci niczego nie gubi.
+const ileCzeka = () => DANE.zjazdy.reduce((n, z) => n + pamiec.get(kluczZmian(z.nr), []).length, 0);
+function stanKolejki(){ status('blad', 'Czeka na wysłanie do chmury: ' + ileCzeka() + ' — nie zamykaj strony, spróbujemy ponownie'); }
+function zapiszZmiane(z){
+  z.zjazd = Z.nr; z.autor = $('autor').value.trim() || 'bez podpisu'; z.czas = new Date().toISOString(); z.zm = los('z');
+  const k = pamiec.get(kluczZmian(Z.nr), []); k.push(z); pamiec.set(kluczZmian(Z.nr), k);
+  if (z.akcja === 'dodaj') pamiec.set('podpisy:moje:' + Z.nr, pamiec.get('podpisy:moje:' + Z.nr, 0) + 1);
+  const ile = pamiec.get('podpisy:moje:' + Z.nr, 0);
+  $('zapisano').textContent = z.akcja === 'usun' ? 'Usunięto: ' + z.nazwa + '.' : z.nazwa + ' — gotowe. Kliknij następną twarz, żeby dodać kolejną osobę.' + (ile ? ' Dodane przez Ciebie na tym zdjęciu: ' + ile + '.' : '');
+  $('zapisano').hidden = false;
+  wybrana = null; zamknijForm(); przelicz();
+  if (ADRES) { status('', 'Zapisywanie w chmurze…'); wyslij(z); } else status('lok', 'Zapisano w tej przeglądarce: ' + z.nazwa);
+}
+let wysyla = false;
+async function wyslij(){
+  if (!ADRES || wysyla || !ileCzeka()) return;
+  wysyla = true; let ost = null, siec = true;
+  const odrzucone = new Set();
+  for (const zj of DANE.zjazdy) {
+    for (let z; siec && (z = pamiec.get(kluczZmian(zj.nr), []).find(x => !odrzucone.has(x.zm)));) {
+      try {
+        const w = await fetch(ADRES, {method: 'POST', body: JSON.stringify(z)}).then(r => r.json());
+        if (!w.ok) { odrzucone.add(z.zm); continue; }
+        pamiec.set(kluczZmian(zj.nr), pamiec.get(kluczZmian(zj.nr), []).filter(x => x.zm !== z.zm));
+        if (zj === Z) potwierdzone.push(z);
+        ost = z;
+      } catch(e) { siec = false; }
+    }
+  }
+  wysyla = false;
+  if (ileCzeka()) stanKolejki(); else if (ost) status('ok', 'Zapisano w chmurze: ' + ost.nazwa);
+}
+setInterval(wyslij, 20000);
+addEventListener('online', wyslij);
+// podpisy dodawane w tym czasie przez innych
+setInterval(() => { if (ADRES && Z && !document.hidden && !wysyla && !$('form').classList.contains('on')) pobierzWspolne(); }, 60000);
+
+// ---- plik z podpisami: ten sam układ, co na stronach zjazdów (wczytuje go nanies_podpisy.py)
 $('pobierz').addEventListener('click', () => {
   if (!Z) return;
-  const lista = [...osoby.values()].filter(o => !o.usunieta).map(o => (o.baza && !o.zmieniona) ? o.baza : {n: o.nazwa, c: [-o.y, o.x], r: o.r || 26, autor: o.autor, uwagi: o.uwagi || undefined});
-  const plik = {zjazd: Z.n, w: Z.w, h: Z.h, osoby: lista, zmiany: pamiec.get('podpisy:zmiany:' + Z.nr, [])};
+  const lista = [...osoby.values()].filter(o => !o.usunieta).map(o => {
+    const w = Object.assign({}, o.baza, {id: o.id, n: o.nazwa});
+    if (!o.baza || o.x !== o.bx || o.y !== o.by) { delete w.p; w.c = [-o.y, o.x]; w.r = o.r || 26; }
+    if (o.galaz) { w.galaz = o.galaz; delete w.drzewo; delete w.kto; delete w.drzewoNazwa; if (o.drzewo !== '') Object.assign(w, {drzewo: +o.drzewo, kto: o.kto, drzewoNazwa: o.drzewoNazwa}); }
+    return w;
+  });
+  const od = wspolne.reduce((m, z) => String(z.czas) > m ? String(z.czas) : m, Z.od || '');
+  const plik = {zjazd: Z.n, nr: Z.nr, w: Z.w, h: Z.h, od, osoby: lista};
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(plik, null, 1)], {type: 'application/json'}));
   a.download = 'podpisy-zjazd-' + Z.n + '.json'; document.body.appendChild(a); a.click(); a.remove();

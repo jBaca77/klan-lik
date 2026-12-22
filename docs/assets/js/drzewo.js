@@ -3,6 +3,9 @@
 (function () {
 var DK = document.getElementById('dkRamka');
 if (!DK) return;
+// Tryb wyboru osoby (okno na stronie narzedzia/podpisy.html): samo drzewo, a w karcie osoby przyciski „to ta osoba”
+var WYBOR = new URLSearchParams(location.search).has('wybierz') && window.parent !== window;
+if (WYBOR) document.body.classList.add('dk-wybor');
 fetch(DK.getAttribute('data-dane')).then(function (r) { return r.json(); }).then(function (D) {
 const L = D.linie, ON = [];
 const W = 204, H = 84, GX = 28, GY = 8;
@@ -170,10 +173,22 @@ function karta(o) {
    + (o.malz?`<p style="font-size:13px;color:var(--sep);margin:8px 0 0">Dziecko z ${o.malz}. małżeństwa rodzica</p>`:'')
    + (prz.length?`<h3>Przodkowie</h3><ul>${prz.map(a=>`<li><a data-id="${a.id}">${bb(a.im)}</a></li>`).join('')}</ul>`:'')
    + (o.dz.length?`<h3>Dzieci (${o.dz.length})</h3><ul>${o.dz.map(c=>`<li><a data-id="${c.id}">${bb(c.im)}</a> <small style="color:var(--sep)">${esc(c.dt)}</small></li>`).join('')}</ul>`:'');
+  if (WYBOR) przyciskiWyboru(o, prz);
   K.hidden = false;
   K.querySelector('.dk-x').onclick = () => { K.hidden = true; odznacz(); };
   K.querySelectorAll('a[data-id]').forEach(a => a.onclick = () => pokaz(P[a.dataset.id], true));
   zaznacz(o, prz);
+}
+// tryb wyboru: osoba z drzewa, jej małżonek albo ktoś z jej rodziny, kogo na drzewie jeszcze nie ma
+function przyciskiWyboru(o, prz) {
+  const czyste = s => s.replace(/<\/?b>/g,'').trim();
+  const mz = o.mz.map(m => czyste(m.replace(/^\//,'').replace(/\/$/,'').replace(/^(\d?[mżp]\.|b\.ż\.)\s*/,'').replace(/\s*\*.*$/,''))).filter(m => /[a-ząćęłńóśźż]{2}/i.test(m));
+  const op = [{kto:'osoba', nazwa:czyste(o.im), t:'Tak, to ta osoba'}]
+    .concat(mz.map(m => ({kto:'malzonek', nazwa:m, t:'To małżonek: ' + m})), {kto:'rodzina', nazwa:czyste(o.im), t:'Ktoś z tej rodziny, kogo nie ma na drzewie'});
+  const d = document.createElement('div'); d.className = 'dk-wyb';
+  d.innerHTML = op.map((x,i) => `<button type="button" class="${i ? '' : 'dk-wyb-g'}">${esc(x.t)}</button>`).join('');
+  d.querySelectorAll('button').forEach((b,i) => b.onclick = () => parent.postMessage({typ:'drzewo-wybor', id:o.id, kto:op[i].kto, nazwa:op[i].nazwa, galaz:L[o.lin].nazwa}, location.origin));
+  K.querySelector('h2').nextElementSibling.after(d);
 }
 function pokaz(o, otworz) {
   let q = o, zm = false; while (q.rodz>=0) { q = P[q.rodz]; if (q.zw) { przelacz(q,false); zm = true; } }
@@ -215,7 +230,14 @@ const q = document.getElementById('dkSzukaj'), pd = document.getElementById('dkP
 q.addEventListener('input', () => {
   const s = norm(q.value.trim()).split(/\s+/).filter(Boolean); ak = -1;
   if (!s.length || q.value.trim().length<2) { pd.hidden = true; return; }
-  tr = P.filter(o => s.every(w => o.s.includes(w))).slice(0,12);
+  tr = P.filter(o => s.every(w => o.s.includes(w)));
+  if (WYBOR) {
+    // Kowalska znajdzie też męża Kowalskiego; gdy nic nie pasuje w całości, wystarczy dowolne słowo
+    const rdz = s.filter(w => w.length > 2).map(w => w.length > 4 ? w.replace(/[aiey]$/,'') : w);
+    if (!tr.length) tr = P.filter(o => rdz.length && rdz.every(w => o.s.includes(w)));
+    if (!tr.length) tr = P.map(o => [rdz.filter(w => o.s.includes(w)).length, o]).filter(x => x[0]).sort((a,b) => b[0]-a[0]).map(x => x[1]);
+  }
+  tr = tr.slice(0, WYBOR ? 30 : 12);
   pd.innerHTML = tr.length ? tr.map((o,i)=>`<li data-i="${i}"><span class="dk-kr" style="background:${L[o.lin].kolor}"></span><span><strong>${bb(o.im)}</strong> <small>${esc(o.dt)}</small>${o.mz[0]?'<br><small>'+bb(o.mz[0])+'</small>':''}</span></li>`).join('') : '<li><small>Nie znaleziono — spróbuj samego nazwiska</small></li>';
   pd.hidden = false;
   pd.querySelectorAll('li[data-i]').forEach(li => li.onmousedown = e => { e.preventDefault(); wybierz(tr[li.dataset.i]); });
@@ -235,5 +257,18 @@ uklad(); dopasuj(); skaluj();
 addEventListener('resize', () => skaluj());
 var cel = new URLSearchParams(location.search).get('osoba');
 if (cel && P[cel]) setTimeout(function () { pokaz(P[cel], true); }, 200);
+if (WYBOR) {
+  ramka.addEventListener('pointerdown', () => { pd.hidden = true; });
+  addEventListener('message', e => {
+    if (e.origin !== location.origin || e.source !== parent || !e.data || e.data.typ !== 'drzewo-szukaj') return;
+    const naZdjeciu = new Set((e.data.zajete || []).map(Number));
+    P.forEach(o => o.e.classList.toggle('dk-zaj', naZdjeciu.has(o.id)));
+    K.hidden = true; odznacz(); pd.hidden = true; skaluj();
+    q.value = e.data.tekst || '';
+    const o = P[e.data.osoba];
+    if (o) pokaz(o, true); else if (q.value) q.dispatchEvent(new Event('input'));
+  });
+  parent.postMessage({typ:'drzewo-gotowe'}, location.origin);
+}
 }).catch(function () { DK.insertAdjacentHTML('afterbegin', '<p style="padding:24px;color:#7a6548">Nie udało się wczytać drzewa.</p>'); });
 })();
