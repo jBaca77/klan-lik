@@ -77,6 +77,23 @@
      ]
     },
     {
+     "nazwa": "Herby i pieczęcie",
+     "dzieci": [
+      {
+       "nazwa": "Fonton de l'Etang-la-Ville",
+       "url": "genealogia/fonton.html"
+      },
+      {
+       "nazwa": "Pankratiewowie",
+       "url": "genealogia/pankratiew.html"
+      },
+      {
+       "nazwa": "Lütke",
+       "url": "genealogia/lutke.html"
+      }
+     ]
+    },
+    {
      "nazwa": "Geografia Rodowa",
      "url": "slownik-geo/geografia.html"
     }
