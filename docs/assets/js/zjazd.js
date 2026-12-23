@@ -102,7 +102,7 @@
   document.addEventListener('click', function(e){
     var b = e.target.closest('.zd-kafel,.zd-pok'); if (!b) return;
     var gr = document.querySelectorAll('[data-grupa="' + b.dataset.grupa + '"]');
-    Z = [].map.call(gr, function(x){ var i = x.querySelector('img'); return {src: i.getAttribute('src'), opis: i.getAttribute('alt') || ''}; });
+    Z = [].map.call(gr, function(x){ var i = x.querySelector('img'); return {src: i.getAttribute('data-pelne') || i.getAttribute('src'), opis: i.getAttribute('alt') || ''}; });
     pokaz([].indexOf.call(gr, b));
     if (lb.showModal) { if (!lb.open) lb.showModal(); } else lb.setAttribute('open','');
   });

@@ -1392,6 +1392,22 @@ a.op-tx:focus-visible{outline:3px solid #c8a96e;outline-offset:-3px}
 @media(max-width:860px){.ak-bank-s{grid-template-columns:1fr}}
 @media(max-width:560px){.ak-wpis{padding:22px 18px}.ak-gl{gap:14px}.ak-gl time{width:68px;height:68px}.ak-gl time b{font-size:28px}.ak-list{font-size:18px}}
 
+/* ---- Zdjęcia: proporcje z width/height, długie podpisy ---- */
+:where(img[width][height]){height:auto}
+.mj-portrety>*{min-width:0}
+.mj-fig figcaption{overflow-wrap:anywhere}
+.wy-k-herby img,.wy-zak img,.wy-herby img,.wy-potomek img,.bi-autor img,.bi-tom-obr img.h{width:auto}
+
+/* ---- Strona błędu 404 (e4-) ---- */
+.e4-wstep{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center}
+.e4-szukaj{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 10px}
+.e4-szukaj .ar-szukaj{flex:1;width:auto;min-width:220px}
+.e4-szukaj .pm-btn{border:0;font:inherit;font-size:14.5px;cursor:pointer;height:48px}
+.e4-adres{margin:6px 0 0;font-size:13px;color:#7a6548;overflow-wrap:anywhere}
+.e4-adres code{font-size:12.5px;background:#f6f1e8;padding:2px 8px;border-radius:8px}
+.e4-kod{text-align:center;font:300 clamp(90px,14vw,170px)/1 "Cormorant Garamond",serif;color:#c8a96e;letter-spacing:.04em}
+@media(max-width:700px){.e4-wstep{grid-template-columns:1fr}.e4-kod{order:-1;font-size:96px}}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}

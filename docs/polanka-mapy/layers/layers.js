@@ -38,7 +38,7 @@ var lyr_katastergalicyjski18511853_2 = new ol.layer.Image({
         
         
         source: new ol.source.ImageStatic({
-            url: "./layers/katastergalicyjski18511853_2.png",
+            url: "./layers/katastergalicyjski18511853_2.webp",
             attributions: ' ',
             projection: 'EPSG:3857',
             alwaysInRange: true,

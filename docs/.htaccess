@@ -7,6 +7,45 @@ AddDefaultCharset UTF-8
 AddType audio/mpeg .mp3
 AddType application/json .json
 AddType application/geo+json .geojson
+AddType image/webp .webp
+AddType font/woff2 .woff2
+
+# --- strona błędu w wyglądzie strony (z wyszukiwarką)
+ErrorDocument 404 /404.html
+
+# --- kompresja plików tekstowych (szybsze ładowanie)
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript text/javascript application/json application/geo+json image/svg+xml application/xml
+</IfModule>
+
+# --- pamięć podręczna przeglądarki
+# Style i skrypty mają w adresie znacznik wersji (?v=...), więc mogą być pamiętane długo;
+# strony HTML i dane JSON sprawdzane są przy każdej wizycie, żeby zmiany było widać od razu.
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresDefault "access plus 1 day"
+ExpiresByType text/html "access plus 0 seconds"
+ExpiresByType application/json "access plus 0 seconds"
+ExpiresByType application/geo+json "access plus 1 day"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType image/jpeg "access plus 1 week"
+ExpiresByType image/png "access plus 1 week"
+ExpiresByType image/webp "access plus 1 week"
+ExpiresByType image/svg+xml "access plus 1 week"
+ExpiresByType image/x-icon "access plus 1 month"
+ExpiresByType audio/mpeg "access plus 1 month"
+ExpiresByType application/pdf "access plus 1 month"
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.(html|json)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
 
 # --- stare podstrony (.php) -> nowe podstrony
 <IfModule mod_alias.c>

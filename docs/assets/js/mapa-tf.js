@@ -41,7 +41,7 @@
     s=1;x=0;y=0;
     ov=document.createElement('div'); ov.className='tf-lb'; ov.setAttribute('role','dialog'); ov.setAttribute('aria-label','Szkic trasy — powiększenie');
     ov.innerHTML='<div class="tf-lb-pole"><img alt="Szkic trasy (Kazachstan)" draggable="false"></div><div class="tf-lb-przyc"><button type="button" data-z="in" aria-label="Przybliż">+</button><button type="button" data-z="out" aria-label="Oddal">−</button><button type="button" data-z="x" aria-label="Zamknij">×</button></div><p class="tf-lb-pod">Kółko myszy lub przyciski — przybliżanie · przeciągnij, aby przesunąć · Esc — zamknij</p>';
-    obr=ov.querySelector('img'); obr.src=img.currentSrc||img.src;
+    obr=ov.querySelector('img'); obr.src=img.getAttribute('data-pelne')||img.currentSrc||img.src;
     document.body.appendChild(ov); document.body.style.overflow='hidden'; document.addEventListener('keydown',kl);
     ov.querySelector('[data-z="x"]').focus();
     ov.addEventListener('click',function(e){

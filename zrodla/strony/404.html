@@ -1,0 +1,52 @@
+<!--strona
+{
+ "tytul": "Nie znaleziono strony",
+ "opis": "Nie znaleziono strony o tym adresie w archiwum Klanu Ładomirskich i Kraińskich.",
+ "uklad": "tresc",
+ "bez_indeksu": true,
+ "baza_dynamiczna": true,
+ "head": ["<meta name=\"robots\" content=\"noindex\">"],
+ "hero": {
+  "znak": "Błąd 404",
+  "tytul_html": "Nie znaleźliśmy <em>tej strony</em>",
+  "podtytul": "Być może zmieniła adres po przenosinach archiwum na nową stronę"
+ }
+}
+-->
+<div class="pm-strona e4">
+<section class="pm-wstep e4-wstep">
+  <div>
+    <p class="pm-lead">Strona pod tym adresem nie istnieje albo została przeniesiona. Spróbuj ją wyszukać — przeszukujemy wszystkie podstrony, osoby z drzew i dokumenty archiwum.</p>
+    <form class="e4-szukaj" action="szukaj.html" method="get" role="search">
+      <label class="ar-szukaj"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" name="q" id="e4Pole" placeholder="Imię, nazwisko, miejscowość, rok…" aria-label="Szukaj w archiwum" autocomplete="off"></label>
+      <button type="submit" class="pm-btn">Szukaj</button>
+    </form>
+    <p class="e4-adres">Szukany adres: <code id="e4Adres"></code></p>
+  </div>
+  <div class="e4-kod" aria-hidden="true">404</div>
+</section>
+
+<section class="pm-sek">
+  <div class="pm-sek-g"><div><small>Albo zacznij od działu</small><h2>Najważniejsze miejsca</h2></div></div>
+  <div class="pm-chipy e4-dzialy">
+    <a class="pm-chip" href="index.html">Strona główna</a>
+    <a class="pm-chip" href="historia.html">Historia Klanu</a>
+    <a class="pm-chip" href="genealogia/genealogia.html">Genealogia</a>
+    <a class="pm-chip" href="slownik-geo/geografia.html">Geografia rodowa</a>
+    <a class="pm-chip" href="zjazdy/zjazdy.html">Kronika Zjazdów</a>
+    <a class="pm-chip" href="slownik-biogr/biografie.html">Biografie</a>
+    <a class="pm-chip" href="pamiec/pamiec.html">Pamięć i groby</a>
+    <a class="pm-chip" href="archiwum/archiwum.html">Archiwum dokumentów</a>
+    <a class="pm-chip" href="biblioteka/biblioteczka.html">Biblioteczka</a>
+    <a class="pm-chip" href="kontakt.html">Kontakt</a>
+  </div>
+</section>
+</div>
+<script>
+(function () {
+  var sciezka = decodeURIComponent(location.pathname.split('/').pop() || '');
+  document.getElementById('e4Adres').textContent = location.pathname;
+  var slowo = sciezka.replace(/\.(php|html?)$/i, '').replace(/arch\d*$|\d+$/i, '').replace(/[_\-.]+/g, ' ').trim();
+  if (slowo && slowo.length > 2 && !/^index$/i.test(slowo)) document.getElementById('e4Pole').value = slowo;
+})();
+</script>

@@ -66,7 +66,7 @@
       if (akt) akt.classList.remove('ar-akt');
       akt = a; a.classList.add('ar-akt');
       var rod = a.closest('.ar-rod'), os = a.closest('.ar-os'); rod.open = true;
-      var t = typD(a), zdj = d.images || [];
+      var t = typD(a), zdj = d.images || [], mini = d.mini || zdj;
       var inne = os.querySelectorAll('.ar-d');
       var h = '<div class="ar-glowa"><span class="ar-sciezka">' + esc(rod.querySelector('.ar-rod-n').textContent) + ' · <b>' + esc(os.querySelector('b').textContent) + '</b></span>' +
         '<span class="ar-typ"><i class="ar-k-' + t + '"></i>' + esc(NAZWY[t]) + ' · ' + esc(a.textContent) + '</span></div>' +
@@ -75,10 +75,10 @@
         return '<a href="?doc=' + esc(x.dataset.doc) + '" data-i="' + Array.prototype.indexOf.call(inne, x) + '" class="ar-d ar-t-' + typD(x) + (x === a ? ' ar-akt' : '') + '">' + esc(x.textContent) + '</a>';
       }).join('') + '</div>';
       if (zdj.length) {
-        h += '<figure class="ar-skan"><button type="button" data-z="0" aria-label="Powiększ skan"><img src="' + esc(zdj[0]) + '" alt="' + esc(d.title || '') + '"></button>' +
+        h += '<figure class="ar-skan"><button type="button" data-z="0" aria-label="Powiększ skan"><img src="' + esc(mini[0]) + '" alt="' + esc(d.title || '') + '"></button>' +
           (zdj.length > 1 ? '<figcaption>1 / ' + zdj.length + '</figcaption>' : '') + '</figure>';
         if (zdj.length > 1) h += '<div class="ar-miniatury">' + zdj.map(function (s, i) {
-          return '<button type="button" data-m="' + i + '" aria-label="Skan ' + (i + 1) + '"' + (i ? '' : ' aria-current="true"') + ' style="background-image:url(&quot;' + esc(s) + '&quot;)"></button>';
+          return '<button type="button" data-m="' + i + '" aria-label="Skan ' + (i + 1) + '"' + (i ? '' : ' aria-current="true"') + ' style="background-image:url(&quot;' + esc(mini[i]) + '&quot;)"></button>';
         }).join('') + '</div>';
       }
       if (d.text && d.text.trim()) h += '<div class="ar-tekst">' + d.text.trim() + '</div>';
@@ -92,7 +92,7 @@
       var w = widoczne(), i = w.indexOf(a);
       pulpit.querySelector('[data-k="-1"]').hidden = i <= 0;
       pulpit.querySelector('[data-k="1"]').hidden = i < 0 || i >= w.length - 1;
-      pulpit.dataset.zdj = JSON.stringify(zdj);
+      pulpit.dataset.zdj = JSON.stringify(zdj); pulpit.dataset.mini = JSON.stringify(mini);
       try { history.replaceState(null, '', '?doc=' + encodeURIComponent(id)); } catch (e) {}
       var gladko = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
       if (window.innerWidth <= 860) { if (przewin) pulpit.scrollIntoView({behavior: gladko, block: 'start'}); }
@@ -112,7 +112,7 @@
     var m = e.target.closest('[data-m]');
     if (m) {
       var zdj = JSON.parse(pulpit.dataset.zdj || '[]'), k = +m.dataset.m, gl = pulpit.querySelector('.ar-skan');
-      gl.querySelector('img').src = zdj[k]; gl.querySelector('button').dataset.z = k;
+      gl.querySelector('img').src = (JSON.parse(pulpit.dataset.mini || '[]')[k]) || zdj[k]; gl.querySelector('button').dataset.z = k;
       var c = gl.querySelector('figcaption'); if (c) c.textContent = (k + 1) + ' / ' + zdj.length;
       pulpit.querySelectorAll('[data-m]').forEach(function (b) { b.setAttribute('aria-current', b === m ? 'true' : 'false'); });
       return;
