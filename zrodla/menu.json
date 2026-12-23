@@ -8,10 +8,6 @@
   {
    "nazwa": "Aktualności",
    "url": "aktualnosci.html"
-  },
-  {
-   "nazwa": "Kontakt",
-   "url": "kontakt.html"
   }
  ],
  "dzialy": [
@@ -208,7 +204,7 @@
   },
   {
    "nazwa": "Kontakt",
-   "url": "index.html#kontakt"
+   "url": "kontakt.html"
   }
  ]
 }
