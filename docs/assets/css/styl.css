@@ -1408,6 +1408,47 @@ a.op-tx:focus-visible{outline:3px solid #c8a96e;outline-offset:-3px}
 .e4-kod{text-align:center;font:300 clamp(90px,14vw,170px)/1 "Cormorant Garamond",serif;color:#c8a96e;letter-spacing:.04em}
 @media(max-width:700px){.e4-wstep{grid-template-columns:1fr}.e4-kod{order:-1;font-size:96px}}
 
+/* ---- Drzewo Kraińskich: zwarty widok (dk-kompakt) ---- */
+.dk-kompakt .dk-os{padding:6px 28px 6px 13px;border-radius:12px;justify-content:center}
+.dk-kompakt .dk-os::before{top:7px;bottom:7px}
+.dk-kompakt .dk-os b.dk-im{font-size:15.5px;line-height:1.15;-webkit-line-clamp:1;white-space:nowrap;text-overflow:ellipsis;display:block}
+.dk-kompakt .dk-os .dk-dt{margin-top:1px;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dk-kompakt .dk-os .dk-zn{top:5px;right:6px}
+.dkr-wiecej summary{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--sepia-pale);background:#fff;font:500 14px Jost,sans-serif;color:var(--green-dark);cursor:pointer;list-style:none}
+.dkr-wiecej summary::-webkit-details-marker{display:none}
+.dkr-wiecej summary:hover{border-color:var(--gold-light)}
+.dkr-wiecej[open] summary{display:none}
+
+/* ---- Drzewo Kraińskich: widok listy (dl-) ---- */
+.dk-widok{display:flex;gap:2px;padding:3px;border-radius:999px;background:#f1eadb}
+.dk-widok .dk-btn{height:38px;border:0;background:none;color:var(--ink)}
+.dk-widok .dk-btn[aria-pressed=true]{background:var(--green-dark);color:#f8f4ee}
+.dk-tryb-lista #dkMniej,.dk-tryb-lista #dkWiecej,.dk-tryb-lista #dkZoom,.dk-tryb-lista #dkRamka{display:none}
+body:not(.dk-tryb-lista) .dl-lista{display:none}
+.dl-lista{list-style:none;max-width:1240px;margin:18px auto 0;padding:14px 14px 18px;border-radius:26px;background:#fff;border:1px solid rgba(155,125,74,.16);box-shadow:0 8px 30px rgba(30,26,20,.05)}
+.dl-lista ul{list-style:none;margin:0;padding:0 0 0 20px;border-left:1px solid #e8ddd0;margin-left:15px}
+.dl-w{display:flex;align-items:center;gap:8px;min-height:40px;padding:3px 8px 3px 2px;border-radius:12px}
+.dl-w:hover{background:#fbf7ef}
+.dl-t{flex:none;display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:1px solid #e8ddd0;background:#fff;color:var(--k,#9b7d4a);cursor:pointer;font:600 17px/1 Jost,sans-serif;padding:0}
+.dl-t span{display:block;transition:transform .2s}
+.dl-t[aria-expanded=true] span{transform:rotate(90deg)}
+.dl-t:hover{border-color:var(--k)}
+.dl-t0{border:0;background:none;cursor:default;position:relative}
+.dl-t0::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--k)}
+.dl-pk{flex:none;min-width:34px;text-align:center;padding:2px 6px;border-radius:999px;background:#f6f1e8;font-size:11px;letter-spacing:.04em;color:#7a6548}
+.dl-im{flex:none;max-width:46%;padding:0;border:0;background:none;font:600 17px/1.2 var(--serif);color:var(--ink);text-align:left;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:2px solid var(--k)}
+.dl-im b{color:var(--gold)}
+button.dl-im:hover{color:var(--green-dark)}
+.dl-mt{flex:1;min-width:0;font-size:13px;color:#7a6548;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dl-mz{margin-left:10px;color:#3d3628}
+.dl-mt i{margin-left:10px;color:#9b8a72}
+.dl-n{flex:none;min-width:28px;padding:1px 8px;border-radius:999px;background:#f1eadb;color:#2c3e2d;font-size:12px;text-align:center}
+.dl-pusta .dl-im{font:italic 400 14px Jost,sans-serif;color:#9b8a72;border:0}
+.dl-niep .dl-im{color:#9c3b33}
+.dl-w.dl-pr{background:#fbf3df}
+.dl-w.dl-hl{background:#fff1cf;box-shadow:inset 0 0 0 2px var(--gold-light)}
+@media(max-width:700px){.dl-lista{margin:14px 6px 0;padding:8px 4px 12px;border-radius:20px}.dl-lista ul{padding-left:6px;margin-left:12px}.dl-lista ul ul ul ul ul ul{padding-left:2px;margin-left:5px}.dl-w{flex-wrap:wrap;gap:6px;row-gap:0;padding:4px 2px}.dl-t{width:28px;height:28px}.dl-pk{min-width:0;padding:1px 5px;font-size:10px}.dl-im{flex:0 1 auto;max-width:calc(100% - 110px);white-space:normal;font-size:16px}.dl-n{margin-left:auto}.dl-mt{order:3;flex-basis:100%;padding-left:34px;font-size:12px;white-space:normal}.dl-mt i{display:none}.dk-widok .dk-btn{padding:0 12px}}
+
 /* ---- Telefon ---- */
 @media (max-width:700px){
   body{font-size:16px}

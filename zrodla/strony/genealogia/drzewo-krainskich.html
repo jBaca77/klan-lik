@@ -20,6 +20,7 @@
     <input id="dkSzukaj" type="search" autocomplete="off" placeholder="Znajdź osobę: imię, nazwisko, miejscowość, rok…">
     <ul class="dk-podp" id="dkPodp" hidden></ul>
   </div>
+  <div class="dk-widok" role="group" aria-label="Widok"><button type="button" class="dk-btn" data-widok="lista" aria-pressed="true">Lista</button><button type="button" class="dk-btn" data-widok="drzewo" aria-pressed="false">Drzewo</button></div>
   <button class="dk-btn dk-okr" id="dkMniej" aria-label="Pomniejsz">−</button>
   <span class="dk-zoom" id="dkZoom">100%</span>
   <button class="dk-btn dk-okr" id="dkWiecej" aria-label="Powiększ">+</button>
@@ -46,7 +47,8 @@
 </section>
 <nav class="dk-linie" id="dkLinie" aria-label="Gałęzie rodu"></nav>
 
-<div class="dk-ramka dl" id="dkRamka" data-dane="drzewo-krainskich-dane.json" aria-label="Drzewo Kraińskich">
+<ul class="dl-lista" id="dkLista" aria-label="Drzewo Kraińskich — lista pokoleń"></ul>
+<div class="dk-ramka dl dk-kompakt" id="dkRamka" data-dane="drzewo-krainskich-dane.json" aria-label="Drzewo Kraińskich">
   <div class="dk-wnetrze" id="dkWn">
     <div class="dk-pok" id="dkPok"></div>
     <div class="dk-siatka" id="dkSiatka"><svg class="dk-lin" id="dkLin" aria-hidden="true"></svg></div>
@@ -60,6 +62,6 @@
     <span><span class="dk-dq"></span> dopisek ręczny na tablicy (po 1950)</span>
   </p>
   Drzewo przepisano ze skanu ręcznie pisanej tablicy, więc w pisowni nazwisk i powiązaniach mogą zdarzyć się błędy odczytu. Córkom zapisanym na tablicy samym imieniem dodano nazwisko po ojcu.<br>
-  Przesuwanie: przytrzymaj lewy przycisk myszy i przeciągnij albo przesuń palcem · przybliżanie: szczypanie, Ctrl + kółko lub + i − · kliknij osobę, aby zobaczyć szczegóły · liczba przy osobie zwija jej potomków.<br>
+  Widok „Lista”: strzałka przy osobie rozwija jej potomków, liczba pokazuje ilu ich jest, kliknięcie imienia otwiera szczegóły. Widok „Drzewo”: przytrzymaj i przeciągnij, aby przesuwać; przybliżanie szczypaniem, Ctrl + kółkiem lub + i −.<br>
   <a href="{{ROOT}}img/zdjecia/drzewo_kr.jpg" target="_blank" rel="noopener">Podgląd tablicy (JPG)</a> · <a href="https://lik.info.pl/pdfy/drzewo_15_pok_Krainskich.pdf">Oryginał tablicy (skan PDF, 181 MB)</a> · Zobacz też: <a href="drzewo-klanowe.html">Drzewo Klanowe</a> · <a href="drzewo-ladomirskich.html">Drzewo Ładomirskich</a> · Zauważyłeś błąd? <a href="mailto:klan@lik.info.pl">Napisz do nas</a>
 </div>

@@ -5,7 +5,7 @@ var DK = document.getElementById('dkRamka');
 if (!DK) return;
 fetch(DK.getAttribute('data-dane')).then(function (r) { return r.json(); }).then(function (D) {
 const DOK = id => '../archiwum/archiwum.html?doc=' + id;
-const W = 232, H = 112, GX = 30, GY = 10;
+const W = 208, H = 56, GX = 26, GY = 6;
 let k = 1;
 const norm = s => (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ł/g,'l');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -49,13 +49,12 @@ const IKD = '<svg width="10" height="12" viewBox="0 0 12 14" fill="none" stroke=
 P.forEach(o => {
   const e = document.createElement('div');
   e.className = 'dk-os' + (o.pusta?' dk-pusta':'') + (o.n?' dk-niepew':''); e.tabIndex = 0; e.setAttribute('role','button');
+  if (!o.pusta) e.title = [czyste(o.imie), daty(o), rola(o), o.malz ? czyste(o.malz.imie) : ''].filter(Boolean).join('\n');
   e.style.setProperty('--k', GALEZ[o.lin].kolor); e.style.setProperty('--w', W+'px'); e.style.setProperty('--h', H+'px');
   const mz = o.malz ? czyste(o.malz.imie).replace(/^(ż|m)\.?\s*/,'') : '';
   e.innerHTML = o.pusta ? `<b class="dk-im">?</b><span class="dk-dt">rodzic nieustalony</span>` :
     `<span class="dk-zn">${o.dop?'<span class="dk-dq" title="Dopisek ręczny na tablicy"></span>':''}${o.niep?'<span class="dk-nq" title="Odczyt niepewny — do sprawdzenia"></span>':''}</span>`
-    + `<b class="dk-im">${bb(o.imie)}</b><span class="dk-dt">${esc(daty(o))}</span>`
-    + (rola(o)?`<span class="dk-rl">${esc(rola(o))}</span>`:'')
-    + (mz?`<span class="dk-mz">∞ ${esc(mz)}</span>`:'')
+    + `<b class="dk-im">${bb(o.imie)}</b><span class="dk-dt">${esc([daty(o), mz ? '∞ ' + mz : ''].filter(Boolean).join(' · '))}</span>`
     + (o.dz.length?`<span class="dk-zw" role="button" aria-label="Zwiń potomków">−</span>`:'');
   e.addEventListener('click', ev => {
     if (ev.target.classList.contains('dk-zw')) {
@@ -164,7 +163,7 @@ let gk = null;
 ramka.addEventListener('gesturestart', e => { e.preventDefault(); gk = k; });
 ramka.addEventListener('gesturechange', e => { e.preventDefault(); zoomDo(gk * e.scale, e.clientX, e.clientY); });
 const zwBtn = document.getElementById('dkZwin'); let zwiniete = false;
-zwBtn.onclick = () => { zwiniete = !zwiniete; P.forEach(o => { if (o.dz.length) przelacz(o, zwiniete && o.pok>=ZW); }); zwBtn.textContent = zwiniete ? 'Rozwiń wszystko' : 'Zwiń gałęzie'; uklad(); };
+zwBtn.onclick = () => { if (tryb === 'lista') { listaPelna = !listaPelna; rozwinDo(listaPelna ? 99 : ZW); zwBtn.textContent = listaPelna ? 'Zwiń gałęzie' : 'Rozwiń wszystko'; return; } zwiniete = !zwiniete; P.forEach(o => { if (o.dz.length) przelacz(o, zwiniete && o.pok>=ZW); }); zwBtn.textContent = zwiniete ? 'Rozwiń wszystko' : 'Zwiń gałęzie'; uklad(); };
 
 // gałęzie
 const ln = document.getElementById('dkLinie');
@@ -213,6 +212,13 @@ function karta(o) {
   zaznacz(o);
 }
 function pokaz(o, otworz) {
+  if (tryb === 'lista') {
+    przodkowie(o).forEach(a => rozwin(a, true));
+    if (otworz !== false) karta(o);
+    zazLista(o);
+    if (o.lr) o.lr.scrollIntoView({block: innerWidth < 700 ? 'start' : 'center', behavior: 'smooth'});
+    return;
+  }
   let q = o, zm = false; while (q.rodzic>=0) { q = BY[q.rodzic]; if (q.zw) { przelacz(q,false); zm = true; } }
   if (zm) uklad();
   const r = ramka.getBoundingClientRect();
@@ -245,8 +251,55 @@ q.addEventListener('keydown', e => {
 q.addEventListener('blur', () => setTimeout(()=>pd.hidden = true, 150));
 function wybierz(o) { pd.hidden = true; q.value = czyste(o.imie); pokaz(o, true); }
 
+// ---- widok listy (zwarty, pokolenie pod pokoleniem) ----
+const LI = document.getElementById('dkLista');
+let tryb = 'lista';
+try { if (localStorage.getItem('dk-widok') === 'drzewo') tryb = 'drzewo'; } catch (e) {}
+function wiersz(o) {
+  const mz = o.malz ? czyste(o.malz.imie).replace(/^(ż|m)\.?\s*/,'') : '';
+  const li = document.createElement('li'); li.className = 'dl-os' + (o.dz.length ? '' : ' dl-lisc');
+  li.style.setProperty('--k', GALEZ[o.lin].kolor);
+  const n = ile(o);
+  li.innerHTML = `<div class="dl-w${o.pusta?' dl-pusta':''}${o.n?' dl-niep':''}">`
+    + (o.dz.length ? `<button type="button" class="dl-t" aria-expanded="false" aria-label="Pokaż potomków (${n})"><span>›</span></button>` : '<span class="dl-t dl-t0" aria-hidden="true"></span>')
+    + `<span class="dl-pk" title="${rzym[o.pok]} pokolenie">${rzym[o.pok]}</span>`
+    + (o.pusta ? `<span class="dl-im">rodzic nieustalony</span>` :
+      `<button type="button" class="dl-im">${bb(o.imie)}</button>`
+      + `<span class="dl-mt">${esc(daty(o))}${mz ? `<span class="dl-mz">∞ ${esc(mz)}</span>` : ''}${rola(o) ? `<i>${esc(rola(o))}</i>` : ''}</span>`)
+    + (o.dz.length ? `<span class="dl-n" title="Liczba potomków">${n}</span>` : '')
+    + `</div>`;
+  o.li = li; o.lr = li.firstChild;
+  if (o.dz.length) {
+    const ul = document.createElement('ul'); ul.className = 'dl-dz'; ul.hidden = true; li.appendChild(ul);
+    o.ul = ul; o.zbud = false;
+    li.querySelector('.dl-t').onclick = () => rozwin(o, o.ul.hidden);
+  }
+  const im = li.querySelector('button.dl-im'); if (im) im.onclick = () => { karta(o); zazLista(o); };
+  return li;
+}
+function rozwin(o, stan) {
+  if (!o.ul) return;
+  if (stan && !o.zbud) { o.dz.forEach(c => o.ul.appendChild(wiersz(c))); o.zbud = true; }
+  o.ul.hidden = !stan; const t = o.li.querySelector('.dl-t'); t.setAttribute('aria-expanded', stan ? 'true' : 'false');
+}
+function rozwinDo(pok) { const idz = o => { if (o.pok < pok && o.dz.length) { rozwin(o, true); o.dz.forEach(idz); } else if (o.ul) rozwin(o, false); }; KOR.forEach(idz); }
+function zazLista(o) {
+  LI.querySelectorAll('.dl-hl,.dl-pr').forEach(e => e.classList.remove('dl-hl','dl-pr'));
+  przodkowie(o).forEach(a => a.lr && a.lr.classList.add('dl-pr'));
+  if (o.lr) o.lr.classList.add('dl-hl');
+}
+KOR.forEach(o => LI.appendChild(wiersz(o)));
+function ustawTryb(t) {
+  tryb = t; try { localStorage.setItem('dk-widok', t); } catch (e) {}
+  document.body.classList.toggle('dk-tryb-lista', t === 'lista');
+  document.querySelectorAll('[data-widok]').forEach(b => b.setAttribute('aria-pressed', b.dataset.widok === t ? 'true' : 'false'));
+  zwBtn.textContent = t === 'lista' ? (listaPelna ? 'Zwiń gałęzie' : 'Rozwiń wszystko') : (zwiniete ? 'Rozwiń wszystko' : 'Zwiń gałęzie');
+  if (t === 'drzewo') uklad();
+}
+let listaPelna = false;
+document.querySelectorAll('[data-widok]').forEach(b => b.onclick = () => { ustawTryb(b.dataset.widok); if (wybrany) pokaz(wybrany, false); });
 const ZW = 9; zwiniete = true; P.forEach(o => { if (o.dz.length) przelacz(o, o.pok>=ZW); }); zwBtn.textContent = 'Rozwiń wszystko';
-dopasuj(); uklad();
+dopasuj(); rozwinDo(ZW); ustawTryb(tryb);
 addEventListener('resize', () => skaluj());
 const cel = new URLSearchParams(location.search).get('osoba');
 if (cel && BY[cel] && !BY[cel].pusta) setTimeout(() => pokaz(BY[cel], true), 200);

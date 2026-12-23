@@ -9,7 +9,7 @@
 <meta property="og:description" content="Drzewo Kraińskich herbu Jelita — zestawienie XV pokoleń opracowane w 1950 r. przez Antoniego Kraińskiego: 1294 osoby, od Jana Kraińskiego (ur. ok. 1478), z wyszukiwarką i kartami osób.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#2c3e2d">
-<link rel="stylesheet" href="../assets/css/styl.css?v=68e30686">
+<link rel="stylesheet" href="../assets/css/styl.css?v=f831b3dc">
 
 </head>
 <body class="strona-tresc">
@@ -34,6 +34,7 @@
     <input id="dkSzukaj" type="search" autocomplete="off" placeholder="Znajdź osobę: imię, nazwisko, miejscowość, rok…">
     <ul class="dk-podp" id="dkPodp" hidden></ul>
   </div>
+  <div class="dk-widok" role="group" aria-label="Widok"><button type="button" class="dk-btn" data-widok="lista" aria-pressed="true">Lista</button><button type="button" class="dk-btn" data-widok="drzewo" aria-pressed="false">Drzewo</button></div>
   <button class="dk-btn dk-okr" id="dkMniej" aria-label="Pomniejsz">−</button>
   <span class="dk-zoom" id="dkZoom">100%</span>
   <button class="dk-btn dk-okr" id="dkWiecej" aria-label="Powiększ">+</button>
@@ -60,7 +61,8 @@
 </section>
 <nav class="dk-linie" id="dkLinie" aria-label="Gałęzie rodu"></nav>
 
-<div class="dk-ramka dl" id="dkRamka" data-dane="drzewo-krainskich-dane.json" aria-label="Drzewo Kraińskich">
+<ul class="dl-lista" id="dkLista" aria-label="Drzewo Kraińskich — lista pokoleń"></ul>
+<div class="dk-ramka dl dk-kompakt" id="dkRamka" data-dane="drzewo-krainskich-dane.json" aria-label="Drzewo Kraińskich">
   <div class="dk-wnetrze" id="dkWn">
     <div class="dk-pok" id="dkPok"></div>
     <div class="dk-siatka" id="dkSiatka"><svg class="dk-lin" id="dkLin" aria-hidden="true"></svg></div>
@@ -74,7 +76,7 @@
     <span><span class="dk-dq"></span> dopisek ręczny na tablicy (po 1950)</span>
   </p>
   Drzewo przepisano ze skanu ręcznie pisanej tablicy, więc w pisowni nazwisk i powiązaniach mogą zdarzyć się błędy odczytu. Córkom zapisanym na tablicy samym imieniem dodano nazwisko po ojcu.<br>
-  Przesuwanie: przytrzymaj lewy przycisk myszy i przeciągnij albo przesuń palcem · przybliżanie: szczypanie, Ctrl + kółko lub + i − · kliknij osobę, aby zobaczyć szczegóły · liczba przy osobie zwija jej potomków.<br>
+  Widok „Lista”: strzałka przy osobie rozwija jej potomków, liczba pokazuje ilu ich jest, kliknięcie imienia otwiera szczegóły. Widok „Drzewo”: przytrzymaj i przeciągnij, aby przesuwać; przybliżanie szczypaniem, Ctrl + kółkiem lub + i −.<br>
   <a href="../img/zdjecia/drzewo_kr.jpg" target="_blank" rel="noopener">Podgląd tablicy (JPG)</a> · <a href="https://lik.info.pl/pdfy/drzewo_15_pok_Krainskich.pdf">Oryginał tablicy (skan PDF, 181 MB)</a> · Zobacz też: <a href="drzewo-klanowe.html">Drzewo Klanowe</a> · <a href="drzewo-ladomirskich.html">Drzewo Ładomirskich</a> · Zauważyłeś błąd? <a href="mailto:klan@lik.info.pl">Napisz do nas</a>
 </div>
 
@@ -115,6 +117,6 @@
 <div hidden id="menuBtn"><span></span><span></span><span></span></div><div hidden id="drawer"></div><div hidden id="overlay"></div><ul hidden id="sidebarLinks"></ul><div hidden id="navDrawer"></div><div hidden id="menuToggle"></div><div hidden id="drawerOverlay"></div><div hidden id="drawerClose"></div>
 <script src="../assets/js/strona.js?v=38363334"></script>
 
-<script src="../assets/js/drzewo-kr.js?v=4bd660dc"></script>
+<script src="../assets/js/drzewo-kr.js?v=7882c8a2"></script>
 </body>
 </html>
